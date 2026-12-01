@@ -51,6 +51,7 @@ PATTERNS = {
     "CLAUDE_CODE_VERSION": r"|[0-9]+\.[0-9]+\.[0-9]+",
     "REASONING_EFFORT": r"|low|medium|high|xhigh|max",
     "AUTH_VAR": r"ANTHROPIC_API_KEY|ANTHROPIC_AUTH_TOKEN",
+    "BASE_URL": r"|https://[A-Za-z0-9.-]+(:[0-9]+)?(/[A-Za-z0-9._~-]+)*/?",
     "N_CONCURRENT": r"[1-9][0-9]?",
     "HARBOR_VERSION": r"[0-9]+\.[0-9]+\.[0-9]+",
     "HARBOR_ENV": r"docker|daytona",
@@ -66,6 +67,7 @@ FINGERPRINT_KEYS = (
     "MODEL",
     "CLAUDE_CODE_VERSION",
     "REASONING_EFFORT",
+    "BASE_URL",
     "HARBOR_VERSION",
     "HARBOR_ENV",
 )

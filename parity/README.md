@@ -18,7 +18,7 @@ In the repository settings, under **Secrets and variables → Actions → New re
 | Secret | Value |
 |---|---|
 | `TB_API_KEY` | the API key for the model |
-| `TB_BASE_URL` | only for a custom Anthropic-compatible endpoint: its base URL, without `/v1` |
+| `TB_BASE_URL` | only for a custom endpoint that should not be public; otherwise set `BASE_URL` in `config.env` (it holds the parity API's public endpoint) |
 | `DAYTONA_API_KEY` | only with `HARBOR_ENV=daytona` |
 
 Secrets are passed to the agent steps only. Before anything is uploaded or committed, every file is

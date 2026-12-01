@@ -4,8 +4,9 @@
 # Removes every variable from the runner's environment that Claude Code or Harbor's
 # claude-code agent would pick up (the equivalence check runs with the same clean
 # environment), then sets the credential under the configured name (AUTH_VAR) and the
-# custom endpoint, if there is one. With DRY_RUN=true a dummy key is used instead.
-# Expects AUTH_VAR and DRY_RUN (from config.env) and TB_API_KEY, TB_BASE_URL.
+# endpoint: BASE_URL from config.env, or else the TB_BASE_URL secret, if either is set.
+# With DRY_RUN=true a dummy key and the default endpoint are used instead.
+# Expects AUTH_VAR, BASE_URL and DRY_RUN (from config.env) and TB_API_KEY, TB_BASE_URL.
 
 removed=""
 for name in $(compgen -e); do
@@ -28,14 +29,17 @@ if [ "$DRY_RUN" = true ]; then
 else
   if [ -z "${TB_API_KEY:-}" ]; then echo "::error::the TB_API_KEY secret is empty" >&2; exit 1; fi
   export "$AUTH_VAR=$TB_API_KEY"
-  if [ -n "${TB_BASE_URL:-}" ]; then
+  endpoint="${BASE_URL:-${TB_BASE_URL:-}}"
+  if [ -n "$endpoint" ]; then
     # Claude Code appends /v1/messages itself, so the endpoint is given without /v1.
-    base_url="${TB_BASE_URL%/}"
+    base_url="${endpoint%/}"
     base_url="${base_url%/v1}"
-    if [ "$base_url" != "$TB_BASE_URL" ]; then
+    if [ "$base_url" != "$endpoint" ]; then
       echo "::notice::the endpoint's trailing / or /v1 was removed (Claude Code adds /v1 itself)"
     fi
     export ANTHROPIC_BASE_URL="$base_url"
+    if [ -n "${BASE_URL:-}" ]; then source_name="BASE_URL in config.env"; else source_name="the TB_BASE_URL secret"; fi
+    echo "agent_env.sh: custom endpoint from $source_name"
   fi
 fi
 unset TB_API_KEY TB_BASE_URL
