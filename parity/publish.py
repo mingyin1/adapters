@@ -4,7 +4,8 @@
 
 Each artifact parity-<side>-run<N>-shard<K> goes to <results-dir>/<side>/run<N>/shard<K>/
 (replacing an earlier copy of the same shard, e.g. from a re-run job). Agent logs are kept
-for pilot runs only; for full runs they stay in the workflow's artifacts. Writes the
+for the pilot and the 30-task parity subset; for runs on all tasks they stay in the
+workflow's artifacts. Writes the
 label's fingerprint.json the first time, then summary.md and summary.json. A dry run
 replaces everything under dryrun/.
 """
@@ -48,7 +49,7 @@ def main() -> None:
         dest = label_dir / side / f"run{run}" / f"shard{shard}"
         if dest.exists():
             shutil.rmtree(dest)
-        ignore = None if meta["config"]["TASKS"] == "pilot" else shutil.ignore_patterns("logs")
+        ignore = None if meta["config"]["TASKS"] in ("pilot", "parity") else shutil.ignore_patterns("logs")
         shutil.copytree(artifact, dest, ignore=ignore)
         fingerprint = label_dir / "fingerprint.json"
         if not fingerprint.exists():

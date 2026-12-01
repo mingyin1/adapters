@@ -36,13 +36,13 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CONFIG = HERE / "config.env"
-PILOT_IDS = HERE / "pilot_ids.txt"
+ID_LISTS = {"pilot": HERE / "pilot_ids.txt", "parity": HERE / "parity_ids.txt"}
 
 PATTERNS = {
     "ENABLED": r"true|false",
     "DRY_RUN": r"true|false",
     "LABEL": r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}",
-    "TASKS": r"pilot|all",
+    "TASKS": r"pilot|parity|all",
     "RUNS": r"[1-9][0-9]?(,[1-9][0-9]?)*",
     "SIDES": r"both|harbor|original",
     "SHARDS": r"[1-9]",
@@ -185,11 +185,12 @@ def selected_ids(cfg: dict[str, str], tasks: Path) -> list[str]:
     ids = all_ids(tasks)
     if cfg["TASKS"] == "all":
         return ids
-    wanted = [line.strip().upper() for line in PILOT_IDS.read_text().splitlines()]
+    id_list = ID_LISTS[cfg["TASKS"]]
+    wanted = [line.strip().upper() for line in id_list.read_text().splitlines()]
     wanted = [w for w in wanted if w and not w.startswith("#")]
     unknown = sorted(set(wanted) - set(ids))
     if unknown:
-        fail(f"pilot ids not in the generated tasks: {', '.join(unknown)}")
+        fail(f"ids in {id_list.name} not in the generated tasks: {', '.join(unknown)}")
     return sorted(set(wanted))
 
 
