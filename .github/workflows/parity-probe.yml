@@ -1,0 +1,26 @@
+# Checks the TB_API_KEY secret against the parity API when a parity run fails to
+# authenticate. Prints the shape of the secret (never its value) and the status of a few
+# small requests; see parity/probe_api.py.
+name: Parity API probe
+
+on:
+  push:
+    branches: [parity-ci]
+    paths: [.github/workflows/parity-probe.yml, parity/probe_api.py]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the parity configuration
+        uses: actions/checkout@v4
+
+      - name: Probe the parity API
+        env:
+          TB_API_KEY: ${{ secrets.TB_API_KEY }}
+        run: python3 parity/probe_api.py
