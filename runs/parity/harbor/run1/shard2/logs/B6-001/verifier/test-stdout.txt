@@ -1,0 +1,1 @@
+{"id": "B6-001", "scoring": "brier", "status": "scored", "correct": 0, "score": 0.853193, "answer": {"win": 0.9726, "tie": 0.0254, "loss": 0.002}}

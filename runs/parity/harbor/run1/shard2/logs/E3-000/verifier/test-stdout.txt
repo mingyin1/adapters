@@ -1,0 +1,1 @@
+{"id": "E3-000", "scoring": "value_map", "status": "scored", "correct": 0, "score": 0.539111, "answer": {"answer": [0, 2]}}
