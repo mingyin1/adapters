@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "auto: the shared dataset, else your own; official: shared only; own: your own only"
+        description: "auto: the shared dataset, else your own; official: shared only; own: your own only; card: dataset card only"
         type: choice
-        options: [auto, official, own]
+        options: [auto, official, own, card]
         default: auto
       pr:
         description: "Number of an existing PR on harborframework/parity-experiments to reuse (optional)"
@@ -39,6 +39,7 @@ jobs:
           fi
 
       - name: Download run 1 (workflow run 49166516240)
+        if: inputs.mode != 'card'
         uses: actions/download-artifact@v4
         with:
           run-id: 49166516240
@@ -46,6 +47,7 @@ jobs:
           path: artifacts
 
       - name: Download runs 2 and 3 (workflow run 49169786726)
+        if: inputs.mode != 'card'
         uses: actions/download-artifact@v4
         with:
           run-id: 49169786726
@@ -53,6 +55,7 @@ jobs:
           path: artifacts
 
       - name: Download the oracle job (workflow run 45032513744)
+        if: inputs.mode != 'card'
         uses: actions/download-artifact@v4
         with:
           run-id: 45032513744
@@ -61,11 +64,13 @@ jobs:
           path: artifacts/tavernbench-oracle-eval
 
       - name: Assemble the upload
+        if: inputs.mode != 'card'
         run: |
           ls artifacts
           python3 parity/make_hf_bundle.py --artifacts artifacts --out bundle
 
       - name: Remove secret values
+        if: inputs.mode != 'card'
         env:
           SECRET_VALUES: ${{ secrets.TB_API_KEY }} ${{ secrets.HF_TOKEN }} ${{ secrets.DAYTONA_API_KEY }}
         run: python3 parity/redact.py bundle
@@ -80,8 +85,8 @@ jobs:
           PR_NUMBER: ${{ inputs.pr || '' }}
         run: |
           set -o pipefail
-          pr_args=()
-          if [ -n "$PR_NUMBER" ]; then pr_args=(--pr "$PR_NUMBER"); fi
-          uv run --no-project --with "huggingface_hub>=0.34" python parity/upload_hf.py \
-            --bundle bundle/adapters/tavernbench --mode "$MODE" "${pr_args[@]}" | tee upload.json
+          args=(--mode "$MODE")
+          if [ "$MODE" != card ]; then args+=(--bundle bundle/adapters/tavernbench); fi
+          if [ -n "$PR_NUMBER" ]; then args+=(--pr "$PR_NUMBER"); fi
+          uv run --no-project --with "huggingface_hub>=0.34" python parity/upload_hf.py "${args[@]}" | tee upload.json
           { echo '```json'; cat upload.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

@@ -5,6 +5,8 @@
 official  open (or reuse) a dataset PR on harborframework/parity-experiments and commit
           the bundle to it under adapters/tavernbench/.
 own       upload the bundle to <your user>/tavernbench-parity-experiments instead.
+card      give <your user>/tavernbench-parity-experiments a dataset card that turns the
+          dataset viewer off (the folder holds logs and job results, not one table).
 auto      official; if Hugging Face refuses the commit (the shared dataset has been over
           its file limit), upload to your own dataset and leave a comment on the official
           PR that links to it, as other adapters did while the shared dataset was full.
@@ -34,6 +36,28 @@ DESCRIPTION = (
 )
 
 
+CARD = """---
+viewer: false
+pretty_name: TavernBench parity experiments
+tags:
+- harbor
+- parity
+---
+
+# TavernBench parity experiments
+
+Parity and oracle results for the Harbor adapter of TavernBench
+([harbor-index/adapters#34](https://github.com/harbor-index/adapters/pull/34)). The files are in
+`adapters/tavernbench/`, in the layout of the shared
+[harborframework/parity-experiments](https://huggingface.co/datasets/harborframework/parity-experiments) dataset,
+which is over Hugging Face's file limit
+([PR #355](https://huggingface.co/datasets/harborframework/parity-experiments/discussions/355) links here).
+See [`adapters/tavernbench/README.md`](adapters/tavernbench/README.md) for what each folder holds.
+
+The dataset viewer is off: the folder holds agent logs and job results of many kinds, not one table.
+"""
+
+
 def official_pr(api: HfApi, user: str, number: str | None) -> int:
     if number:
         return int(number)
@@ -47,14 +71,26 @@ def official_pr(api: HfApi, user: str, number: str | None) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--bundle", required=True)
-    parser.add_argument("--mode", choices=("auto", "official", "own"), default="auto")
+    parser.add_argument("--bundle", default="")
+    parser.add_argument("--mode", choices=("auto", "official", "own", "card"), default="auto")
     parser.add_argument("--pr", default="")
     args = parser.parse_args()
 
     api = HfApi(token=os.environ["HF_TOKEN"])
     user = api.whoami()["name"]
     result: dict = {"hf_user": user}
+
+    if args.mode == "card":
+        own = f"{user}/tavernbench-parity-experiments"
+        api.upload_file(
+            path_or_fileobj=CARD.encode(), path_in_repo="README.md", repo_id=own, repo_type="dataset",
+            commit_message="Add a dataset card and turn the dataset viewer off",
+        )
+        result["card"] = f"https://huggingface.co/datasets/{own}"
+        print(json.dumps(result, indent=1))
+        return
+    if not args.bundle:
+        parser.error("--bundle is required for this mode")
 
     if args.mode in ("auto", "official"):
         number = official_pr(api, user, args.pr)
