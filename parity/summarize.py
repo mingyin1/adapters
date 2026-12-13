@@ -211,7 +211,7 @@ def render(data: dict, sides: dict, task_info: dict) -> str:
     if not data["settings_consistent"]:
         out += ["**Warning:** the runs under this label were made with different settings.", ""]
 
-    out += ["| Side | Complete runs | Accuracy per run (%) | Mean ± SEM (%) | Cost (USD) |",
+    out += ["| Side | Complete runs | Accuracy per run (%) | Mean ± SEM (%) | Claude Code's cost estimate (USD) |",
             "|---|---|---|---|---|"]
     for side in SIDES:
         runs, st = sides[side]["runs"], sides[side]["stats"]
@@ -221,6 +221,8 @@ def render(data: dict, sides: dict, task_info: dict) -> str:
         costs = [r["cost_usd"] for r in runs if r["cost_usd"] is not None]
         out.append(f"| {SIDE_NAMES[side]} | {st['n']} | {per_run} | {mean} | "
                    f"{f'{sum(costs):.2f}' if costs else '–'} |")
+    out += ["", "The cost column is Claude Code's own estimate at its built-in Claude prices; with a "
+            "non-Claude model it is not what the API bills."]
     out.append("")
     ungraded = [(side, r["run"], r["errors"][NOT_GRADED]) for side in SIDES
                 for r in sides[side]["runs"] if r["errors"].get(NOT_GRADED)]
