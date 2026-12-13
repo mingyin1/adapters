@@ -1,0 +1,371 @@
+{
+ "label": "pilot",
+ "dry_run": false,
+ "settings": {
+  "BASE_URL": "https://app.ppapi.ai",
+  "CLAUDE_CODE_VERSION": "2.1.330",
+  "HARBOR_ENV": "docker",
+  "HARBOR_VERSION": "0.27.0",
+  "MODEL": "deepseek-v4.1-flash",
+  "MODEL_PROVIDER": "anthropic",
+  "REASONING_EFFORT": "",
+  "TASKS": "pilot"
+ },
+ "settings_consistent": true,
+ "sides": {
+  "original": {
+   "stats": {
+    "n": 1,
+    "mean": 0.5,
+    "sem": null,
+    "min": 0.5,
+    "max": 0.5
+   },
+   "runs": [
+    {
+     "run": 1,
+     "complete": true,
+     "shards": "1/1",
+     "job_status": [
+      "success"
+     ],
+     "n": 10,
+     "correct": 5.0,
+     "accuracy": 0.5,
+     "errors": {
+      "agent timed out": 2,
+      "exception: AgentTimeoutError": 2,
+      "no answer file": 2
+     },
+     "cost_usd": 12.1455,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49164383301"
+     ],
+     "shas": {
+      "adapter": [
+       "e5a0aac5d3ad840403264db527b78d9db40b6809"
+      ],
+      "autotavern": [
+       "821fcff66bf2674c8c89606b8331c35698b4ebe8"
+      ],
+      "parity": [
+       "f03f19fdf3613feb4cee3fa4657fdb877efdf457"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "pilot",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker"
+     },
+     "dry_run": false
+    }
+   ]
+  },
+  "harbor": {
+   "stats": {
+    "n": 1,
+    "mean": 0.7,
+    "sem": null,
+    "min": 0.7,
+    "max": 0.7
+   },
+   "runs": [
+    {
+     "run": 1,
+     "complete": true,
+     "shards": "1/1",
+     "job_status": [
+      "success"
+     ],
+     "n": 10,
+     "correct": 7.0,
+     "accuracy": 0.7,
+     "errors": {
+      "agent timed out": 1,
+      "exception: AgentTimeoutError": 1,
+      "no answer file": 1
+     },
+     "cost_usd": 12.6796,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49164383301"
+     ],
+     "shas": {
+      "adapter": [
+       "e5a0aac5d3ad840403264db527b78d9db40b6809"
+      ],
+      "parity": [
+       "f03f19fdf3613feb4cee3fa4657fdb877efdf457"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "pilot",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker"
+     },
+     "dry_run": false
+    }
+   ]
+  }
+ },
+ "range_overlap": false,
+ "per_task": {
+  "B3-000": {
+   "original": [
+    1.0
+   ],
+   "harbor": [
+    0.0
+   ]
+  },
+  "B4-000": {
+   "original": [
+    1.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  },
+  "B5-000": {
+   "original": [
+    0.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  },
+  "D1-000": {
+   "original": [
+    0.0
+   ],
+   "harbor": [
+    0.0
+   ]
+  },
+  "E3-000": {
+   "original": [
+    0.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  },
+  "N1-000": {
+   "original": [
+    0.0
+   ],
+   "harbor": [
+    0.0
+   ]
+  },
+  "O2-000": {
+   "original": [
+    1.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  },
+  "P1-000": {
+   "original": [
+    1.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  },
+  "R1-000": {
+   "original": [
+    1.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  },
+  "T2-000": {
+   "original": [
+    0.0
+   ],
+   "harbor": [
+    1.0
+   ]
+  }
+ },
+ "disagreements": [
+  "B3-000",
+  "B5-000",
+  "E3-000",
+  "T2-000"
+ ],
+ "by_scenario": {
+  "B3": {
+   "original": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "B4": {
+   "original": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "B5": {
+   "original": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "D1": {
+   "original": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "E3": {
+   "original": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "N1": {
+   "original": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "O2": {
+   "original": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "P1": {
+   "original": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "R1": {
+   "original": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "T2": {
+   "original": {
+    "n": 1,
+    "mean": 0.0,
+    "sem": null,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "harbor": {
+    "n": 1,
+    "mean": 1.0,
+    "sem": null,
+    "min": 1.0,
+    "max": 1.0
+   }
+  }
+ }
+}
