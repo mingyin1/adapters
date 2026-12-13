@@ -1,0 +1,206 @@
+{
+ "summary": {
+  "n": 15,
+  "accuracy": 0.8,
+  "score": 0.85124,
+  "by_scenario": {
+   "E1": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "R1": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "E5": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "O2": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "P4": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "T3": {
+    "n": 1,
+    "acc": 0.0,
+    "score": 0.795212301240608
+   },
+   "D1": {
+    "n": 1,
+    "acc": 0.0,
+    "score": 0.0
+   },
+   "D3": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "B3": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 0.97337697
+   },
+   "R4": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "B5": {
+    "n": 1,
+    "acc": 0.0,
+    "score": 0.0
+   },
+   "O5": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "R7": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "N1": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "N2": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   }
+  },
+  "by_category": {
+   "economy": {
+    "n": 2,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "rules": {
+    "n": 3,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "ordering": {
+    "n": 2,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "positioning": {
+    "n": 1,
+    "acc": 1.0,
+    "score": 1.0
+   },
+   "targets": {
+    "n": 1,
+    "acc": 0.0,
+    "score": 0.795212301240608
+   },
+   "selection": {
+    "n": 2,
+    "acc": 0.5,
+    "score": 0.5
+   },
+   "combat": {
+    "n": 2,
+    "acc": 0.5,
+    "score": 0.486688485
+   },
+   "strategy": {
+    "n": 2,
+    "acc": 1.0,
+    "score": 1.0
+   }
+  },
+  "tokens_in": 0.0,
+  "tokens_out": 0.0,
+  "mean_latency_s": 193.96333333333334
+ },
+ "items": [
+  {
+   "id": "E1-007",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "R1-000",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "E5-007",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "O2-000",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "P4-007",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "T3-001",
+   "correct": 0,
+   "score": 0.7952
+  },
+  {
+   "id": "D1-000",
+   "correct": 0,
+   "score": 0.0
+  },
+  {
+   "id": "D3-000",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "B3-000",
+   "correct": 1,
+   "score": 0.9734
+  },
+  {
+   "id": "R4-001",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "B5-000",
+   "correct": 0,
+   "score": 0.0
+  },
+  {
+   "id": "O5-001",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "R7-005",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "N1-012",
+   "correct": 1,
+   "score": 1.0
+  },
+  {
+   "id": "N2-011",
+   "correct": 1,
+   "score": 1.0
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"id": "R6-001", "scoring": "exact", "status": "scored", "correct": 1, "score": 1.0, "answer": {"answer": [[10, 8], [4, 5], [4, 8]]}}

@@ -15,11 +15,11 @@
  "sides": {
   "original": {
    "stats": {
-    "n": 1,
-    "mean": 0.6666666666666666,
-    "sem": null,
-    "min": 0.6666666666666666,
-    "max": 0.6666666666666666
+    "n": 3,
+    "mean": 0.6777777777777777,
+    "sem": 0.029397236789606557,
+    "min": 0.6333333333333333,
+    "max": 0.7333333333333333
    },
    "runs": [
     {
@@ -63,16 +63,100 @@
       "HARBOR_ENV": "docker"
      },
      "dry_run": false
+    },
+    {
+     "run": 2,
+     "complete": true,
+     "shards": "2/2",
+     "job_status": [
+      "success"
+     ],
+     "n": 30,
+     "correct": 19.0,
+     "accuracy": 0.6333333333333333,
+     "errors": {
+      "agent timed out": 5,
+      "exception: AgentTimeoutError": 5,
+      "no answer file": 5
+     },
+     "cost_usd": 25.0155,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49169786726"
+     ],
+     "shas": {
+      "adapter": [
+       "e5a0aac5d3ad840403264db527b78d9db40b6809"
+      ],
+      "autotavern": [
+       "821fcff66bf2674c8c89606b8331c35698b4ebe8"
+      ],
+      "parity": [
+       "8bb041bca163b2bef5d8c55cbae588c33a6e9a78"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "parity",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker"
+     },
+     "dry_run": false
+    },
+    {
+     "run": 3,
+     "complete": true,
+     "shards": "2/2",
+     "job_status": [
+      "success"
+     ],
+     "n": 30,
+     "correct": 22.0,
+     "accuracy": 0.7333333333333333,
+     "errors": {
+      "agent timed out": 3,
+      "exception: AgentTimeoutError": 3,
+      "no answer file": 3
+     },
+     "cost_usd": 26.0373,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49169786726"
+     ],
+     "shas": {
+      "adapter": [
+       "e5a0aac5d3ad840403264db527b78d9db40b6809"
+      ],
+      "autotavern": [
+       "821fcff66bf2674c8c89606b8331c35698b4ebe8"
+      ],
+      "parity": [
+       "8bb041bca163b2bef5d8c55cbae588c33a6e9a78"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "parity",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker"
+     },
+     "dry_run": false
     }
    ]
   },
   "harbor": {
    "stats": {
-    "n": 1,
-    "mean": 0.6333333333333333,
-    "sem": null,
+    "n": 3,
+    "mean": 0.7222222222222222,
+    "sem": 0.048432210483785286,
     "min": 0.6333333333333333,
-    "max": 0.6333333333333333
+    "max": 0.8
    },
    "runs": [
     {
@@ -113,445 +197,809 @@
       "HARBOR_ENV": "docker"
      },
      "dry_run": false
+    },
+    {
+     "run": 2,
+     "complete": true,
+     "shards": "2/2",
+     "job_status": [
+      "success"
+     ],
+     "n": 30,
+     "correct": 24.0,
+     "accuracy": 0.8,
+     "errors": {
+      "agent timed out": 2,
+      "exception: AgentTimeoutError": 2,
+      "no answer file": 2
+     },
+     "cost_usd": 34.5485,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49169786726"
+     ],
+     "shas": {
+      "adapter": [
+       "e5a0aac5d3ad840403264db527b78d9db40b6809"
+      ],
+      "parity": [
+       "8bb041bca163b2bef5d8c55cbae588c33a6e9a78"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "parity",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker"
+     },
+     "dry_run": false
+    },
+    {
+     "run": 3,
+     "complete": true,
+     "shards": "2/2",
+     "job_status": [
+      "success"
+     ],
+     "n": 30,
+     "correct": 22.0,
+     "accuracy": 0.7333333333333333,
+     "errors": {
+      "agent timed out": 3,
+      "exception: AgentTimeoutError": 3,
+      "no answer file": 3
+     },
+     "cost_usd": 30.7426,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49169786726"
+     ],
+     "shas": {
+      "adapter": [
+       "e5a0aac5d3ad840403264db527b78d9db40b6809"
+      ],
+      "parity": [
+       "8bb041bca163b2bef5d8c55cbae588c33a6e9a78"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "parity",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker"
+     },
+     "dry_run": false
     }
    ]
   }
  },
- "range_overlap": false,
+ "range_overlap": true,
  "per_task": {
   "B3-000": {
    "original": [
+    1.0,
+    0.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "B4-000": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "B5-000": {
    "original": [
+    0.0,
+    0.0,
     0.0
    ],
    "harbor": [
+    1.0,
+    0.0,
     1.0
    ]
   },
   "B6-001": {
    "original": [
+    0.0,
+    0.0,
     0.0
    ],
    "harbor": [
+    0.0,
+    1.0,
     0.0
    ]
   },
   "D1-000": {
    "original": [
+    0.0,
+    0.0,
     0.0
    ],
    "harbor": [
-    1.0
+    1.0,
+    0.0,
+    0.0
    ]
   },
   "D2-002": {
    "original": [
-    0.0
+    0.0,
+    0.0,
+    1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "D3-000": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "D5-004": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "E1-007": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "E3-000": {
    "original": [
+    0.0,
+    0.0,
     0.0
    ],
    "harbor": [
+    0.0,
+    0.0,
     0.0
    ]
   },
   "E5-007": {
    "original": [
-    0.0
+    0.0,
+    1.0,
+    1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "N1-000": {
    "original": [
-    0.0
+    0.0,
+    0.0,
+    1.0
    ],
    "harbor": [
-    0.0
+    0.0,
+    0.0,
+    1.0
    ]
   },
   "N1-012": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    0.0,
+    1.0,
     0.0
    ]
   },
   "N1-016": {
    "original": [
-    1.0
+    1.0,
+    1.0,
+    0.0
    ],
    "harbor": [
+    0.0,
+    1.0,
     0.0
    ]
   },
   "N2-011": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "N2-022": {
    "original": [
+    0.0,
+    0.0,
     0.0
    ],
    "harbor": [
+    0.0,
+    0.0,
     0.0
    ]
   },
   "O2-000": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "O4-004": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
-    0.0
+    0.0,
+    1.0,
+    1.0
    ]
   },
   "O5-001": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
-    1.0
+    1.0,
+    1.0,
+    0.0
    ]
   },
   "P1-000": {
    "original": [
-    0.0
+    0.0,
+    0.0,
+    1.0
    ],
    "harbor": [
-    0.0
+    0.0,
+    1.0,
+    1.0
    ]
   },
   "P4-007": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "P5-005": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
-    0.0
+    0.0,
+    1.0,
+    1.0
    ]
   },
   "R1-000": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "R2-006": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "R4-001": {
    "original": [
-    0.0
+    0.0,
+    0.0,
+    1.0
    ],
    "harbor": [
+    0.0,
+    0.0,
     0.0
    ]
   },
   "R6-001": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "R7-005": {
    "original": [
+    1.0,
+    1.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "T2-000": {
    "original": [
+    1.0,
+    0.0,
     1.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "T3-001": {
    "original": [
-    1.0
+    1.0,
+    1.0,
+    0.0
    ],
    "harbor": [
+    1.0,
+    1.0,
     1.0
    ]
   },
   "T4-007": {
    "original": [
-    1.0
+    1.0,
+    1.0,
+    0.0
    ],
    "harbor": [
-    0.0
+    0.0,
+    1.0,
+    1.0
    ]
   }
  },
  "disagreements": [
+  "B3-000",
   "B5-000",
+  "B6-001",
   "D1-000",
   "D2-002",
   "E5-007",
   "N1-012",
   "N1-016",
   "O4-004",
+  "O5-001",
+  "P1-000",
   "P5-005",
-  "T4-007"
+  "R4-001",
+  "T2-000",
+  "T3-001"
  ],
  "by_scenario": {
   "B3": {
    "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "B4": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "B5": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 0.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 0.0,
     "max": 0.0
    },
    "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
     "max": 1.0
    }
   },
   "B6": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 0.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 0.0,
     "max": 0.0
    },
    "harbor": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
+    "n": 3,
+    "mean": 0.3333333333333333,
+    "sem": 0.33333333333333337,
     "min": 0.0,
-    "max": 0.0
+    "max": 1.0
    }
   },
   "D1": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 0.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 0.0,
     "max": 0.0
    },
    "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
+    "n": 3,
+    "mean": 0.3333333333333333,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
     "max": 1.0
    }
   },
   "D2": {
    "original": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
+    "n": 3,
+    "mean": 0.3333333333333333,
+    "sem": 0.33333333333333337,
     "min": 0.0,
-    "max": 0.0
+    "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "D3": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "D5": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "E1": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "E3": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 0.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 0.0,
     "max": 0.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 0.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 0.0,
     "max": 0.0
    }
   },
   "E5": {
    "original": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
     "min": 0.0,
-    "max": 0.0
+    "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "N1": {
    "original": {
+    "n": 9,
+    "mean": 0.6666666666666666,
+    "sem": 0.16666666666666666,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 9,
+    "mean": 0.3333333333333333,
+    "sem": 0.16666666666666666,
+    "min": 0.0,
+    "max": 1.0
+   }
+  },
+  "N2": {
+   "original": {
+    "n": 6,
+    "mean": 0.5,
+    "sem": 0.22360679774997896,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 6,
+    "mean": 0.5,
+    "sem": 0.22360679774997896,
+    "min": 0.0,
+    "max": 1.0
+   }
+  },
+  "O2": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "O4": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
     "n": 3,
     "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
+    "max": 1.0
+   }
+  },
+  "O5": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
+    "max": 1.0
+   }
+  },
+  "P1": {
+   "original": {
+    "n": 3,
+    "mean": 0.3333333333333333,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
+    "max": 1.0
+   }
+  },
+  "P4": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "P5": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
+    "max": 1.0
+   }
+  },
+  "R1": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "R2": {
+   "original": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "harbor": {
+    "n": 3,
+    "mean": 1.0,
+    "sem": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   }
+  },
+  "R4": {
+   "original": {
+    "n": 3,
+    "mean": 0.3333333333333333,
     "sem": 0.33333333333333337,
     "min": 0.0,
     "max": 1.0
@@ -564,244 +1012,84 @@
     "max": 0.0
    }
   },
-  "N2": {
-   "original": {
-    "n": 2,
-    "mean": 0.5,
-    "sem": 0.5,
-    "min": 0.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 2,
-    "mean": 0.5,
-    "sem": 0.5,
-    "min": 0.0,
-    "max": 1.0
-   }
-  },
-  "O2": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   }
-  },
-  "O4": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
-    "min": 0.0,
-    "max": 0.0
-   }
-  },
-  "O5": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   }
-  },
-  "P1": {
-   "original": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
-    "min": 0.0,
-    "max": 0.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
-    "min": 0.0,
-    "max": 0.0
-   }
-  },
-  "P4": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   }
-  },
-  "P5": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
-    "min": 0.0,
-    "max": 0.0
-   }
-  },
-  "R1": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   }
-  },
-  "R2": {
-   "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
-    "max": 1.0
-   }
-  },
-  "R4": {
-   "original": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
-    "min": 0.0,
-    "max": 0.0
-   },
-   "harbor": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
-    "min": 0.0,
-    "max": 0.0
-   }
-  },
   "R6": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "R7": {
    "original": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "T2": {
    "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "T3": {
    "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
+    "n": 3,
     "mean": 1.0,
-    "sem": null,
+    "sem": 0.0,
     "min": 1.0,
     "max": 1.0
    }
   },
   "T4": {
    "original": {
-    "n": 1,
-    "mean": 1.0,
-    "sem": null,
-    "min": 1.0,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
+    "min": 0.0,
     "max": 1.0
    },
    "harbor": {
-    "n": 1,
-    "mean": 0.0,
-    "sem": null,
+    "n": 3,
+    "mean": 0.6666666666666666,
+    "sem": 0.33333333333333337,
     "min": 0.0,
-    "max": 0.0
+    "max": 1.0
    }
   }
  }

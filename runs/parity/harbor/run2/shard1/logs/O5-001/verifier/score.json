@@ -1,0 +1,10 @@
+{
+  "id": "O5-001",
+  "scoring": "value_map_str",
+  "status": "scored",
+  "correct": 1,
+  "score": 1.0,
+  "answer": {
+    "answer": "ABCD"
+  }
+}

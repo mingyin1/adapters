@@ -1,0 +1,10 @@
+{
+  "id": "B4-000",
+  "scoring": "numeric_rel",
+  "status": "scored",
+  "correct": 1,
+  "score": 0.996675,
+  "answer": {
+    "answer": 5.833333333333333
+  }
+}
