@@ -1,13 +1,10 @@
 # Uploads the TavernBench parity and oracle results to Hugging Face (adapter docs, step 7).
-# It runs when this file changes on parity-ci (mode auto), or by hand from the Actions tab.
-# It needs the HF_TOKEN repository secret: a Hugging Face token of type "write". See
-# parity/upload_hf.py for the modes; a second run reuses the PR it opened.
+# Run it by hand from the Actions tab (it ran on Dec 13, 2026: shared-dataset PR #355, files in
+# Kevin355/tavernbench-parity-experiments). It needs the HF_TOKEN repository secret: a Hugging
+# Face token of type "write". See parity/upload_hf.py for the modes; a second run reuses the PR.
 name: Parity upload to Hugging Face
 
 on:
-  push:
-    branches: [parity-ci]
-    paths: [.github/workflows/parity-hf-upload.yml]
   workflow_dispatch:
     inputs:
       mode:
@@ -82,6 +79,7 @@ jobs:
           MODE: ${{ inputs.mode || 'auto' }}
           PR_NUMBER: ${{ inputs.pr || '' }}
         run: |
+          set -o pipefail
           pr_args=()
           if [ -n "$PR_NUMBER" ]; then pr_args=(--pr "$PR_NUMBER"); fi
           uv run --no-project --with "huggingface_hub>=0.34" python parity/upload_hf.py \
