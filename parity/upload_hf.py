@@ -66,7 +66,8 @@ def main() -> None:
             )
             result["uploaded_to"] = result["parity_pr"]
         except HfHubHTTPError as exc:
-            result["official_upload_error"] = str(exc).splitlines()[0][:300]
+            reason = getattr(exc, "server_message", "") or ""
+            result["official_upload_error"] = (str(exc).splitlines()[0] + (f" ({reason.strip()})" if reason else ""))[:600]
             if args.mode == "official":
                 print(json.dumps(result, indent=1))
                 sys.exit(1)
