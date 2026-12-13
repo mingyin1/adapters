@@ -1,0 +1,85 @@
+# Uploads the TavernBench parity and oracle results to Hugging Face (adapter docs, step 7).
+# Run it by hand from the Actions tab. It needs the HF_TOKEN repository secret: a Hugging
+# Face token of type "write". See parity/upload_hf.py for the modes.
+name: Parity upload to Hugging Face
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto: the shared dataset, else your own; official: shared only; own: your own only"
+        type: choice
+        options: [auto, official, own]
+        default: auto
+      pr:
+        description: "Number of an existing PR on harborframework/parity-experiments to reuse (optional)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out the parity scripts
+        uses: actions/checkout@v4
+
+      - name: Check that the token is set
+        env:
+          HAS_HF: ${{ secrets.HF_TOKEN != '' }}
+        run: |
+          if [ "$HAS_HF" != true ]; then
+            echo "::error::add the HF_TOKEN repository secret first"
+            exit 1
+          fi
+
+      - name: Download run 1 (workflow run 49166516240)
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 49166516240
+          github-token: ${{ github.token }}
+          path: artifacts
+
+      - name: Download runs 2 and 3 (workflow run 49169786726)
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 49169786726
+          github-token: ${{ github.token }}
+          path: artifacts
+
+      - name: Download the oracle job (workflow run 45032513744)
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 45032513744
+          name: tavernbench-oracle-eval
+          github-token: ${{ github.token }}
+          path: artifacts/tavernbench-oracle-eval
+
+      - name: Assemble the upload
+        run: |
+          ls artifacts
+          python3 parity/make_hf_bundle.py --artifacts artifacts --out bundle
+
+      - name: Remove secret values
+        env:
+          SECRET_VALUES: ${{ secrets.TB_API_KEY }} ${{ secrets.HF_TOKEN }} ${{ secrets.DAYTONA_API_KEY }}
+        run: python3 parity/redact.py bundle
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Upload
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          PR_NUMBER: ${{ inputs.pr }}
+        run: |
+          pr_args=()
+          if [ -n "$PR_NUMBER" ]; then pr_args=(--pr "$PR_NUMBER"); fi
+          uv run --no-project --with "huggingface_hub>=0.34" python parity/upload_hf.py \
+            --bundle bundle/adapters/tavernbench --mode "$MODE" "${pr_args[@]}" | tee upload.json
+          { echo '```json'; cat upload.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
