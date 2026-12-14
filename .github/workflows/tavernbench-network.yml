@@ -20,14 +20,14 @@ on:
     inputs:
       ref:
         description: Branch or commit of the adapter to test
-        default: tb-isolation
+        default: tavernbench-adapter
 
 permissions:
   contents: read
 
 env:
   HARBOR_VERSION: "0.27.0"
-  ADAPTER_REF: ${{ inputs.ref || 'tb-isolation' }}
+  ADAPTER_REF: ${{ inputs.ref || 'tavernbench-adapter' }}
 
 jobs:
   canary:
