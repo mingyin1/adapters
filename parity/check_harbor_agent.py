@@ -12,8 +12,15 @@ environment that records every `exec` call Harbor would send to the task contain
 bash script, the environment, the user and the working directory). These calls are
 compared with what tavernbench.run_agent sends with `docker exec`, under every
 credential setup (API key or auth token, default or custom endpoint), with dummy
-credentials and a clean environment. With --tasks, the instruction Harbor gives each task
-is also compared with the text run_agent reads.
+credentials and a clean environment. As in a Harbor trial, the agent is first told
+whether the agent phase's network policy turns its web tools off.
+
+The network is compared too: for every task and credential setup, Harbor's own trial
+code (Trial._network_plan) gives the agent phase's policy, which must be an allowlist of
+exactly the hosts run_agent allows by default (allowed_hosts()). Every task must also
+grade in a separate verifier environment and carry only /app/answer.json to it. With
+--tasks, the instruction Harbor gives each task is also compared with the text run_agent
+reads.
 
 Prints agent_flags, agent_model and harbor_agent_args (for $GITHUB_OUTPUT) and exits 0
 when everything matches; prints the differences to stderr and exits 1 otherwise.
@@ -36,8 +43,13 @@ import plan  # noqa: E402
 from harbor.agents.factory import AgentFactory  # noqa: E402
 from harbor.cli.utils import parse_kwargs  # noqa: E402
 from harbor.models.agent.context import AgentContext  # noqa: E402
+from harbor.models.task.config import VerifierEnvironmentMode  # noqa: E402
 from harbor.models.task.task import Task  # noqa: E402
 from harbor.models.trial.config import AgentConfig  # noqa: E402
+from harbor.models.trial.config import EnvironmentConfig as TrialEnvironmentConfig  # noqa: E402
+from harbor.models.trial.config import VerifierConfig as TrialVerifierConfig  # noqa: E402
+from harbor.trial.network_policy import NetworkMode  # noqa: E402
+from harbor.trial.trial import Trial  # noqa: E402
 
 INSTRUCTION = 'Line one with "quotes", $dollar, `ticks`, \\backslash and {braces}.\nLine two.\n'
 DUMMY_KEY = "sk-parity-check-dummy-key-0123456789"
@@ -118,13 +130,56 @@ def describe_env_diff(harbor: dict[str, str], ours: dict[str, str]) -> str:
     return "; ".join(parts)
 
 
-def check_scenario(ra, model_name: str, kwargs: dict, values: dict[str, str]):
+def network_plan(task: Task, config: AgentConfig, agent):
+    """The trial's network plan for this task and agent, from Harbor's own Trial code."""
+    trial = SimpleNamespace(
+        task=task,
+        config=SimpleNamespace(
+            agent=config,
+            environment=TrialEnvironmentConfig(),
+            verifier=TrialVerifierConfig(),
+            install_only=False,
+            is_regrade=False,
+        ),
+        agent=agent,
+        user_agent=None,
+        logger=SimpleNamespace(warning=lambda *a, **k: None, debug=lambda *a, **k: None),
+        _warned_inference_agents=set(),
+    )
+    # Docker with egress control changes the policy at run time, as on the runners.
+    return Trial._network_plan(trial, None, dynamic_network_policy=True)
+
+
+def check_network(ra, tasks: list[Task], config: AgentConfig, agent) -> list[str]:
+    problems = []
+    expected = ra.allowed_hosts()
+    for task in tasks:
+        plan_ = network_plan(task, config, agent)
+        phase = plan_.agent_phase
+        if phase.network_mode != NetworkMode.ALLOWLIST or sorted(phase.allowed_hosts) != sorted(expected):
+            problems.append(
+                f"{task.name}: Harbor's agent phase allows {phase.network_mode.value} "
+                f"{phase.allowed_hosts}, run_agent allows {expected}"
+            )
+    return problems
+
+
+def check_scenario(ra, model_name: str, kwargs: dict, values: dict[str, str], tasks: list[Task]):
     """Return (problems, flags, model) for one credential setup."""
     set_clean_environment(values)
     config = AgentConfig(name="claude-code", model_name=model_name, kwargs=kwargs)
     agent = AgentFactory.create_agent_from_config(config, logs_dir=Path(tempfile.mkdtemp()))
     environment = RecordingEnvironment()
-    asyncio.run(agent.run(INSTRUCTION, environment, AgentContext()))
+    web_tools_off = True
+    if tasks:
+        # What Trial._configure_web_tools tells the agent before the agent phase.
+        web_tools_off = network_plan(tasks[0], config, agent).agent_phase.network_mode != NetworkMode.PUBLIC
+
+    async def run_agent_phase():
+        await agent.set_web_tools_disabled(web_tools_off, environment)
+        await agent.run(INSTRUCTION, environment, AgentContext())
+
+    asyncio.run(run_agent_phase())
 
     flags = agent.build_cli_flags()
     model = agent._resolved_model_name()
@@ -155,18 +210,39 @@ def check_scenario(ra, model_name: str, kwargs: dict, values: dict[str, str]):
         # when neither is given.
         if call.user is not None or call.cwd is not None:
             problems.append(f"Harbor set user={call.user!r} cwd={call.cwd!r}; run_agent sets neither")
+    if tasks:
+        found = check_network(ra, tasks, config, agent)
+        problems += found[:5] + ([f"... and {len(found) - 5} more"] if len(found) > 5 else [])
     return problems, flags, model
 
 
-def check_instructions(ra, tasks: Path) -> list[str]:
+def load_tasks(tasks: Path) -> list[Task]:
+    return [Task(p) for p in sorted(tasks.iterdir()) if (p / "task.toml").is_file()]
+
+
+def check_instructions(ra, tasks: Path, loaded: list[Task]) -> list[str]:
     problems = []
-    task_dirs = sorted(p for p in tasks.iterdir() if (p / "task.toml").is_file())
-    for task_dir in task_dirs:
-        harbor_text = Task(task_dir).instruction
-        our_text = ra.read_instruction(tasks, task_dir.name)
-        if harbor_text != our_text:
-            problems.append(f"{task_dir.name}: Harbor's instruction differs from instruction.md")
-    print(f"instructions: {len(task_dirs) - len(problems)}/{len(task_dirs)} identical", file=sys.stderr)
+    for task in loaded:
+        our_text = ra.read_instruction(tasks, task.task_dir.name)
+        if task.instruction != our_text:
+            problems.append(f"{task.task_dir.name}: Harbor's instruction differs from instruction.md")
+    print(f"instructions: {len(loaded) - len(problems)}/{len(loaded)} identical", file=sys.stderr)
+    return problems
+
+
+def check_grading(loaded: list[Task]) -> list[str]:
+    """Every task grades in its own verifier environment, which gets only the answer."""
+    problems, bad = [], set()
+    for task in loaded:
+        config = task.config
+        if config.verifier.environment_mode != VerifierEnvironmentMode.SEPARATE:
+            problems.append(f"{task.name}: verifier environment_mode is {config.verifier.environment_mode}")
+            bad.add(task.name)
+        sources = [a if isinstance(a, str) else a.source for a in config.artifacts]
+        if sources != ["/app/answer.json"]:
+            problems.append(f"{task.name}: artifacts are {sources}")
+            bad.add(task.name)
+    print(f"grading: {len(loaded) - len(bad)}/{len(loaded)} tasks grade separately on /app/answer.json alone", file=sys.stderr)
     return problems
 
 
@@ -183,12 +259,13 @@ def main() -> None:
     model_name = f"{cfg['MODEL_PROVIDER']}/{cfg['MODEL'] or PLACEHOLDER_MODEL}"
     print(f"Harbor agent: claude-code -m {model_name} --ak {' --ak '.join(ak)}", file=sys.stderr)
 
+    loaded = load_tasks(args.tasks) if args.tasks else []
     saved = dict(os.environ)
     problems: list[str] = []
     results = set()
     try:
         for name, values in SCENARIOS.items():
-            found, flags, model = check_scenario(ra, model_name, kwargs, values)
+            found, flags, model = check_scenario(ra, model_name, kwargs, values, loaded)
             results.add((flags, model))
             print(f"{name}: {'same' if not found else 'DIFFERENT'}", file=sys.stderr)
             problems += [f"[{name}] {p}" for p in found]
@@ -198,7 +275,9 @@ def main() -> None:
     if len(results) != 1:
         problems.append(f"flags or model depend on the credential setup: {sorted(results)}")
     if args.tasks:
-        problems += check_instructions(ra, args.tasks)
+        print(f"network: agent phase allowlist checked for {len(loaded)} tasks per setup", file=sys.stderr)
+        problems += check_instructions(ra, args.tasks, loaded)
+        problems += check_grading(loaded)
 
     if problems:
         for p in problems:

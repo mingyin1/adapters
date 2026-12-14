@@ -179,6 +179,17 @@ def summarize(label_dir: Path) -> tuple[dict, str]:
         for side, outcomes in values.items():
             by_scenario[scenario][side].extend(outcomes)
 
+    # Each job checks the agent's network sandbox before its agents start.
+    network_checks = {}
+    for side in SIDES:
+        for shard in sorted((label_dir / side).glob("run*/shard*")):
+            check = shard / "network_check.txt"
+            status = "missing"
+            if check.is_file():
+                last = check.read_text(encoding="utf-8", errors="replace").strip().splitlines()[-1:]
+                status = "passed" if last and last[0].strip().endswith("passed") else "failed"
+            network_checks[f"{side}/{shard.parent.name}/{shard.name}"] = status
+
     fingerprints = {json.dumps(r["fingerprint"], sort_keys=True)
                     for s in SIDES for r in sides[s]["runs"] if r["fingerprint"]}
     fp = json.loads(next(iter(fingerprints))) if len(fingerprints) == 1 else None
@@ -194,6 +205,7 @@ def summarize(label_dir: Path) -> tuple[dict, str]:
         "per_task": {t: per_task[t] for t in sorted(per_task)},
         "disagreements": disagree,
         "by_scenario": {k: {s: stats(v[s]) for s in SIDES} for k, v in sorted(by_scenario.items())},
+        "network_checks": network_checks,
     }
     return data, render(data, sides, task_info)
 
@@ -207,7 +219,8 @@ def render(data: dict, sides: dict, task_info: dict) -> str:
     if fp:
         out += [f"Model `{fp['MODEL_PROVIDER']}/{fp['MODEL']}` · Claude Code `{fp['CLAUDE_CODE_VERSION']}` · "
                 f"reasoning effort `{fp['REASONING_EFFORT'] or 'default'}` · Harbor `{fp['HARBOR_VERSION']}` "
-                f"(`{fp['HARBOR_ENV']}`) · tasks: `{fp['TASKS']}`", ""]
+                f"(`{fp['HARBOR_ENV']}`) · tasks: `{fp['TASKS']}` · agent network: "
+                f"{'model API only' if fp.get('AGENT_NETWORK') == 'model-api' else 'unrestricted'}", ""]
     if not data["settings_consistent"]:
         out += ["**Warning:** the runs under this label were made with different settings.", ""]
 
@@ -233,6 +246,15 @@ def render(data: dict, sides: dict, task_info: dict) -> str:
     if data["range_overlap"] is not None:
         out += [f"Run-score ranges overlap: **{'yes' if data['range_overlap'] else 'no'}** "
                 "(the match criterion, meant for three runs per side).", ""]
+
+    checks = data.get("network_checks") or {}
+    if checks:
+        passed = sum(v == "passed" for v in checks.values())
+        out += ["## Network checks", "",
+                f"Before its agents started, each job checked from inside a task container that only "
+                f"the model API answered: passed in {passed} of {len(checks)} jobs."]
+        out += [f"- {k}: {v}" for k, v in checks.items() if v != "passed"]
+        out.append("")
 
     out += ["## Errors", ""]
     for side in SIDES:

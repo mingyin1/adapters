@@ -63,6 +63,7 @@ def row_for(trial_dir: Path) -> dict:
         ],
         "verifier_status": details.get("status"),
         "verifier_answer": details.get("answer"),
+        "verifier_environment_mode": getattr(trial.verifier_environment_mode, "value", trial.verifier_environment_mode),
         "agent_version": trial.agent_info.version,
         "model": model_info.name if model_info else None,
         "agent_result_subtype": result.get("subtype"),

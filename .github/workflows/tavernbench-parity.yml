@@ -142,6 +142,31 @@ jobs:
           python3 parity/plan.py select --tasks datasets/tavernbench --shard "$SHARD" \
             --copy-to datasets/selected --ids-out selected_ids.txt
 
+      - name: Check the agent's network sandbox
+        timeout-minutes: 20
+        env:
+          TB_API_KEY: ${{ needs.plan.outputs.dry_run != 'true' && secrets.TB_API_KEY || '' }}
+          TB_BASE_URL: ${{ needs.plan.outputs.dry_run != 'true' && secrets.TB_BASE_URL || '' }}
+        run: |
+          set -o pipefail
+          if [ "$HARBOR_ENV" != docker ]; then
+            echo "::error::the network check supports HARBOR_ENV=docker only"; exit 1
+          fi
+          # The host Harbor adds to the tasks' empty agent allowlist for Claude Code:
+          # that of ANTHROPIC_BASE_URL as agent_env.sh sets it, else api.anthropic.com.
+          host="$(source parity/agent_env.sh > /dev/null && "$(uv tool dir)/harbor/bin/python" -c \
+            'import os; from harbor.trial.network_policy import inference_endpoint_host as h; print(h(os.environ.get("ANTHROPIC_BASE_URL") or "https://api.anthropic.com"))')"
+          test -n "$host" && test "$host" != None
+          # Harbor's oracle runs a probe in the agent phase of one selected task, with the
+          # same allowlist, then writes the reference answer.
+          python3 parity/make_controls.py canary datasets/selected canary \
+            --task "$(head -1 selected_ids.txt | tr '[:upper:]' '[:lower:]')"
+          harbor run -p canary -a oracle --allow-agent-host "$host" -n 1 \
+            --job-name network-check -o network-jobs --quiet --yes
+          mkdir -p "$OUT"
+          python3 parity/make_controls.py check-canary network-jobs/network-check --allowed "$host" \
+            | tee "$OUT/network_check.txt"
+
       - name: Run Harbor
         id: run
         timeout-minutes: 330
@@ -256,6 +281,13 @@ jobs:
             --build-arg "CLAUDE_CODE_VERSION=$CLAUDE_CODE_VERSION" \
             -t "tavernbench-agent:$CLAUDE_CODE_VERSION" autotavern/tavernbench/harbor_parity
 
+      - name: Build Harbor's egress-control sidecar image
+        run: |
+          # The same build context Harbor's Docker environment uses for its sidecar.
+          context="$("$(uv tool dir)/harbor/bin/python" -c \
+            'from harbor.environments.docker import EGRESS_CONTROL_SIDECAR_CONTEXT_PATH as p; print(p)')"
+          docker build -t "tavernbench-egress:harbor-$HARBOR_VERSION" "$context"
+
       - name: Run the agent on the original harness
         id: run
         timeout-minutes: 330
@@ -266,12 +298,18 @@ jobs:
           AGENT_FLAGS: ${{ needs.plan.outputs.agent_flags }}
           AGENT_MODEL: ${{ needs.plan.outputs.agent_model }}
         run: |
+          set -o pipefail
           image="tavernbench-agent:$CLAUDE_CODE_VERSION"  # agent_env.sh removes CLAUDE_* variables
+          egress="tavernbench-egress:harbor-$HARBOR_VERSION"
           source "$GITHUB_WORKSPACE/parity/agent_env.sh"
           mkdir -p "$GITHUB_WORKSPACE/$OUT"
+          # The agent may reach only the model API host (that of ANTHROPIC_BASE_URL), as on
+          # the Harbor side; first check that from inside a container started the same way.
+          python -m tavernbench.run_agent --check-network --image "$image" --egress-image "$egress" \
+            | tee "$GITHUB_WORKSPACE/$OUT/network_check.txt"
           python -m tavernbench.run_agent --set data/eval \
             --harbor-tasks "$GITHUB_WORKSPACE/datasets/tavernbench" \
-            --image "$image" --model "$AGENT_MODEL" \
+            --image "$image" --egress-image "$egress" --model "$AGENT_MODEL" \
             --cli-flags="$AGENT_FLAGS" --out "$GITHUB_WORKSPACE/$OUT/answers.jsonl" \
             --jobs "$N_CONCURRENT" --keep-logs \
             --ids "$(paste -sd, "$GITHUB_WORKSPACE/selected_ids.txt")"
@@ -343,8 +381,11 @@ jobs:
         run: |
           mkdir -p downloads
           python3 ci/parity/publish.py --downloads downloads --results results --results-dir "$RESULTS_DIR"
+          python3 ci/parity/network_scan.py "results/$RESULTS_DIR" \
+            --json "results/$RESULTS_DIR/network_use.json" --markdown "results/$RESULTS_DIR/network_use.md"
           python3 ci/parity/redact.py results
           cat "results/$RESULTS_DIR/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          { echo; echo "### Network use in the agent logs"; echo; cat "results/$RESULTS_DIR/network_use.md"; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit and push
         working-directory: results
