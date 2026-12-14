@@ -76,6 +76,15 @@ jobs:
           github-token: ${{ github.token }}
           path: controls-b
 
+      - name: Download the network canary (workflow run 49210369102, on the adapter PR branch)
+        if: inputs.mode != 'card'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 49210369102
+          name: network-canary
+          github-token: ${{ github.token }}
+          path: canary
+
       - name: Put the oracle job and the controls in place
         if: inputs.mode != 'card'
         run: |
@@ -84,7 +93,11 @@ jobs:
           mkdir -p artifacts/controls
           { echo "# TavernBench grading controls"; echo
             echo "Workflow runs: https://github.com/${GITHUB_REPOSITORY}/actions/runs/49197969747 and https://github.com/${GITHUB_REPOSITORY}/actions/runs/49205038749 (reruns of two interrupted jobs)."; echo
-            python3 parity/controls_summary.py controls-a controls-b; } > artifacts/controls/README.md
+            python3 parity/controls_summary.py controls-a controls-b
+            echo
+            echo "Network canary (https://github.com/${GITHUB_REPOSITORY}/actions/runs/49210369102): Harbor's oracle probes the network in the"
+            echo "agent phase of r1-000, with the parity API host allowed and with no host allowed; canary-*.txt hold the results."; } > artifacts/controls/README.md
+          cp canary/canary-*.txt artifacts/controls/
           cat artifacts/controls/README.md
           # Per-check results, table images and wrong-answer lists; the reruns replace the interrupted jobs.
           for dir in controls-a controls-b; do
