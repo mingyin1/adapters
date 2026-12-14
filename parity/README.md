@@ -88,12 +88,14 @@ has a six-hour limit and runs `N_CONCURRENT` agents at a time.
 
 ## Grading controls
 
-The workflow **TavernBench controls** (`.github/workflows/tavernbench-controls.yml`) checks the
+The workflow **TavernBench controls** (`.github/workflows/tavernbench-controls.yml`, started by hand) checks the
 adapter's grading with Harbor and Docker: the oracle on the `eval` and `full` splits (every reward
 1), Harbor's `nop` agent on `eval` (every reward 0), a well-formed wrong answer for every task of
-`eval` and `full` (every reward 0; `make_controls.py wrong`), and the network canary with and
-without the model API host allowed. A push that changes the workflow or `make_controls.py` starts
-it.
+`eval` and `full` (every reward 0; `make_controls.py wrong`). The workflow **TavernBench network
+canary** (`.github/workflows/tavernbench-network.yml`) runs the network canary with and without the
+model API host allowed; a push that changes it or `make_controls.py` starts it. The canary's probe
+does not follow redirects: a redirect is an answer from the host tried (the parity API answers `/`
+with one), and its target may be a host the sandbox blocks.
 
 ## Files
 

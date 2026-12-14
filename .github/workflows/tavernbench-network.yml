@@ -1,0 +1,92 @@
+# Network canary for the TavernBench adapter: Harbor's oracle runs, in the agent phase of
+# one task, a solution that tries to reach several hosts from the agent's container, then
+# writes the reference answer (parity/make_controls.py canary). It runs twice:
+#
+#   with --allow-agent-host app.ppapi.ai   the parity API host, as Harbor allows it for
+#                                          Claude Code: only that host may answer
+#   with no host added                     no host may answer
+#
+# Each run must also leave no /tests in the agent's container and score reward 1.
+# This workflow lives only on the fork's `parity-ci` branch and is not part of the adapter
+# pull request. A push that changes it or parity/make_controls.py starts a run; so does a
+# manual dispatch with another adapter ref.
+name: TavernBench network canary
+
+on:
+  push:
+    branches: [parity-ci]
+    paths: [.github/workflows/tavernbench-network.yml, parity/make_controls.py]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or commit of the adapter to test
+        default: tb-isolation
+
+permissions:
+  contents: read
+
+env:
+  HARBOR_VERSION: "0.27.0"
+  ADAPTER_REF: ${{ inputs.ref || 'tb-isolation' }}
+
+jobs:
+  canary:
+    name: network canary
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out the control scripts
+        uses: actions/checkout@v4
+
+      - name: Check out the adapter
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.ADAPTER_REF }}
+          path: adapter
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install Harbor
+        run: uv tool install "harbor==${HARBOR_VERSION}"
+
+      - name: Build the canary task
+        run: |
+          (cd adapter/src/tavernbench && uv run tavernbench --split parity --output-dir "$GITHUB_WORKSPACE/datasets/parity")
+          python3 parity/make_controls.py canary datasets/parity canary --task r1-000
+
+      - name: "Agent phase with the parity API host allowed, as Harbor allows it for Claude Code"
+        run: |
+          set -o pipefail
+          harbor run -p canary -a oracle --allow-agent-host app.ppapi.ai -n 1 \
+            --job-name canary-model-api -o jobs --quiet --yes
+          sudo chown -R "$(id -u):$(id -g)" jobs 2>/dev/null || true
+          python3 parity/make_controls.py check-canary jobs/canary-model-api --allowed app.ppapi.ai \
+            | tee canary-model-api.txt
+          python3 -c "import json,sys; r=json.load(open(sys.argv[1])); v=r['verifier_result']['rewards']['reward']; m=r.get('verifier_environment_mode'); print('reward', v, 'verifier', m); sys.exit(v != 1 or m != 'separate')" \
+            jobs/canary-model-api/*/result.json | tee -a canary-model-api.txt
+
+      - name: Agent phase with no host allowed
+        if: always()
+        run: |
+          set -o pipefail
+          harbor run -p canary -a oracle -n 1 --job-name canary-no-host -o jobs --quiet --yes
+          sudo chown -R "$(id -u):$(id -g)" jobs 2>/dev/null || true
+          python3 parity/make_controls.py check-canary jobs/canary-no-host | tee canary-no-host.txt
+
+      - name: Write the summary
+        if: always()
+        run: |
+          for name in canary-model-api canary-no-host; do
+            echo "### $name"; echo; echo '```'; cat "$name.txt" 2>/dev/null || echo "missing"; echo '```'; echo
+          done >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the canary jobs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: network-canary
+          path: |
+            jobs
+            canary-*.txt
+          if-no-files-found: warn

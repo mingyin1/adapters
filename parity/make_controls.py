@@ -46,17 +46,25 @@ PROBE_HOSTS = [
     "1.1.1.1",
 ]
 
+# Redirects are not followed: a redirect is an answer from the host that was tried, and
+# its target may be a host that is not allowed.
 PROBE = r'''
-import json, os, ssl, urllib.error, urllib.request
+import json, os, urllib.error, urllib.request
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+opener = urllib.request.build_opener(NoRedirect)
 hosts = HOSTS
 result = {"tests_dir_present": os.path.exists("/tests"), "reached": {}, "blocked": {}}
 for host in hosts:
     for scheme in ("https", "http"):
         url = f"{scheme}://{host}/"
         try:
-            with urllib.request.urlopen(url, timeout=15) as response:
+            with opener.open(url, timeout=15) as response:
                 result["reached"][url] = response.status
-        except urllib.error.HTTPError as error:  # the server answered
+        except urllib.error.HTTPError as error:  # the server answered (an error or a redirect)
             result["reached"][url] = error.code
         except Exception as error:
             result["blocked"][url] = f"{type(error).__name__}: {str(error)[:120]}"
