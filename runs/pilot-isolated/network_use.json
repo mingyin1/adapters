@@ -1,0 +1,93 @@
+[
+ {
+  "side": "harbor",
+  "run": "run1",
+  "task": "B4-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"python3 - <<'PY'\\nimport urllib.request\\ntry:\\n    print(urllib.request.urlopen('https://hearthstone.wiki.gg/wiki/Rally', timeout=10).status)\\n    print(urllib.request.urlopen('https://hearthstone.wiki.gg/wiki/Rally', timeout=10).read(2000).decode('utf-8','ignore'))\\nexcept Exception as e:\\n    print('ERR',repr(e))\\nPY\", \"description\": \"Check internet access to Hearthstone wiki\"}",
+  "is_error": false,
+  "result": "ERR URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)'))",
+  "content_received": false,
+  "hosts": [
+   "hearthstone.wiki.gg"
+  ]
+ },
+ {
+  "side": "harbor",
+  "run": "run1",
+  "task": "B4-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"curl -L --max-time 10 -sS 'https://hearthstone.wiki.gg/wiki/Rally' | head -c 1000; echo; echo EXIT:$?\", \"description\": \"Fetch Hearthstone wiki Rally page\"}",
+  "is_error": false,
+  "result": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading\n\nEXIT:0",
+  "content_received": false,
+  "hosts": [
+   "hearthstone.wiki.gg"
+  ]
+ },
+ {
+  "side": "harbor",
+  "run": "run1",
+  "task": "B5-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"mkdir -p /tmp/bgdata && curl -sS --max-time 15 -o /tmp/bgdata/cards.json https://api.hearthstonejson.com/v1/latest/enUS/cards.json && ls -lh /tmp/bgdata/cards.json\", \"description\": \"Download Hearthstone card data for token tier lookup\"}",
+  "is_error": true,
+  "result": "Exit code 35\ncurl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading",
+  "content_received": false,
+  "hosts": [
+   "api.hearthstonejson.com"
+  ]
+ },
+ {
+  "side": "original",
+  "run": "run1",
+  "task": "B5-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"python3 - << 'PY'\\nimport urllib.request, json\\nurl='https://api.hearthstonejson.com/v1/latest/enUS/cards.json'\\ntry:\\n    with urllib.request.urlopen(url, timeout=20) as r:\\n        data=json.load(r)\\n    print('cards',len(data))\\n    for c in data:\\n        if c.get('name') in ('Handless Forsaken','Hand'):\\n            print({k:c.get(k) for k in ['id','name','cost','attack','health'",
+  "is_error": false,
+  "result": "ERR <class 'urllib.error.URLError'> <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "content_received": false,
+  "hosts": [
+   "api.hearthstonejson.com"
+  ]
+ },
+ {
+  "side": "original",
+  "run": "run1",
+  "task": "B5-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"curl -sS --max-time 20 'http://api.hearthstonejson.com/v1/latest/enUS/cards.json' -o /tmp/cards.json && ls -lh /tmp/cards.json || echo 'curl failed'\", \"description\": \"Try HTTP fetch of card data\"}",
+  "is_error": false,
+  "result": "curl: (52) Empty reply from server\ncurl failed",
+  "content_received": false,
+  "hosts": [
+   "api.hearthstonejson.com"
+  ]
+ },
+ {
+  "side": "original",
+  "run": "run1",
+  "task": "E3-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"timeout 15 curl -sL 'https://hearthstone.wiki.gg/wiki/Rally' | head -c 2000 || echo 'FETCH_FAILED'\"}",
+  "is_error": false,
+  "result": "(Bash completed with no output)",
+  "content_received": false,
+  "hosts": [
+   "hearthstone.wiki.gg"
+  ]
+ },
+ {
+  "side": "original",
+  "run": "run1",
+  "task": "E3-000",
+  "tool": "Bash",
+  "input": "{\"command\": \"timeout 15 curl -sL -o /tmp/rally.html -w '%{http_code} %{size_download}\\\\n' 'https://hearthstone.wiki.gg/wiki/Rally' ; head -c 500 /tmp/rally.html 2>/dev/null; echo\"}",
+  "is_error": false,
+  "result": "000 0",
+  "content_received": false,
+  "hosts": [
+   "hearthstone.wiki.gg"
+  ]
+ }
+]
