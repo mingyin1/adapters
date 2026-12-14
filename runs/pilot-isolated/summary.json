@@ -1,0 +1,80 @@
+{
+ "label": "pilot-isolated",
+ "dry_run": false,
+ "settings": {
+  "AGENT_NETWORK": "model-api",
+  "BASE_URL": "https://app.ppapi.ai",
+  "CLAUDE_CODE_VERSION": "2.1.330",
+  "HARBOR_ENV": "docker",
+  "HARBOR_VERSION": "0.27.0",
+  "MODEL": "deepseek-v4.1-flash",
+  "MODEL_PROVIDER": "anthropic",
+  "REASONING_EFFORT": "",
+  "TASKS": "pilot"
+ },
+ "settings_consistent": true,
+ "sides": {
+  "original": {
+   "stats": {
+    "n": 0
+   },
+   "runs": [
+    {
+     "run": 1,
+     "complete": false,
+     "shards": "1/1",
+     "job_status": [
+      "failure"
+     ],
+     "n": 10,
+     "correct": 0.0,
+     "accuracy": 0.0,
+     "errors": {
+      "no result (counted as 0)": 10,
+      "not graded (setup, configuration or infrastructure error)": 10
+     },
+     "cost_usd": null,
+     "workflow_runs": [
+      "https://github.com/mingyin1/adapters/actions/runs/49197910242"
+     ],
+     "shas": {
+      "adapter": [
+       "5ebb1ef9d20b6b31172c869d793576c24581b4d8"
+      ],
+      "autotavern": [
+       "2d6493e7ddc8b52893aa36e6b7f6daaa5cf12646"
+      ],
+      "parity": [
+       "9d69dc8847f5f69c9c9107bf0040a9b487b877cf"
+      ]
+     },
+     "fingerprint": {
+      "TASKS": "pilot",
+      "MODEL_PROVIDER": "anthropic",
+      "MODEL": "deepseek-v4.1-flash",
+      "CLAUDE_CODE_VERSION": "2.1.330",
+      "REASONING_EFFORT": "",
+      "BASE_URL": "https://app.ppapi.ai",
+      "HARBOR_VERSION": "0.27.0",
+      "HARBOR_ENV": "docker",
+      "AGENT_NETWORK": "model-api"
+     },
+     "dry_run": false
+    }
+   ]
+  },
+  "harbor": {
+   "stats": {
+    "n": 0
+   },
+   "runs": []
+  }
+ },
+ "range_overlap": null,
+ "per_task": {},
+ "disagreements": [],
+ "by_scenario": {},
+ "network_checks": {
+  "original/run1/shard1": "failed"
+ }
+}
