@@ -8,6 +8,13 @@ there for how the runs are made.
 - `runs/<label>/`: the runs made under one set of settings, with `summary.md` (accuracy per run and side,
   mean ± SEM, range overlap, per-task agreement, errors, cost) and `summary.json`.
 - `dryrun/<label>/`: the latest dry run, made with a dummy API key to test the workflow. Every task scores 0.
+- `controls/`: the grading controls (oracle, nop, well-formed wrong answers) and the network canary.
+
+**Which runs count.** `runs/pilot-isolated/` and `runs/parity-isolated/` are the parity results: the agent could
+reach only the model API on both sides and Harbor graded in a separate verifier container; `network_use.md`
+lists every network attempt in their agent logs, all refused. `runs/pilot/` and `runs/parity/` are the first
+runs, made with an open network. They are withdrawn and kept only for the record: some agents used the internet
+there, and in `runs/parity/harbor/run2` the agent of B6-001 copied its task's label from the upstream repository.
 
 Inside a label:
 
