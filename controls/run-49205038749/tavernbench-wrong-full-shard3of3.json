@@ -1,0 +1,20 @@
+{
+ "check": "wrong",
+ "split": "full",
+ "shard": 3,
+ "shards": 3,
+ "tasks": 320,
+ "expected_reward": 0.0,
+ "adapter_sha": "5ebb1ef9d20b6b31172c869d793576c24581b4d8",
+ "harbor": "0.27.0",
+ "trials": 320,
+ "errors": 0,
+ "mean": [
+  0.0
+ ],
+ "rewards": {
+  "0.0": 320
+ },
+ "exceptions": {},
+ "passed": true
+}
