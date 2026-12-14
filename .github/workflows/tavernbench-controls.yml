@@ -17,6 +17,9 @@ on:
       ref:
         description: Branch or commit of the adapter to test
         default: tb-isolation
+      only:
+        description: "Optional: comma-separated checks to run, as check-split-shard (e.g. oracle-eval-1,wrong-full-3)"
+        default: ""
 
 permissions:
   contents: read
@@ -30,23 +33,40 @@ env:
   ADAPTER_REF: ${{ inputs.ref || 'tb-isolation' }}
 
 jobs:
+  plan:
+    name: plan
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - name: Choose the checks
+        id: matrix
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          import os
+
+          checks = [("oracle", "eval", 1, 1, 1), ("oracle", "full", 1, 3, 1), ("oracle", "full", 2, 3, 1),
+                    ("oracle", "full", 3, 3, 1), ("nop", "eval", 1, 1, 0), ("wrong", "eval", 1, 1, 0),
+                    ("wrong", "full", 1, 3, 0), ("wrong", "full", 2, 3, 0), ("wrong", "full", 3, 3, 0)]
+          only = {s.strip() for s in os.environ.get("ONLY", "").split(",") if s.strip()}
+          include = [dict(check=c, split=sp, shard=k, shards=n, expect=e) for c, sp, k, n, e in checks
+                     if not only or f"{c}-{sp}-{k}" in only]
+          if not include:
+              raise SystemExit(f"no check matches {sorted(only)}")
+          print("matrix=" + json.dumps({"include": include}, separators=(",", ":")))
+          PY
+
   control:
     name: ${{ matrix.check }} (${{ matrix.split }}, shard ${{ matrix.shard }}/${{ matrix.shards }})
+    needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - { check: oracle, split: eval, shard: 1, shards: 1, expect: 1 }
-          - { check: oracle, split: full, shard: 1, shards: 3, expect: 1 }
-          - { check: oracle, split: full, shard: 2, shards: 3, expect: 1 }
-          - { check: oracle, split: full, shard: 3, shards: 3, expect: 1 }
-          - { check: nop, split: eval, shard: 1, shards: 1, expect: 0 }
-          - { check: wrong, split: eval, shard: 1, shards: 1, expect: 0 }
-          - { check: wrong, split: full, shard: 1, shards: 3, expect: 0 }
-          - { check: wrong, split: full, shard: 2, shards: 3, expect: 0 }
-          - { check: wrong, split: full, shard: 3, shards: 3, expect: 0 }
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
       CHECK: ${{ matrix.check }}
       SPLIT: ${{ matrix.split }}
@@ -191,6 +211,8 @@ jobs:
     needs: [control]
     if: always()
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Download the results
         uses: actions/download-artifact@v4
@@ -227,3 +249,30 @@ jobs:
         with:
           name: controls-summary
           path: controls-summary.md
+
+      - name: Check out the results branch
+        uses: actions/checkout@v4
+        with:
+          ref: parity-results
+          path: results
+
+      - name: Commit the summary and results to the results branch
+        env:
+          WORKFLOW_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          dest="results/controls/run-${GITHUB_RUN_ID}"
+          mkdir -p "$dest"
+          { echo "Workflow run: $WORKFLOW_RUN"; echo; cat controls-summary.md; } > "$dest/summary.md"
+          find downloads -maxdepth 2 -type f \( -name 'tavernbench-*.json' -o -name 'tavernbench-*.png' -o -name 'wrong-answers-*.jsonl' \) \
+            -exec cp {} "$dest/" \;
+          cd results
+          git add -A controls
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Grading controls: run ${GITHUB_RUN_ID}" -m "Workflow run: $WORKFLOW_RUN"
+          # Another workflow may have pushed to the branch meanwhile.
+          for attempt in 1 2 3; do
+            git push origin HEAD:parity-results && exit 0
+            git pull -q --rebase origin parity-results
+          done
+          exit 1

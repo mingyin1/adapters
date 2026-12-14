@@ -401,4 +401,9 @@ jobs:
           git -c user.name="github-actions[bot]" \
             -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Parity results: $RESULTS_DIR" -m "Workflow run: $WORKFLOW_RUN"
-          git push origin HEAD:parity-results
+          # Another workflow may have pushed to the branch meanwhile.
+          for attempt in 1 2 3; do
+            git push origin HEAD:parity-results && exit 0
+            git pull -q --rebase origin parity-results
+          done
+          exit 1
