@@ -4,9 +4,9 @@
 
 DIR holds the downloaded workflow artifacts, one folder each:
 parity-original-run<N>-shard<K> and parity-harbor-run<N>-shard<K> (collected results),
-jobdir-harbor-run<N>-shard<K> (Harbor's job directories) and tavernbench-oracle-eval
-(the oracle job). Writes <out>/adapters/tavernbench/ in the layout of the adapter docs'
-step 7:
+jobdir-harbor-run<N>-shard<K> (Harbor's job directories), tavernbench-oracle-eval
+(the oracle job) and, if present, controls (the controls workflow's summary and results).
+Writes <out>/adapters/tavernbench/ in the layout of the adapter docs' step 7:
 
     README.md, config.yaml
     original_parity/run<N>/shard<K>/   answers, graded answers, scorer output, agent logs
@@ -14,6 +14,7 @@ step 7:
                                        folders left out; claude-code.txt holds the
                                        whole stream)
     oracle/                            the oracle job on the 368 eval tasks
+    controls/                          oracle, nop, wrong-answer and network-canary results
     results_collection/result_{original,harbor}_trial<N>.json
 """
 
@@ -97,6 +98,9 @@ def main() -> None:
     if not oracle.is_dir():
         raise SystemExit("the oracle artifact tavernbench-oracle-eval is missing")
     copy(oracle, root / "oracle", no_sessions)
+    controls = args.artifacts / "controls"
+    if controls.is_dir():
+        copy(controls, root / "controls")
 
     collection = root / "results_collection"
     collection.mkdir()
@@ -162,6 +166,13 @@ Claude Code as Harbor's `claude-code` agent does and scores `/app/answer.json` w
 `tavernbench.score`. Harbor side: Harbor 0.27.0 with Docker. Both sides ran on GitHub-hosted Ubuntu runners, at
 the same time for each run ([workflow](https://github.com/mingyin1/adapters/tree/parity-ci/parity)).
 
+**Isolation.** While the agent ran, it could reach only the model API, on both sides: on Harbor through the
+tasks' `[agent] network_mode = "allowlist"` (Harbor adds the agent's inference host, here `app.ppapi.ai`), on the
+original side through Harbor's own Docker egress-control sidecar with the same host. Each job checked this from
+inside a task container before its agents started. Harbor graded in a separate verifier container that received
+only `/app/answer.json`. An earlier set of runs, made before these limits, is not used: some agents used the open
+internet there, and one copied its task's label from the upstream repository.
+
 **Results** (accuracy, %, per run): original {o}, mean ± SEM {mean_sem(o)}; Harbor {h}, mean ± SEM {mean_sem(h)}.
 
 | Folder | Content |
@@ -169,10 +180,12 @@ the same time for each run ([workflow](https://github.com/mingyin1/adapters/tree
 | `original_parity/run<N>/shard<K>/` | `answers.jsonl` from `run_agent.py`, `graded_answers.jsonl` (Harbor's error policy applied), `score.json` from `tavernbench.score`, `meta.json`, and each task's Claude Code output in `logs/<id>/claude-code.txt` |
 | `harbor_parity/run<N>/shard<K>/` | Harbor's job directory; Claude Code's session folders are left out, as `agent/claude-code.txt` holds the whole stream |
 | `oracle/` | the oracle job on all 368 `eval` tasks (reward 1.0 on all), with its summary image |
+| `controls/` | the grading controls: oracle on `eval` and `full`, `nop` and well-formed wrong answers (reward 0 on every task), and the network canary |
 | `results_collection/` | per run and side: accuracy, per-task outcome, settings and the workflow run |
 
 Each run used two shards of 15 tasks per side. Secret values were removed from every file before upload.
-The 10-task pilot and the summaries are on the
+The 10-task pilot (`runs/pilot-isolated`), the summaries and a list of every network attempt in the agent logs
+(`runs/parity-isolated/network_use.md`) are on the
 [`parity-results`](https://github.com/mingyin1/adapters/tree/parity-results) branch of the adapter author's fork.
 """
     )

@@ -84,9 +84,10 @@ jobs:
             cp -r datasets/generated datasets/control
           fi
           mkdir -p datasets/shard
-          ls datasets/control | awk -v k="$SHARD" -v n="$SHARDS" '(NR - 1) % n == k - 1' \
+          find datasets/control -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | LC_ALL=C sort \
+            | awk -v k="$SHARD" -v n="$SHARDS" '(NR - 1) % n == k - 1' \
             | while read -r task; do cp -r "datasets/control/$task" datasets/shard/; done
-          echo "TASK_COUNT=$(ls datasets/shard | wc -l)" >> "$GITHUB_ENV"
+          echo "TASK_COUNT=$(find datasets/shard -mindepth 1 -maxdepth 1 -type d | wc -l)" >> "$GITHUB_ENV"
 
       - name: Run Harbor
         run: |
