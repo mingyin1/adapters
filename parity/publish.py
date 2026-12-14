@@ -46,6 +46,14 @@ def main() -> None:
             continue
         side, run, shard = match.group(1), int(match.group(2)), int(match.group(3))
         meta = json.loads((artifact / "meta.json").read_text(encoding="utf-8"))
+        if meta["config"].get("AGENT_NETWORK") == "model-api":
+            # A job whose network check did not pass started no agents; publishing it would
+            # only block a rerun of the same run number.
+            check = artifact / "network_check.txt"
+            lines = check.read_text(encoding="utf-8", errors="replace").strip().splitlines() if check.is_file() else []
+            if not (lines and lines[-1].strip().endswith("passed")):
+                print(f"skipping {artifact.name}: its network check did not pass")
+                continue
         dest = label_dir / side / f"run{run}" / f"shard{shard}"
         if dest.exists():
             shutil.rmtree(dest)
