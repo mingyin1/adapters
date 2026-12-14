@@ -1,0 +1,143 @@
+{
+ "side": "original",
+ "run": 1,
+ "shard": 1,
+ "shards": 2,
+ "label": "parity-isolated",
+ "dry_run": false,
+ "fingerprint": {
+  "TASKS": "parity",
+  "MODEL_PROVIDER": "anthropic",
+  "MODEL": "deepseek-v4.1-flash",
+  "CLAUDE_CODE_VERSION": "2.1.330",
+  "REASONING_EFFORT": "",
+  "BASE_URL": "https://app.ppapi.ai",
+  "HARBOR_VERSION": "0.27.0",
+  "HARBOR_ENV": "docker",
+  "AGENT_NETWORK": "model-api"
+ },
+ "config": {
+  "ENABLED": "true",
+  "DRY_RUN": "false",
+  "LABEL": "parity-isolated",
+  "TASKS": "parity",
+  "RUNS": "1",
+  "SIDES": "both",
+  "SHARDS": "2",
+  "MODEL": "deepseek-v4.1-flash",
+  "MODEL_PROVIDER": "anthropic",
+  "CLAUDE_CODE_VERSION": "2.1.330",
+  "REASONING_EFFORT": "",
+  "AUTH_VAR": "ANTHROPIC_API_KEY",
+  "BASE_URL": "https://app.ppapi.ai",
+  "N_CONCURRENT": "4",
+  "AGENT_NETWORK": "model-api",
+  "HARBOR_VERSION": "0.27.0",
+  "HARBOR_ENV": "docker",
+  "ADAPTER_REF": "tb-isolation",
+  "AUTOTAVERN_REPO": "mingyin1/AutoTavern",
+  "AUTOTAVERN_REF": "harbor-parity"
+ },
+ "shas": {
+  "adapter": "5ebb1ef9d20b6b31172c869d793576c24581b4d8",
+  "parity": "a370b78b9eee0d77d66263a6482eafb35a691b10",
+  "autotavern": "a82dfbaffeeb127e12fa61e0109eddcc15abf99b"
+ },
+ "job_status": "success",
+ "workflow_run": "https://github.com/mingyin1/adapters/actions/runs/49202452598",
+ "written_at": "2026-12-14T03:23:42+00:00",
+ "ids": [
+  "B3-000",
+  "B5-000",
+  "D1-000",
+  "D3-000",
+  "E1-007",
+  "E5-007",
+  "N1-012",
+  "N2-011",
+  "O2-000",
+  "O5-001",
+  "P4-007",
+  "R1-000",
+  "R4-001",
+  "R7-005",
+  "T3-001"
+ ],
+ "tasks": {
+  "B3-000": {
+   "scenario": "B3",
+   "category": "combat",
+   "scoring": "brier"
+  },
+  "B5-000": {
+   "scenario": "B5",
+   "category": "combat",
+   "scoring": "numeric_abs"
+  },
+  "D1-000": {
+   "scenario": "D1",
+   "category": "selection",
+   "scoring": "exact"
+  },
+  "D3-000": {
+   "scenario": "D3",
+   "category": "selection",
+   "scoring": "value_json"
+  },
+  "E1-007": {
+   "scenario": "E1",
+   "category": "economy",
+   "scoring": "exact"
+  },
+  "E5-007": {
+   "scenario": "E5",
+   "category": "economy",
+   "scoring": "exact"
+  },
+  "N1-012": {
+   "scenario": "N1",
+   "category": "strategy",
+   "scoring": "exact"
+  },
+  "N2-011": {
+   "scenario": "N2",
+   "category": "strategy",
+   "scoring": "exact"
+  },
+  "O2-000": {
+   "scenario": "O2",
+   "category": "ordering",
+   "scoring": "value_map_str"
+  },
+  "O5-001": {
+   "scenario": "O5",
+   "category": "ordering",
+   "scoring": "value_map_str"
+  },
+  "P4-007": {
+   "scenario": "P4",
+   "category": "positioning",
+   "scoring": "exact"
+  },
+  "R1-000": {
+   "scenario": "R1",
+   "category": "rules",
+   "scoring": "set"
+  },
+  "R4-001": {
+   "scenario": "R4",
+   "category": "rules",
+   "scoring": "exact"
+  },
+  "R7-005": {
+   "scenario": "R7",
+   "category": "rules",
+   "scoring": "exact"
+  },
+  "T3-001": {
+   "scenario": "T3",
+   "category": "targets",
+   "scoring": "value_json"
+  }
+ }
+}

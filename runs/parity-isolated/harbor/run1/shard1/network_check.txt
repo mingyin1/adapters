@@ -1,0 +1,26 @@
+{
+ "blocked": {
+  "http://1.1.1.1/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://api.anthropic.com/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://codeload.github.com/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://github.com/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://huggingface.co/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://pypi.org/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://raw.githubusercontent.com/": "RemoteDisconnected: Remote end closed connection without response",
+  "http://www.google.com/": "RemoteDisconnected: Remote end closed connection without response",
+  "https://1.1.1.1/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://api.anthropic.com/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://codeload.github.com/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://github.com/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://huggingface.co/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://pypi.org/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://raw.githubusercontent.com/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>",
+  "https://www.google.com/": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>"
+ },
+ "reached": {
+  "http://app.ppapi.ai/": 301,
+  "https://app.ppapi.ai/": 307
+ },
+ "tests_dir_present": false
+}
+canary passed

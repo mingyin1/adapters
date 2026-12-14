@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "id": "193f6416-3bba-4e88-86d9-25cf90579fc7",
+    "started_at": "2026-12-14T03:04:53.688336",
+    "updated_at": "2026-12-14T03:26:01.226934",
+    "finished_at": "2026-12-14T03:26:01.226934",
+    "n_total_trials": 15,
+    "stats": {
+        "n_completed_trials": 15,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__deepseek-v4.1-flash__selected": {
+                "n_trials": 15,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.8666666666666667
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "b3-000__bhJ5sKQ",
+                            "d1-000__quSPPtE"
+                        ],
+                        "1.0": [
+                            "b5-000__EatjJAr",
+                            "d3-000__BaJDGeW",
+                            "e1-007__BnJ9oRT",
+                            "e5-007__LPcKTmK",
+                            "n1-012__pDVMW6R",
+                            "n2-011__4JLX3SZ",
+                            "o2-000__oNhRATQ",
+                            "o5-001__jfHU3GK",
+                            "p4-007__tbSo7Rn",
+                            "r1-000__xu5U4oE",
+                            "r4-001__FGYYHYq",
+                            "r7-005__fJZ6332",
+                            "t3-001__QajBMZD"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "b3-000__bhJ5sKQ"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 3293022,
+        "n_cache_tokens": 2913536,
+        "n_output_tokens": 397083,
+        "cost_usd": 10.899870000000002
+    }
+}

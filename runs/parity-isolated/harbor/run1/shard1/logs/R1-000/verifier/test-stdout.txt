@@ -1,0 +1,1 @@
+{"id": "R1-000", "scoring": "set", "status": "scored", "correct": 1, "score": 1.0, "answer": {"answer": ["B", "D", "F"]}}
