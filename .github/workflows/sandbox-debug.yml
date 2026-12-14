@@ -1,0 +1,67 @@
+# Diagnoses Harbor's Docker egress-control sidecar on a GitHub-hosted runner: which clients
+# can reach an allowed host through it. Uses no secrets; Claude Code is tried with a dummy
+# key, so a reachable API answers with an authentication error.
+# Lives only on the fork's parity-ci branch; a push that changes this file starts it.
+name: Sandbox debug
+
+on:
+  push:
+    branches: [parity-ci]
+    paths: [.github/workflows/sandbox-debug.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out AutoTavern
+        uses: actions/checkout@v4
+        with:
+          repository: mingyin1/AutoTavern
+          ref: harbor-parity
+          path: autotavern
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install Harbor
+        run: uv tool install "harbor==0.27.0"
+
+      - name: Build the images
+        run: |
+          ctx="$("$(uv tool dir)/harbor/bin/python" -c 'from harbor.environments.docker import EGRESS_CONTROL_SIDECAR_CONTEXT_PATH as p; print(p)')"
+          cp -r "$ctx" debug-sidecar
+          printf '\nlog:\n  level: debug\n' >> debug-sidecar/gost.yaml
+          docker build -q -t egress-debug debug-sidecar
+          docker build -q -f autotavern/tavernbench/harbor_parity/Dockerfile.agent \
+            --build-arg CLAUDE_CODE_VERSION=2.1.330 -t agent autotavern/tavernbench/harbor_parity
+
+      - name: Probe through the sidecar
+        run: |
+          probe() { echo "--- $1"; docker exec t bash -c "$1" 2>&1 | tail -6; echo; }
+          docker network create debugnet
+          docker run -d --rm --init --name sc --network debugnet --cap-add NET_ADMIN --cap-add NET_RAW \
+            -e EGRESS_CONTROL_INITIAL_NETWORK_MODE=allowlist \
+            -e "EGRESS_CONTROL_INITIAL_ALLOWED_HOSTS=app.ppapi.ai example.com" \
+            --entrypoint /opt/egress-sidecar/entrypoint.sh egress-debug
+          for _ in $(seq 60); do docker exec sc test -f /tmp/harbor-docker-egress-control-sidecar.ready && break; sleep 0.5; done
+          docker run -d --rm --name t --network container:sc agent sleep infinity
+          probe 'python3 -c "import ssl; print(ssl.OPENSSL_VERSION)"; curl --version | head -1; node --version'
+          for host in app.ppapi.ai example.com github.com; do
+            probe "curl -sS -o /dev/null -w 'default %{http_code}\n' --max-time 15 https://$host/"
+            probe "curl -sS -o /dev/null -w 'x25519 %{http_code}\n' --max-time 15 --curves X25519 https://$host/"
+            probe "curl -sS -o /dev/null -w 'tls1.2 %{http_code}\n' --max-time 15 --tls-max 1.2 https://$host/"
+            probe "curl -sS -o /dev/null -w 'http %{http_code}\n' --max-time 15 http://$host/"
+          done
+          probe 'node -e "fetch(\"https://app.ppapi.ai/\").then(r => console.log(\"node fetch\", r.status), e => console.log(\"node fetch error\", e.cause && e.cause.code, e.message))"'
+          probe 'export PATH=$HOME/.local/bin:$PATH; ANTHROPIC_API_KEY=sk-dummy-key-for-a-connectivity-test ANTHROPIC_BASE_URL=https://app.ppapi.ai CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 IS_SANDBOX=1 timeout 120 claude -p hi --output-format json --model deepseek-v4.1-flash'
+          echo "=== gost log"
+          docker logs sc 2>&1 | tail -120
+
+      - name: Claude Code without the sidecar, for comparison
+        run: |
+          docker run --rm agent bash -c 'export PATH=$HOME/.local/bin:$PATH; ANTHROPIC_API_KEY=sk-dummy-key-for-a-connectivity-test ANTHROPIC_BASE_URL=https://app.ppapi.ai CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 IS_SANDBOX=1 timeout 120 claude -p hi --output-format json --model deepseek-v4.1-flash' 2>&1 | tail -5
