@@ -1,0 +1,1 @@
+{"id": "T3-001", "scoring": "value_json", "status": "scored", "correct": 1, "score": 1.0, "answer": {"answer": 3}}

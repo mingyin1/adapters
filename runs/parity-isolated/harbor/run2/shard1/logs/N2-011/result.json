@@ -1,0 +1,137 @@
+{
+    "schema_version": 1,
+    "id": "157a7f38-02e9-49bb-a528-ec1209637b43",
+    "task_name": "mcg-nju/tavernbench__n2-011",
+    "trial_name": "n2-011__bXEFVWB",
+    "trial_uri": "file:///home/runner/work/adapters/adapters/jobs/harbor-run2-shard1/n2-011__bXEFVWB",
+    "task_id": {
+        "path": "datasets/selected/n2-011"
+    },
+    "source": "selected",
+    "task_checksum": "9da898096b48165fc23890e0bd7728b7a038fc52e568d6b6818d36c2b2100224",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "datasets/selected/n2-011",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "selected"
+        },
+        "trial_name": "n2-011__bXEFVWB",
+        "trials_dir": "jobs/harbor-run2-shard1",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/deepseek-v4.1-flash",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "version": "2.1.330",
+                "disable_web_search": true
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "923c2dad-cc02-4bdf-a9f6-ee03c62363db",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.330",
+        "model_info": {
+            "name": "deepseek-v4.1-flash",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 45668,
+        "n_cache_tokens": 24832,
+        "n_output_tokens": 18686,
+        "cost_usd": 0.583746,
+        "model_usage": {
+            "deepseek-v4-1-flash-261017": {
+                "n_input_tokens": 45668,
+                "n_cache_tokens": 24832,
+                "n_output_tokens": 18686,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-14T03:42:04.388284Z",
+    "finished_at": "2026-12-14T03:44:39.754131Z",
+    "environment_setup": {
+        "started_at": "2026-12-14T03:42:04.390378Z",
+        "finished_at": "2026-12-14T03:42:07.785438Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-14T03:42:07.785478Z",
+        "finished_at": "2026-12-14T03:42:18.998643Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-14T03:42:18.998933Z",
+        "finished_at": "2026-12-14T03:44:15.749915Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-14T03:44:26.405281Z",
+        "finished_at": "2026-12-14T03:44:39.754113Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

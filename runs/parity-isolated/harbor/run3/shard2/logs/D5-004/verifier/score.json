@@ -1,0 +1,10 @@
+{
+  "id": "D5-004",
+  "scoring": "value_json",
+  "status": "scored",
+  "correct": 1,
+  "score": 1.0,
+  "answer": {
+    "answer": 0
+  }
+}

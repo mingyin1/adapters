@@ -1,0 +1,12 @@
+{
+  "id": "B3-000",
+  "scoring": "brier",
+  "status": "scored",
+  "correct": 1,
+  "score": 0.955632,
+  "answer": {
+    "win": 0.9830005787,
+    "tie": 0.0164207176,
+    "loss": 0.0005787037
+  }
+}

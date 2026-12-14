@@ -1,0 +1,142 @@
+{
+ "side": "harbor",
+ "run": 2,
+ "shard": 2,
+ "shards": 2,
+ "label": "parity-isolated",
+ "dry_run": false,
+ "fingerprint": {
+  "TASKS": "parity",
+  "MODEL_PROVIDER": "anthropic",
+  "MODEL": "deepseek-v4.1-flash",
+  "CLAUDE_CODE_VERSION": "2.1.330",
+  "REASONING_EFFORT": "",
+  "BASE_URL": "https://app.ppapi.ai",
+  "HARBOR_VERSION": "0.27.0",
+  "HARBOR_ENV": "docker",
+  "AGENT_NETWORK": "model-api"
+ },
+ "config": {
+  "ENABLED": "true",
+  "DRY_RUN": "false",
+  "LABEL": "parity-isolated",
+  "TASKS": "parity",
+  "RUNS": "2,3",
+  "SIDES": "both",
+  "SHARDS": "2",
+  "MODEL": "deepseek-v4.1-flash",
+  "MODEL_PROVIDER": "anthropic",
+  "CLAUDE_CODE_VERSION": "2.1.330",
+  "REASONING_EFFORT": "",
+  "AUTH_VAR": "ANTHROPIC_API_KEY",
+  "BASE_URL": "https://app.ppapi.ai",
+  "N_CONCURRENT": "4",
+  "AGENT_NETWORK": "model-api",
+  "HARBOR_VERSION": "0.27.0",
+  "HARBOR_ENV": "docker",
+  "ADAPTER_REF": "tb-isolation",
+  "AUTOTAVERN_REPO": "mingyin1/AutoTavern",
+  "AUTOTAVERN_REF": "harbor-parity"
+ },
+ "shas": {
+  "adapter": "5ebb1ef9d20b6b31172c869d793576c24581b4d8",
+  "parity": "dbc5c5d39549c33ed22e0e017990a6a1cdc49eaa"
+ },
+ "job_status": "success",
+ "workflow_run": "https://github.com/mingyin1/adapters/actions/runs/49206460821",
+ "written_at": "2026-12-14T04:01:54+00:00",
+ "ids": [
+  "B4-000",
+  "B6-001",
+  "D2-002",
+  "D5-004",
+  "E3-000",
+  "N1-000",
+  "N1-016",
+  "N2-022",
+  "O4-004",
+  "P1-000",
+  "P5-005",
+  "R2-006",
+  "R6-001",
+  "T2-000",
+  "T4-007"
+ ],
+ "tasks": {
+  "B4-000": {
+   "scenario": "B4",
+   "category": "combat",
+   "scoring": "numeric_rel"
+  },
+  "B6-001": {
+   "scenario": "B6",
+   "category": "combat",
+   "scoring": "brier"
+  },
+  "D2-002": {
+   "scenario": "D2",
+   "category": "selection",
+   "scoring": "exact"
+  },
+  "D5-004": {
+   "scenario": "D5",
+   "category": "selection",
+   "scoring": "value_json"
+  },
+  "E3-000": {
+   "scenario": "E3",
+   "category": "economy",
+   "scoring": "value_map"
+  },
+  "N1-000": {
+   "scenario": "N1",
+   "category": "strategy",
+   "scoring": "exact"
+  },
+  "N1-016": {
+   "scenario": "N1",
+   "category": "strategy",
+   "scoring": "exact"
+  },
+  "N2-022": {
+   "scenario": "N2",
+   "category": "strategy",
+   "scoring": "exact"
+  },
+  "O4-004": {
+   "scenario": "O4",
+   "category": "ordering",
+   "scoring": "value_map_str"
+  },
+  "P1-000": {
+   "scenario": "P1",
+   "category": "positioning",
+   "scoring": "exact"
+  },
+  "P5-005": {
+   "scenario": "P5",
+   "category": "positioning",
+   "scoring": "exact"
+  },
+  "R2-006": {
+   "scenario": "R2",
+   "category": "rules",
+   "scoring": "exact"
+  },
+  "R6-001": {
+   "scenario": "R6",
+   "category": "rules",
+   "scoring": "exact"
+  },
+  "T2-000": {
+   "scenario": "T2",
+   "category": "targets",
+   "scoring": "value_json"
+  },
+  "T4-007": {
+   "scenario": "T4",
+   "category": "targets",
+   "scoring": "value_json"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "id": "923c2dad-cc02-4bdf-a9f6-ee03c62363db",
+    "started_at": "2026-12-14T03:39:04.384610",
+    "updated_at": "2026-12-14T03:55:24.613690",
+    "finished_at": "2026-12-14T03:55:24.613690",
+    "n_total_trials": 15,
+    "stats": {
+        "n_completed_trials": 15,
+        "n_errored_trials": 3,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__deepseek-v4.1-flash__selected": {
+                "n_trials": 15,
+                "n_errors": 3,
+                "metrics": [
+                    {
+                        "mean": 0.6
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "b3-000__7ym4BMQ",
+                            "b5-000__WXocHkY",
+                            "d1-000__oDALUkE",
+                            "n2-011__bXEFVWB",
+                            "o5-001__mRMtDqj",
+                            "r4-001__itcfW5y"
+                        ],
+                        "1.0": [
+                            "d3-000__mnMSriU",
+                            "e1-007__ZuSjrdm",
+                            "e5-007__iioqFL4",
+                            "n1-012__w94iigX",
+                            "o2-000__GivAA3H",
+                            "p4-007__xECMMfP",
+                            "r1-000__HF8jNKi",
+                            "r7-005__N7WE2DC",
+                            "t3-001__7oeSSbj"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "b3-000__7ym4BMQ",
+                        "b5-000__WXocHkY",
+                        "o5-001__mRMtDqj"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 3884805,
+        "n_cache_tokens": 3500160,
+        "n_output_tokens": 397404,
+        "cost_usd": 6.069491
+    }
+}
