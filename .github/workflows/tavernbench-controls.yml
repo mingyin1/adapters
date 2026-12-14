@@ -26,6 +26,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: tavernbench-controls-${{ inputs.ref || 'tb-isolation' }}
+  cancel-in-progress: false
+
 env:
   HARBOR_VERSION: "0.27.0"
   ADAPTER_REF: ${{ inputs.ref || 'tb-isolation' }}
