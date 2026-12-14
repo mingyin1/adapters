@@ -42,14 +42,14 @@ jobs:
 
       - name: Probe through the sidecar
         run: |
-          probe() { echo "--- $1"; docker exec t bash -c "$1" 2>&1 | tail -6; echo; }
+          probe() { echo "--- $1"; docker exec probe-task bash -c "$1" 2>&1 | tail -6; echo; }
           docker network create debugnet
           docker run -d --rm --init --name sc --network debugnet --cap-add NET_ADMIN --cap-add NET_RAW \
             -e EGRESS_CONTROL_INITIAL_NETWORK_MODE=allowlist \
             -e "EGRESS_CONTROL_INITIAL_ALLOWED_HOSTS=app.ppapi.ai example.com" \
             --entrypoint /opt/egress-sidecar/entrypoint.sh egress-debug
           for _ in $(seq 60); do docker exec sc test -f /tmp/harbor-docker-egress-control-sidecar.ready && break; sleep 0.5; done
-          docker run -d --rm --name t --network container:sc agent sleep infinity
+          docker run -d --rm --name probe-task --network container:sc agent sleep infinity
           probe 'python3 -c "import ssl; print(ssl.OPENSSL_VERSION)"; curl --version | head -1; node --version'
           for host in app.ppapi.ai example.com github.com; do
             probe "curl -sS -o /dev/null -w 'default %{http_code}\n' --max-time 15 https://$host/"
