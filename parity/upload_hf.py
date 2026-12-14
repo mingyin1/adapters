@@ -111,9 +111,11 @@ def main() -> None:
     if args.mode == "own" or "official_upload_error" in result:
         own = f"{user}/tavernbench-parity-experiments"
         api.create_repo(own, repo_type="dataset", exist_ok=True)
+        # Files of an earlier upload that the new bundle does not have are deleted in the same
+        # commit, so the folder holds only this bundle.
         api.upload_folder(
             repo_id=own, repo_type="dataset", folder_path=args.bundle, path_in_repo=PATH_IN_REPO,
-            commit_message="Add parity experiment artifacts for tavernbench",
+            delete_patterns="*", commit_message="Add parity experiment artifacts for tavernbench",
         )
         result["uploaded_to"] = f"https://huggingface.co/datasets/{own}"
         if "parity_pr" in result:

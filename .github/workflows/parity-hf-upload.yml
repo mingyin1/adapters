@@ -1,6 +1,7 @@
 # Uploads the TavernBench parity and oracle results to Hugging Face (adapter docs, step 7).
-# Run it by hand from the Actions tab (it ran on Dec 13, 2026: shared-dataset PR #355, files in
-# Kevin355/tavernbench-parity-experiments). It needs the HF_TOKEN repository secret: a Hugging
+# Run it by hand from the Actions tab. It first ran on Dec 13, 2026 with the earlier, unisolated runs
+# (shared-dataset PR #355, files in Kevin355/tavernbench-parity-experiments); it now uploads the isolated runs
+# and replaces those files. It needs the HF_TOKEN repository secret: a Hugging
 # Face token of type "write". See parity/upload_hf.py for the modes; a second run reuses the PR.
 name: Parity upload to Hugging Face
 
@@ -38,30 +39,59 @@ jobs:
             exit 1
           fi
 
-      - name: Download run 1 (workflow run 49166516240)
+      # The isolated parity runs (agent limited to the model API on both sides, separate verifier).
+      - name: Download run 1 (workflow run 49202452598)
         if: inputs.mode != 'card'
         uses: actions/download-artifact@v4
         with:
-          run-id: 49166516240
+          run-id: 49202452598
           github-token: ${{ github.token }}
           path: artifacts
 
-      - name: Download runs 2 and 3 (workflow run 49169786726)
+      - name: Download runs 2 and 3 (workflow run 49206460821)
         if: inputs.mode != 'card'
         uses: actions/download-artifact@v4
         with:
-          run-id: 49169786726
+          run-id: 49206460821
           github-token: ${{ github.token }}
           path: artifacts
 
-      - name: Download the oracle job (workflow run 45032513744)
+      # Grading controls: seven checks in run 49197969747; oracle on eval and wrong answers on
+      # full shard 3 again in run 49205038749 (their first jobs were interrupted).
+      - name: Download the grading controls (workflow run 49197969747)
         if: inputs.mode != 'card'
         uses: actions/download-artifact@v4
         with:
-          run-id: 45032513744
-          name: tavernbench-oracle-eval
+          run-id: 49197969747
+          pattern: control-tavernbench-*
           github-token: ${{ github.token }}
-          path: artifacts/tavernbench-oracle-eval
+          path: controls-a
+
+      - name: Download the rerun controls (workflow run 49205038749)
+        if: inputs.mode != 'card'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 49205038749
+          pattern: control-tavernbench-*
+          github-token: ${{ github.token }}
+          path: controls-b
+
+      - name: Put the oracle job and the controls in place
+        if: inputs.mode != 'card'
+        run: |
+          set -o pipefail
+          cp -r controls-b/control-tavernbench-oracle-eval-shard1of1 artifacts/tavernbench-oracle-eval
+          mkdir -p artifacts/controls
+          { echo "# TavernBench grading controls"; echo
+            echo "Workflow runs: https://github.com/${GITHUB_REPOSITORY}/actions/runs/49197969747 and https://github.com/${GITHUB_REPOSITORY}/actions/runs/49205038749 (reruns of two interrupted jobs)."; echo
+            python3 parity/controls_summary.py controls-a controls-b; } > artifacts/controls/README.md
+          cat artifacts/controls/README.md
+          # Per-check results, table images and wrong-answer lists; the reruns replace the interrupted jobs.
+          for dir in controls-a controls-b; do
+            find "$dir" -maxdepth 2 -type f \( -name 'tavernbench-*.json' -o -name 'tavernbench-*.png' -o -name 'wrong-answers-*.jsonl' \) \
+              -exec cp {} artifacts/controls/ \;
+          done
+          ls artifacts/controls
 
       - name: Assemble the upload
         if: inputs.mode != 'card'

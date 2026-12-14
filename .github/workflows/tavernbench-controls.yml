@@ -220,43 +220,33 @@ jobs:
           pattern: control-*
           path: downloads
 
+      - name: Check out the control scripts
+        uses: actions/checkout@v4
+        with:
+          path: ci
+
       - name: Write the summary
         run: |
-          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY" controls-summary.md
-          import json
-          from collections import defaultdict
-          from pathlib import Path
-
-          groups = defaultdict(lambda: {"tasks": 0, "trials": 0, "errors": 0, "rewards": defaultdict(int), "passed": True, "shards": 0, "expected": None, "sha": set()})
-          for path in sorted(Path("downloads").glob("control-tavernbench-*/*.json")):
-              r = json.loads(path.read_text())
-              g = groups[(r["check"], r["split"])]
-              g["tasks"] += r["tasks"]; g["trials"] += r.get("trials", 0); g["errors"] += r.get("errors", 0)
-              g["shards"] += 1; g["expected"] = r["expected_reward"]; g["passed"] &= bool(r.get("passed")); g["sha"].add(r["adapter_sha"][:7])
-              for k, v in (r.get("rewards") or {}).items():
-                  g["rewards"][k] += v
-          print("### TavernBench grading controls\n")
-          print("| Control | Split | Tasks | Trials | Exceptions | Rewards | Expected reward | Result |")
-          print("|---|---|---|---|---|---|---|---|")
-          for (check, split), g in sorted(groups.items()):
-              rewards = ", ".join(f"{k}: {v}" for k, v in sorted(g["rewards"].items()))
-              print(f"| {check} | {split} | {g['tasks']} | {g['trials']} | {g['errors']} | {rewards} | {g['expected']:.0f} on every task | {'passed' if g['passed'] else 'FAILED'} |")
-          print(f"\nAdapter commit(s): {', '.join(sorted({s for g in groups.values() for s in g['sha']}))}\n")
-          PY
+          set -o pipefail
+          { echo "### TavernBench grading controls"; echo; python3 ci/parity/controls_summary.py downloads; } \
+            | tee -a "$GITHUB_STEP_SUMMARY" controls-summary.md
 
       - name: Upload the summary
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: controls-summary
           path: controls-summary.md
 
       - name: Check out the results branch
+        if: always()
         uses: actions/checkout@v4
         with:
           ref: parity-results
           path: results
 
       - name: Commit the summary and results to the results branch
+        if: always()
         env:
           WORKFLOW_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
