@@ -169,8 +169,9 @@ jobs:
           rewards = {str(value): len(trials) for per_key in stats.reward_stats.values()
                      for value, trials in per_key.items()}
           exceptions = {k: len(v) for k, v in (stats.exception_stats or {}).items()}
-          if check == "broken":  # the grader fails on every task: no reward may be recorded
-              ok = (stats.n_trials == expected_tasks and not rewards
+          if check == "broken":  # the grader fails on every task: no trial may be scored
+              # Harbor counts a trial that ended in an exception as an error, not a trial.
+              ok = (stats.n_trials == 0 and stats.n_errors == expected_tasks and not rewards
                     and exceptions == {"RewardFileNotFoundError": expected_tasks})
           else:
               ok = stats.n_trials == expected_tasks and stats.n_errors == 0 and means == [expect]
