@@ -5,6 +5,8 @@
 #   nop     Harbor's nop agent writes nothing: every reward must be 0 (eval)
 #   wrong   a well-formed answer that is wrong for the task (parity/make_controls.py wrong):
 #           every reward must be 0 (eval and full)
+#   broken  the reference answer, with each label's closing brace cut (make_controls.py broken):
+#           the grader fails, so no trial may get a reward (RewardFileNotFoundError on each)
 #
 # The network canary is in tavernbench-network.yml. This workflow lives only on the fork's
 # `parity-ci` branch and is not part of the adapter pull request. It is started by hand
@@ -50,7 +52,8 @@ jobs:
 
           checks = [("oracle", "eval", 1, 1, 1), ("oracle", "full", 1, 3, 1), ("oracle", "full", 2, 3, 1),
                     ("oracle", "full", 3, 3, 1), ("nop", "eval", 1, 1, 0), ("wrong", "eval", 1, 1, 0),
-                    ("wrong", "full", 1, 3, 0), ("wrong", "full", 2, 3, 0), ("wrong", "full", 3, 3, 0)]
+                    ("wrong", "full", 1, 3, 0), ("wrong", "full", 2, 3, 0), ("wrong", "full", 3, 3, 0),
+                    ("broken", "eval", 1, 1, -1)]
           only = {s.strip() for s in os.environ.get("ONLY", "").split(",") if s.strip()}
           include = [dict(check=c, split=sp, shard=k, shards=n, expect=e) for c, sp, k, n, e in checks
                      if not only or f"{c}-{sp}-{k}" in only]
@@ -99,6 +102,8 @@ jobs:
           if [ "$CHECK" = wrong ]; then
             python3 parity/make_controls.py wrong datasets/generated datasets/control
             cp datasets/control.jsonl "wrong-answers-$SPLIT.jsonl"
+          elif [ "$CHECK" = broken ]; then
+            python3 parity/make_controls.py broken datasets/generated datasets/control
           else
             cp -r datasets/generated datasets/control
           fi
@@ -164,7 +169,11 @@ jobs:
           rewards = {str(value): len(trials) for per_key in stats.reward_stats.values()
                      for value, trials in per_key.items()}
           exceptions = {k: len(v) for k, v in (stats.exception_stats or {}).items()}
-          ok = stats.n_trials == expected_tasks and stats.n_errors == 0 and means == [expect]
+          if check == "broken":  # the grader fails on every task: no reward may be recorded
+              ok = (stats.n_trials == expected_tasks and not rewards
+                    and exceptions == {"RewardFileNotFoundError": expected_tasks})
+          else:
+              ok = stats.n_trials == expected_tasks and stats.n_errors == 0 and means == [expect]
           record.update(trials=stats.n_trials, errors=stats.n_errors, mean=means, rewards=rewards,
                         exceptions=exceptions, passed=ok)
           Path(f"{name}.json").write_text(json.dumps(record, indent=1) + "\n")
@@ -174,7 +183,8 @@ jobs:
           summary.write("|---|---|---|---|---|---|---|---|\n")
           summary.write(
               f"| {record['harbor']} | `{record['adapter_sha'][:7]}` | {expected_tasks} | {stats.n_trials} | "
-              f"{stats.n_errors} | {', '.join(f'{m:.3f}' for m in means)} | {expect:.3f} | "
+              f"{stats.n_errors} | {', '.join(f'{m:.3f}' for m in means) or 'none'} | "
+              f"{'no reward' if check == 'broken' else f'{expect:.3f}'} | "
               f"{', '.join(f'{k}: {v}' for k, v in sorted(rewards.items()))} |\n\n"
           )
           if exceptions:

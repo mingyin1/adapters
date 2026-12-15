@@ -1,6 +1,7 @@
 """Build control task sets from generated TavernBench tasks.
 
     python3 parity/make_controls.py wrong  TASKS OUT   # every task, a wrong answer
+    python3 parity/make_controls.py broken TASKS OUT   # every task, a damaged label
     python3 parity/make_controls.py canary TASKS OUT --task r1-000
     python3 parity/make_controls.py check-canary JOB_DIR --allowed HOST [HOST...]
 
@@ -12,6 +13,10 @@ copy: every reward must be 0. The wrong answer is, in this order of preference:
      best option by more than the tolerance (a legal but bad choice);
   2. the reference answer of another task of the same scenario that is wrong here;
   3. `{}` (no answer key), only if neither exists.
+
+`broken` copies every task and cuts the last byte of JSON (the closing brace) off
+tests/label.json, so the grader itself fails. Run Harbor's oracle on the copy: no trial may get a reward; each must end
+in RewardFileNotFoundError, so a grader failure never enters the mean as a score.
 
 `canary` copies one task and makes its solution probe the network from inside the
 agent's container before writing the reference answer. Run Harbor's oracle on it: the
@@ -166,6 +171,18 @@ def make_wrong(tasks: Path, out: Path) -> None:
     print(f"{len(rows)} wrong-answer tasks in {out}: " + ", ".join(f"{k} {v}" for k, v in sources.items()))
 
 
+def make_broken(tasks: Path, out: Path) -> None:
+    if out.exists():
+        shutil.rmtree(out)
+    dirs = task_dirs(tasks)
+    for t in dirs:
+        dest = out / t.name
+        shutil.copytree(t, dest)
+        label = dest / "tests" / "label.json"
+        label.write_bytes(label.read_bytes().rstrip()[:-1])  # drop the closing brace
+    print(f"{len(dirs)} tasks with a damaged label in {out}")
+
+
 def make_canary(tasks: Path, out: Path, task_id: str) -> None:
     source = tasks / task_id
     if not (source / "task.toml").is_file():
@@ -216,6 +233,9 @@ def main() -> int:
     w = sub.add_parser("wrong")
     w.add_argument("tasks", type=Path)
     w.add_argument("out", type=Path)
+    b = sub.add_parser("broken")
+    b.add_argument("tasks", type=Path)
+    b.add_argument("out", type=Path)
     c = sub.add_parser("canary")
     c.add_argument("tasks", type=Path)
     c.add_argument("out", type=Path)
@@ -226,6 +246,8 @@ def main() -> int:
     a = ap.parse_args()
     if a.command == "wrong":
         make_wrong(a.tasks, a.out)
+    elif a.command == "broken":
+        make_broken(a.tasks, a.out)
     elif a.command == "canary":
         make_canary(a.tasks, a.out, a.task)
     else:

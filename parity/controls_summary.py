@@ -46,7 +46,7 @@ def main() -> int:
         for value, count in (r.get("rewards") or {}).items():
             g["rewards"][value] += count
 
-    order = {"oracle": 0, "nop": 1, "wrong": 2}
+    order = {"oracle": 0, "nop": 1, "wrong": 2, "broken": 3}
     print("| Control | Split | Tasks | Trials | Exceptions | Rewards | Expected | Result |")
     print("|---|---|---|---|---|---|---|---|")
     all_passed = True
@@ -58,8 +58,10 @@ def main() -> int:
         verdict = "passed" if passed else "FAILED"
         if not complete:
             verdict += f" (shards {sorted(g['shards'])} of {g['of']})"
-        print(f"| {check} | {split} | {g['tasks']} | {g['trials']} | {g['errors']} | {rewards} | "
-              f"{g['expected']:g} on every task | {verdict} |")
+        expected = ("no reward on any task" if check == "broken"
+                    else f"{g['expected']:g} on every task")
+        print(f"| {check} | {split} | {g['tasks']} | {g['trials']} | {g['errors']} | {rewards or 'none'} | "
+              f"{expected} | {verdict} |")
     shas = sorted({s for g in groups.values() for s in g["sha"]})
     harbors = sorted({h for g in groups.values() for h in g["harbor"]})
     print(f"\nAdapter commit {', '.join(shas)} · Harbor {', '.join(harbors)} · Docker on GitHub-hosted Ubuntu runners.")
