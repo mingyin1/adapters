@@ -78,6 +78,7 @@ print("CANARY " + json.dumps(result, sort_keys=True), flush=True)
 
 
 def load_score(tasks: Path):
+    sys.dont_write_bytecode = True  # leave no __pycache__ in the task folder
     path = next(tasks.glob("*/tests/score.py"))
     spec = importlib.util.spec_from_file_location("tavernbench_score", path)
     module = importlib.util.module_from_spec(spec)
