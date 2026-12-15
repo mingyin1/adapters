@@ -1,7 +1,31 @@
 # TavernBench grading controls
 
-After the change to a separate verifier container and a model-API-only agent network (adapter commit
-`5ebb1ef`), with Harbor 0.27.0 and Docker on GitHub-hosted Ubuntu runners
+## Current tasks
+
+Adapter commit `2583fad` (grader failures leave no reward, `d815238`; separate verifier and model-API-only agent
+network, `5ebb1ef`), Harbor 0.27.0, Docker on GitHub-hosted Ubuntu runners
+([`tavernbench-controls.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-controls.yml),
+[`make_controls.py`](https://github.com/mingyin1/adapters/blob/parity-ci/parity/make_controls.py)).
+
+| Control | Split | Tasks | Scored trials | Exceptions | Rewards | Expected | Result | Workflow run |
+|---|---|---|---|---|---|---|---|---|
+| oracle (reference answer) | eval | 368 | 368 | 0 | 1: 368 | 1 on every task | passed | [49429124969](https://github.com/mingyin1/adapters/actions/runs/49429124969) |
+| oracle (reference answer) | full | 960 | 960 | 0 | 1: 960 | 1 on every task | passed | [49429124969](https://github.com/mingyin1/adapters/actions/runs/49429124969) (3 shards) |
+| nop (no answer) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49438281964](https://github.com/mingyin1/adapters/actions/runs/49438281964) |
+| wrong (well-formed wrong answer) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49429124969](https://github.com/mingyin1/adapters/actions/runs/49429124969) |
+| wrong (well-formed wrong answer) | full | 960 | 960 | 0 | 0: 960 | 0 on every task | passed | [49429124969](https://github.com/mingyin1/adapters/actions/runs/49429124969) (3 shards) |
+| broken (reference answer, each label cut before its closing brace) | eval | 368 | 0 | 368, all `RewardFileNotFoundError` | none | no reward on any task | passed | [49433763289](https://github.com/mingyin1/adapters/actions/runs/49433763289) |
+
+Harbor counts a trial that ended in an exception as an error rather than a trial, so no damaged-label trial
+entered the mean. In run 49429124969 the damaged-label job had this same outcome but failed a check that wrongly
+expected 368 scored trials; the corrected check passed in 49433763289. The `nop` job of 49429124969 was stopped by
+hand while still running (296 of 368 trials done, all 0) and run again in 49438281964. Rescoring the 90 Harbor
+parity trials with the current `score.py` gives the same rewards as recorded.
+
+## Earlier tasks (adapter `5ebb1ef`, before the grader-failure change)
+
+With the separate verifier container and the model-API-only agent network (adapter commit
+`5ebb1ef`), Harbor 0.27.0 and Docker on GitHub-hosted Ubuntu runners
 ([`tavernbench-controls.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-controls.yml),
 [`make_controls.py`](https://github.com/mingyin1/adapters/blob/parity-ci/parity/make_controls.py)).
 
@@ -21,6 +45,9 @@ hand while still running (288 of 368 and 296 of 320 trials done, all as expected
 49205038749. `run-49205038749/` holds that run's per-check results and table images.
 
 ## Network canary
+
+The agent's network settings are the same in both task versions.
+
 
 [`tavernbench-network.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-network.yml),
 workflow run [49199726021](https://github.com/mingyin1/adapters/actions/runs/49199726021): Harbor's oracle runs,
