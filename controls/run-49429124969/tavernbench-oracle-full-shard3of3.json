@@ -1,0 +1,20 @@
+{
+ "check": "oracle",
+ "split": "full",
+ "shard": 3,
+ "shards": 3,
+ "tasks": 320,
+ "expected_reward": 1.0,
+ "adapter_sha": "d8152386d8d8f0dd156e18546ebcc1bc8e9a6a93",
+ "harbor": "0.27.0",
+ "trials": 320,
+ "errors": 0,
+ "mean": [
+  1.0
+ ],
+ "rewards": {
+  "1.0": 320
+ },
+ "exceptions": {},
+ "passed": true
+}
