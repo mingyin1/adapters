@@ -1,0 +1,960 @@
+{"task": "b1-000", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-006", "graded_score": 0.0}
+{"task": "b1-001", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-006", "graded_score": 0.0}
+{"task": "b1-002", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-006", "graded_score": 0.0}
+{"task": "b1-003", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-006", "graded_score": 0.0}
+{"task": "b1-004", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-006", "graded_score": 0.0}
+{"task": "b1-005", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-006", "graded_score": 0.0}
+{"task": "b1-006", "scoring": "exact", "answer": {"answer": "you"}, "source": "reference answer of b1-007", "graded_score": 0.0}
+{"task": "b1-007", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-008", "graded_score": 0.0}
+{"task": "b1-008", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-009", "graded_score": 0.0}
+{"task": "b1-009", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-010", "graded_score": 0.0}
+{"task": "b1-010", "scoring": "exact", "answer": {"answer": "you"}, "source": "reference answer of b1-011", "graded_score": 0.0}
+{"task": "b1-011", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-013", "graded_score": 0.0}
+{"task": "b1-012", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-013", "graded_score": 0.0}
+{"task": "b1-013", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-014", "graded_score": 0.0}
+{"task": "b1-014", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-016", "graded_score": 0.0}
+{"task": "b1-015", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-016", "graded_score": 0.0}
+{"task": "b1-016", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-021", "graded_score": 0.0}
+{"task": "b1-017", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-021", "graded_score": 0.0}
+{"task": "b1-018", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-021", "graded_score": 0.0}
+{"task": "b1-019", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-021", "graded_score": 0.0}
+{"task": "b1-020", "scoring": "exact", "answer": {"answer": "opponent"}, "source": "reference answer of b1-021", "graded_score": 0.0}
+{"task": "b1-021", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-022", "graded_score": 0.0}
+{"task": "b1-022", "scoring": "exact", "answer": {"answer": "you"}, "source": "reference answer of b1-023", "graded_score": 0.0}
+{"task": "b1-023", "scoring": "exact", "answer": {"answer": "random"}, "source": "reference answer of b1-000", "graded_score": 0.0}
+{"task": "b2-000", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-001", "graded_score": 0.0}
+{"task": "b2-001", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-002", "graded_score": 0.0}
+{"task": "b2-002", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-005", "graded_score": 0.0}
+{"task": "b2-003", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-005", "graded_score": 0.0}
+{"task": "b2-004", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-005", "graded_score": 0.0}
+{"task": "b2-005", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-006", "graded_score": 0.0}
+{"task": "b2-006", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-008", "graded_score": 0.0}
+{"task": "b2-007", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-008", "graded_score": 0.0}
+{"task": "b2-008", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-010", "graded_score": 0.0}
+{"task": "b2-009", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-010", "graded_score": 0.0}
+{"task": "b2-010", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-011", "graded_score": 0.0}
+{"task": "b2-011", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-014", "graded_score": 0.0}
+{"task": "b2-012", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-014", "graded_score": 0.0}
+{"task": "b2-013", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-014", "graded_score": 0.0}
+{"task": "b2-014", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-015", "graded_score": 0.0}
+{"task": "b2-015", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-017", "graded_score": 0.0}
+{"task": "b2-016", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-017", "graded_score": 0.0}
+{"task": "b2-017", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-021", "graded_score": 0.0}
+{"task": "b2-018", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-021", "graded_score": 0.0}
+{"task": "b2-019", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-021", "graded_score": 0.0}
+{"task": "b2-020", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-021", "graded_score": 0.0}
+{"task": "b2-021", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of b2-022", "graded_score": 0.0}
+{"task": "b2-022", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of b2-023", "graded_score": 0.0}
+{"task": "b2-023", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of b2-000", "graded_score": 0.0}
+{"task": "b3-000", "scoring": "brier", "answer": {"win": 0.031, "tie": 0.1316, "loss": 0.8374}, "source": "reference answer of b3-003", "graded_score": 0.4218}
+{"task": "b3-001", "scoring": "brier", "answer": {"win": 0.7075, "tie": 0.0266, "loss": 0.2659}, "source": "reference answer of b3-002", "graded_score": 0.9369}
+{"task": "b3-002", "scoring": "brier", "answer": {"win": 0.031, "tie": 0.1316, "loss": 0.8374}, "source": "reference answer of b3-003", "graded_score": 0.6024}
+{"task": "b3-003", "scoring": "brier", "answer": {"win": 0.8071, "tie": 0.0901, "loss": 0.1028}, "source": "reference answer of b3-004", "graded_score": 0.4282}
+{"task": "b3-004", "scoring": "brier", "answer": {"win": 0.2544, "tie": 0.2334, "loss": 0.5122}, "source": "reference answer of b3-005", "graded_score": 0.7532}
+{"task": "b3-005", "scoring": "brier", "answer": {"win": 0.8191, "tie": 0.1519, "loss": 0.0291}, "source": "reference answer of b3-006", "graded_score": 0.7206}
+{"task": "b3-006", "scoring": "brier", "answer": {"win": 0.3677, "tie": 0.5225, "loss": 0.1099}, "source": "reference answer of b3-009", "graded_score": 0.8262}
+{"task": "b3-007", "scoring": "brier", "answer": {"win": 0.8882, "tie": 0.1001, "loss": 0.0117}, "source": "reference answer of b3-008", "graded_score": 0.9421}
+{"task": "b3-008", "scoring": "brier", "answer": {"win": 0.3677, "tie": 0.5225, "loss": 0.1099}, "source": "reference answer of b3-009", "graded_score": 0.7705}
+{"task": "b3-009", "scoring": "brier", "answer": {"win": 0.0, "tie": 0.3391, "loss": 0.6609}, "source": "reference answer of b3-010", "graded_score": 0.7638}
+{"task": "b3-010", "scoring": "brier", "answer": {"win": 0.261, "tie": 0.3511, "loss": 0.3879}, "source": "reference answer of b3-011", "graded_score": 0.9286}
+{"task": "b3-011", "scoring": "brier", "answer": {"win": 0.3928, "tie": 0.2698, "loss": 0.3374}, "source": "reference answer of b3-012", "graded_score": 0.9867}
+{"task": "b3-012", "scoring": "brier", "answer": {"win": 0.251, "tie": 0.384, "loss": 0.365}, "source": "reference answer of b3-013", "graded_score": 0.983}
+{"task": "b3-013", "scoring": "brier", "answer": {"win": 0.4734, "tie": 0.51, "loss": 0.0166}, "source": "reference answer of b3-014", "graded_score": 0.9066}
+{"task": "b3-014", "scoring": "brier", "answer": {"win": 0.5957, "tie": 0.2954, "loss": 0.1089}, "source": "reference answer of b3-015", "graded_score": 0.9652}
+{"task": "b3-015", "scoring": "brier", "answer": {"win": 0.8452, "tie": 0.0911, "loss": 0.0637}, "source": "reference answer of b3-017", "graded_score": 0.947}
+{"task": "b3-016", "scoring": "brier", "answer": {"win": 0.8452, "tie": 0.0911, "loss": 0.0637}, "source": "reference answer of b3-017", "graded_score": 0.9044}
+{"task": "b3-017", "scoring": "brier", "answer": {"win": 0.4749, "tie": 0.439, "loss": 0.0862}, "source": "reference answer of b3-018", "graded_score": 0.8707}
+{"task": "b3-018", "scoring": "brier", "answer": {"win": 0.0127, "tie": 0.1108, "loss": 0.8765}, "source": "reference answer of b3-019", "graded_score": 0.527}
+{"task": "b3-019", "scoring": "brier", "answer": {"win": 0.1091, "tie": 0.6958, "loss": 0.1951}, "source": "reference answer of b3-021", "graded_score": 0.5921}
+{"task": "b3-020", "scoring": "brier", "answer": {"win": 0.1091, "tie": 0.6958, "loss": 0.1951}, "source": "reference answer of b3-021", "graded_score": 0.8039}
+{"task": "b3-021", "scoring": "brier", "answer": {"win": 0.1836, "tie": 0.2871, "loss": 0.5293}, "source": "reference answer of b3-022", "graded_score": 0.8579}
+{"task": "b3-022", "scoring": "brier", "answer": {"win": 0.3552, "tie": 0.4102, "loss": 0.2346}, "source": "reference answer of b3-023", "graded_score": 0.9343}
+{"task": "b3-023", "scoring": "brier", "answer": {"win": 0.7539, "tie": 0.2017, "loss": 0.0444}, "source": "reference answer of b3-000", "graded_score": 0.8807}
+{"task": "b4-000", "scoring": "numeric_rel", "answer": {"answer": 3.717}, "source": "reference answer of b4-002", "graded_score": 0.6393}
+{"task": "b4-001", "scoring": "numeric_rel", "answer": {"answer": 3.717}, "source": "reference answer of b4-002", "graded_score": 0.6205}
+{"task": "b4-002", "scoring": "numeric_rel", "answer": {"answer": 1.745}, "source": "reference answer of b4-003", "graded_score": 0.4695}
+{"task": "b4-003", "scoring": "numeric_rel", "answer": {"answer": 12.0}, "source": "reference answer of b4-004", "graded_score": 0.0}
+{"task": "b4-004", "scoring": "numeric_rel", "answer": {"answer": 5.454}, "source": "reference answer of b4-005", "graded_score": 0.4545}
+{"task": "b4-005", "scoring": "numeric_rel", "answer": {"answer": 11.083}, "source": "reference answer of b4-006", "graded_score": 0.0}
+{"task": "b4-006", "scoring": "numeric_rel", "answer": {"answer": 1.208}, "source": "reference answer of b4-008", "graded_score": 0.109}
+{"task": "b4-007", "scoring": "numeric_rel", "answer": {"answer": 1.208}, "source": "reference answer of b4-008", "graded_score": 0.1111}
+{"task": "b4-008", "scoring": "numeric_rel", "answer": {"answer": 12.0}, "source": "reference answer of b4-009", "graded_score": 0.0}
+{"task": "b4-009", "scoring": "numeric_rel", "answer": {"answer": 2.565}, "source": "reference answer of b4-011", "graded_score": 0.2137}
+{"task": "b4-010", "scoring": "numeric_rel", "answer": {"answer": 2.565}, "source": "reference answer of b4-011", "graded_score": 0.2338}
+{"task": "b4-011", "scoring": "numeric_rel", "answer": {"answer": 0.972}, "source": "reference answer of b4-014", "graded_score": 0.3789}
+{"task": "b4-012", "scoring": "numeric_rel", "answer": {"answer": 0.972}, "source": "reference answer of b4-014", "graded_score": 0.3123}
+{"task": "b4-013", "scoring": "numeric_rel", "answer": {"answer": 0.972}, "source": "reference answer of b4-014", "graded_score": 0.3213}
+{"task": "b4-014", "scoring": "numeric_rel", "answer": {"answer": 2.848}, "source": "reference answer of b4-015", "graded_score": 0.0}
+{"task": "b4-015", "scoring": "numeric_rel", "answer": {"answer": 6.885}, "source": "reference answer of b4-017", "graded_score": 0.0}
+{"task": "b4-016", "scoring": "numeric_rel", "answer": {"answer": 6.885}, "source": "reference answer of b4-017", "graded_score": 0.0}
+{"task": "b4-017", "scoring": "numeric_rel", "answer": {"answer": 2.656}, "source": "reference answer of b4-019", "graded_score": 0.3858}
+{"task": "b4-018", "scoring": "numeric_rel", "answer": {"answer": 2.656}, "source": "reference answer of b4-019", "graded_score": 0.5011}
+{"task": "b4-019", "scoring": "numeric_rel", "answer": {"answer": 4.871}, "source": "reference answer of b4-020", "graded_score": 0.166}
+{"task": "b4-020", "scoring": "numeric_rel", "answer": {"answer": 2.909}, "source": "reference answer of b4-021", "graded_score": 0.5972}
+{"task": "b4-021", "scoring": "numeric_rel", "answer": {"answer": 4.372}, "source": "reference answer of b4-022", "graded_score": 0.4971}
+{"task": "b4-022", "scoring": "numeric_rel", "answer": {"answer": 10.451}, "source": "reference answer of b4-023", "graded_score": 0.0}
+{"task": "b4-023", "scoring": "numeric_rel", "answer": {"answer": 5.814}, "source": "reference answer of b4-000", "graded_score": 0.5563}
+{"task": "b5-000", "scoring": "numeric_abs", "answer": {"answer": 0.93}, "source": "reference answer of b5-001", "graded_score": 0.84}
+{"task": "b5-001", "scoring": "numeric_abs", "answer": {"answer": 0.6975}, "source": "reference answer of b5-003", "graded_score": 0.7675}
+{"task": "b5-002", "scoring": "numeric_abs", "answer": {"answer": 0.6975}, "source": "reference answer of b5-003", "graded_score": 0.83}
+{"task": "b5-003", "scoring": "numeric_abs", "answer": {"answer": 0.9}, "source": "reference answer of b5-005", "graded_score": 0.7975}
+{"task": "b5-004", "scoring": "numeric_abs", "answer": {"answer": 0.9}, "source": "reference answer of b5-005", "graded_score": 0.7875}
+{"task": "b5-005", "scoring": "numeric_abs", "answer": {"answer": 0.735}, "source": "reference answer of b5-007", "graded_score": 0.835}
+{"task": "b5-006", "scoring": "numeric_abs", "answer": {"answer": 0.11}, "source": "reference answer of b5-008", "graded_score": 0.24}
+{"task": "b5-007", "scoring": "numeric_abs", "answer": {"answer": 0.11}, "source": "reference answer of b5-008", "graded_score": 0.375}
+{"task": "b5-008", "scoring": "numeric_abs", "answer": {"answer": 0.8125}, "source": "reference answer of b5-010", "graded_score": 0.2975}
+{"task": "b5-009", "scoring": "numeric_abs", "answer": {"answer": 0.8125}, "source": "reference answer of b5-010", "graded_score": 0.435}
+{"task": "b5-010", "scoring": "numeric_abs", "answer": {"answer": 0.33}, "source": "reference answer of b5-011", "graded_score": 0.5175}
+{"task": "b5-011", "scoring": "numeric_abs", "answer": {"answer": 0.635}, "source": "reference answer of b5-012", "graded_score": 0.695}
+{"task": "b5-012", "scoring": "numeric_abs", "answer": {"answer": 0.395}, "source": "reference answer of b5-013", "graded_score": 0.76}
+{"task": "b5-013", "scoring": "numeric_abs", "answer": {"answer": 0.815}, "source": "reference answer of b5-014", "graded_score": 0.58}
+{"task": "b5-014", "scoring": "numeric_abs", "answer": {"answer": 0.3275}, "source": "reference answer of b5-015", "graded_score": 0.5125}
+{"task": "b5-015", "scoring": "numeric_abs", "answer": {"answer": 0.94}, "source": "reference answer of b5-016", "graded_score": 0.3875}
+{"task": "b5-016", "scoring": "numeric_abs", "answer": {"answer": 0.3775}, "source": "reference answer of b5-017", "graded_score": 0.4375}
+{"task": "b5-017", "scoring": "numeric_abs", "answer": {"answer": 0.9225}, "source": "reference answer of b5-020", "graded_score": 0.455}
+{"task": "b5-018", "scoring": "numeric_abs", "answer": {"answer": 0.9225}, "source": "reference answer of b5-020", "graded_score": 0.4525}
+{"task": "b5-019", "scoring": "numeric_abs", "answer": {"answer": 0.9225}, "source": "reference answer of b5-020", "graded_score": 0.5225}
+{"task": "b5-020", "scoring": "numeric_abs", "answer": {"answer": 0.6625}, "source": "reference answer of b5-022", "graded_score": 0.74}
+{"task": "b5-021", "scoring": "numeric_abs", "answer": {"answer": 0.6625}, "source": "reference answer of b5-022", "graded_score": 0.845}
+{"task": "b5-022", "scoring": "numeric_abs", "answer": {"answer": 0.3875}, "source": "reference answer of b5-023", "graded_score": 0.725}
+{"task": "b5-023", "scoring": "numeric_abs", "answer": {"answer": 0.77}, "source": "reference answer of b5-000", "graded_score": 0.6175}
+{"task": "b6-000", "scoring": "brier", "answer": {"win": 0.5388, "tie": 0.167, "loss": 0.2942}, "source": "reference answer of b6-001", "graded_score": 0.9197}
+{"task": "b6-001", "scoring": "brier", "answer": {"win": 0.8105, "tie": 0.1355, "loss": 0.054}, "source": "reference answer of b6-002", "graded_score": 0.9337}
+{"task": "b6-002", "scoring": "brier", "answer": {"win": 0.2522, "tie": 0.3081, "loss": 0.4397}, "source": "reference answer of b6-003", "graded_score": 0.7549}
+{"task": "b6-003", "scoring": "brier", "answer": {"win": 0.6941, "tie": 0.3054, "loss": 0.0005}, "source": "reference answer of b6-004", "graded_score": 0.8059}
+{"task": "b6-004", "scoring": "brier", "answer": {"win": 0.0166, "tie": 0.0928, "loss": 0.8906}, "source": "reference answer of b6-005", "graded_score": 0.3518}
+{"task": "b6-005", "scoring": "brier", "answer": {"win": 0.3342, "tie": 0.3354, "loss": 0.3303}, "source": "reference answer of b6-006", "graded_score": 0.7632}
+{"task": "b6-006", "scoring": "brier", "answer": {"win": 0.6025, "tie": 0.3242, "loss": 0.0732}, "source": "reference answer of b6-007", "graded_score": 0.9309}
+{"task": "b6-007", "scoring": "brier", "answer": {"win": 0.2852, "tie": 0.647, "loss": 0.0679}, "source": "reference answer of b6-008", "graded_score": 0.8976}
+{"task": "b6-008", "scoring": "brier", "answer": {"win": 0.2461, "tie": 0.2173, "loss": 0.5366}, "source": "reference answer of b6-009", "graded_score": 0.7971}
+{"task": "b6-009", "scoring": "brier", "answer": {"win": 0.0049, "tie": 0.168, "loss": 0.8271}, "source": "reference answer of b6-010", "graded_score": 0.9275}
+{"task": "b6-010", "scoring": "brier", "answer": {"win": 0.8887, "tie": 0.1089, "loss": 0.0024}, "source": "reference answer of b6-011", "graded_score": 0.2676}
+{"task": "b6-011", "scoring": "brier", "answer": {"win": 0.439, "tie": 0.561, "loss": 0.0}, "source": "reference answer of b6-013", "graded_score": 0.7967}
+{"task": "b6-012", "scoring": "brier", "answer": {"win": 0.439, "tie": 0.561, "loss": 0.0}, "source": "reference answer of b6-013", "graded_score": 0.8266}
+{"task": "b6-013", "scoring": "brier", "answer": {"win": 0.0601, "tie": 0.2793, "loss": 0.6606}, "source": "reference answer of b6-014", "graded_score": 0.6703}
+{"task": "b6-014", "scoring": "brier", "answer": {"win": 0.8477, "tie": 0.1216, "loss": 0.0308}, "source": "reference answer of b6-015", "graded_score": 0.4791}
+{"task": "b6-015", "scoring": "brier", "answer": {"win": 0.0, "tie": 0.2231, "loss": 0.7769}, "source": "reference answer of b6-017", "graded_score": 0.3572}
+{"task": "b6-016", "scoring": "brier", "answer": {"win": 0.0, "tie": 0.2231, "loss": 0.7769}, "source": "reference answer of b6-017", "graded_score": 0.3395}
+{"task": "b6-017", "scoring": "brier", "answer": {"win": 0.8369, "tie": 0.1631, "loss": 0.0}, "source": "reference answer of b6-018", "graded_score": 0.3462}
+{"task": "b6-018", "scoring": "brier", "answer": {"win": 0.2173, "tie": 0.3481, "loss": 0.4346}, "source": "reference answer of b6-020", "graded_score": 0.6965}
+{"task": "b6-019", "scoring": "brier", "answer": {"win": 0.2173, "tie": 0.3481, "loss": 0.4346}, "source": "reference answer of b6-020", "graded_score": 0.7586}
+{"task": "b6-020", "scoring": "brier", "answer": {"win": 0.6667, "tie": 0.3333, "loss": 0.0}, "source": "reference answer of b6-021", "graded_score": 0.8045}
+{"task": "b6-021", "scoring": "brier", "answer": {"win": 0.4421, "tie": 0.302, "loss": 0.2559}, "source": "reference answer of b6-022", "graded_score": 0.9415}
+{"task": "b6-022", "scoring": "brier", "answer": {"win": 0.1719, "tie": 0.3547, "loss": 0.4734}, "source": "reference answer of b6-023", "graded_score": 0.9385}
+{"task": "b6-023", "scoring": "brier", "answer": {"win": 0.5388, "tie": 0.167, "loss": 0.2942}, "source": "reference answer of b6-001", "graded_score": 0.899}
+{"task": "d1-000", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d1-001", "graded_score": 0.0}
+{"task": "d1-001", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-003", "graded_score": 0.0}
+{"task": "d1-002", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-003", "graded_score": 0.0}
+{"task": "d1-003", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d1-004", "graded_score": 0.0}
+{"task": "d1-004", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d1-005", "graded_score": 0.0}
+{"task": "d1-005", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-006", "graded_score": 0.0}
+{"task": "d1-006", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-007", "graded_score": 0.0}
+{"task": "d1-007", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-008", "graded_score": 0.0}
+{"task": "d1-008", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d1-009", "graded_score": 0.0}
+{"task": "d1-009", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-011", "graded_score": 0.0}
+{"task": "d1-010", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-011", "graded_score": 0.0}
+{"task": "d1-011", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d1-012", "graded_score": 0.0}
+{"task": "d1-012", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-014", "graded_score": 0.0}
+{"task": "d1-013", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-014", "graded_score": 0.0}
+{"task": "d1-014", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d1-016", "graded_score": 0.0}
+{"task": "d1-015", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d1-016", "graded_score": 0.0}
+{"task": "d1-016", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-017", "graded_score": 0.0}
+{"task": "d1-017", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d1-018", "graded_score": 0.0}
+{"task": "d1-018", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d1-019", "graded_score": 0.0}
+{"task": "d1-019", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-023", "graded_score": 0.0}
+{"task": "d1-020", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-023", "graded_score": 0.0}
+{"task": "d1-021", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-023", "graded_score": 0.0}
+{"task": "d1-022", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d1-023", "graded_score": 0.0}
+{"task": "d1-023", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d1-001", "graded_score": 0.0}
+{"task": "d2-000", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-002", "graded_score": 0.0}
+{"task": "d2-001", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-002", "graded_score": 0.0}
+{"task": "d2-002", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-003", "graded_score": 0.0}
+{"task": "d2-003", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d2-004", "graded_score": 0.0}
+{"task": "d2-004", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-005", "graded_score": 0.0}
+{"task": "d2-005", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-007", "graded_score": 0.0}
+{"task": "d2-006", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-007", "graded_score": 0.0}
+{"task": "d2-007", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d2-008", "graded_score": 0.0}
+{"task": "d2-008", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-010", "graded_score": 0.0}
+{"task": "d2-009", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-010", "graded_score": 0.0}
+{"task": "d2-010", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-011", "graded_score": 0.0}
+{"task": "d2-011", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d2-012", "graded_score": 0.0}
+{"task": "d2-012", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-014", "graded_score": 0.0}
+{"task": "d2-013", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-014", "graded_score": 0.0}
+{"task": "d2-014", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-015", "graded_score": 0.0}
+{"task": "d2-015", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-017", "graded_score": 0.0}
+{"task": "d2-016", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-017", "graded_score": 0.0}
+{"task": "d2-017", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-019", "graded_score": 0.0}
+{"task": "d2-018", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-019", "graded_score": 0.0}
+{"task": "d2-019", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d2-020", "graded_score": 0.0}
+{"task": "d2-020", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d2-021", "graded_score": 0.0}
+{"task": "d2-021", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d2-022", "graded_score": 0.0}
+{"task": "d2-022", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d2-023", "graded_score": 0.0}
+{"task": "d2-023", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d2-000", "graded_score": 0.0}
+{"task": "d3-000", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-001", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.6895}
+{"task": "d3-002", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-003", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.5541}
+{"task": "d3-004", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.5303}
+{"task": "d3-005", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6689}
+{"task": "d3-006", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.7415}
+{"task": "d3-007", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0944}
+{"task": "d3-008", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.4819}
+{"task": "d3-009", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-010", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.7462}
+{"task": "d3-011", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-012", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.1136}
+{"task": "d3-013", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.497}
+{"task": "d3-014", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2462}
+{"task": "d3-015", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.7497}
+{"task": "d3-016", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-017", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.8369}
+{"task": "d3-018", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.1742}
+{"task": "d3-019", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-020", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.8103}
+{"task": "d3-021", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-022", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "d3-023", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.8945}
+{"task": "d4-000", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d4-002", "graded_score": 0.0}
+{"task": "d4-001", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d4-002", "graded_score": 0.0}
+{"task": "d4-002", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d4-003", "graded_score": 0.0}
+{"task": "d4-003", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d4-006", "graded_score": 0.0}
+{"task": "d4-004", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d4-006", "graded_score": 0.0}
+{"task": "d4-005", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d4-006", "graded_score": 0.0}
+{"task": "d4-006", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d4-007", "graded_score": 0.0}
+{"task": "d4-007", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d4-009", "graded_score": 0.0}
+{"task": "d4-008", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of d4-009", "graded_score": 0.0}
+{"task": "d4-009", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d4-011", "graded_score": 0.0}
+{"task": "d4-010", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of d4-011", "graded_score": 0.0}
+{"task": "d4-011", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of d4-012", "graded_score": 0.0}
+{"task": "d4-012", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d4-002", "graded_score": 0.0}
+{"task": "d4-013", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d4-002", "graded_score": 0.0}
+{"task": "d4-014", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d4-002", "graded_score": 0.0}
+{"task": "d4-015", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of d4-002", "graded_score": 0.0}
+{"task": "d5-000", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.668}
+{"task": "d5-001", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.7959}
+{"task": "d5-002", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.6223}
+{"task": "d5-003", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0195}
+{"task": "d5-004", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.1223}
+{"task": "d5-005", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.787}
+{"task": "d5-006", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.6753}
+{"task": "d5-007", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6267}
+{"task": "d5-008", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2614}
+{"task": "d5-009", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0086}
+{"task": "d5-010", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.1447}
+{"task": "d5-011", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.3668}
+{"task": "d5-012", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0186}
+{"task": "d5-013", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0402}
+{"task": "d5-014", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0046}
+{"task": "d5-015", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.206}
+{"task": "d5-016", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0985}
+{"task": "d5-017", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2974}
+{"task": "d5-018", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2404}
+{"task": "d5-019", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.8289}
+{"task": "d5-020", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.6855}
+{"task": "d5-021", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0552}
+{"task": "d5-022", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.5092}
+{"task": "d5-023", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.3532}
+{"task": "e1-000", "scoring": "exact", "answer": {"answer": 9}, "source": "reference answer of e1-001", "graded_score": 0.0}
+{"task": "e1-001", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of e1-002", "graded_score": 0.0}
+{"task": "e1-002", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e1-003", "graded_score": 0.0}
+{"task": "e1-003", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e1-004", "graded_score": 0.0}
+{"task": "e1-004", "scoring": "exact", "answer": {"answer": 9}, "source": "reference answer of e1-005", "graded_score": 0.0}
+{"task": "e1-005", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e1-006", "graded_score": 0.0}
+{"task": "e1-006", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e1-007", "graded_score": 0.0}
+{"task": "e1-007", "scoring": "exact", "answer": {"answer": 9}, "source": "reference answer of e1-008", "graded_score": 0.0}
+{"task": "e1-008", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e1-010", "graded_score": 0.0}
+{"task": "e1-009", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e1-010", "graded_score": 0.0}
+{"task": "e1-010", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e1-012", "graded_score": 0.0}
+{"task": "e1-011", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e1-012", "graded_score": 0.0}
+{"task": "e1-012", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e1-013", "graded_score": 0.0}
+{"task": "e1-013", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of e1-014", "graded_score": 0.0}
+{"task": "e1-014", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e1-015", "graded_score": 0.0}
+{"task": "e1-015", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e1-016", "graded_score": 0.0}
+{"task": "e1-016", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of e1-018", "graded_score": 0.0}
+{"task": "e1-017", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of e1-018", "graded_score": 0.0}
+{"task": "e1-018", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e1-019", "graded_score": 0.0}
+{"task": "e1-019", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of e1-020", "graded_score": 0.0}
+{"task": "e1-020", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e1-021", "graded_score": 0.0}
+{"task": "e1-021", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e1-022", "graded_score": 0.0}
+{"task": "e1-022", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of e1-023", "graded_score": 0.0}
+{"task": "e1-023", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e1-000", "graded_score": 0.0}
+{"task": "e2-000", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of e2-001", "graded_score": 0.0}
+{"task": "e2-001", "scoring": "exact", "answer": {"answer": 10}, "source": "reference answer of e2-002", "graded_score": 0.0}
+{"task": "e2-002", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e2-003", "graded_score": 0.0}
+{"task": "e2-003", "scoring": "exact", "answer": {"answer": 10}, "source": "reference answer of e2-005", "graded_score": 0.0}
+{"task": "e2-004", "scoring": "exact", "answer": {"answer": 10}, "source": "reference answer of e2-005", "graded_score": 0.0}
+{"task": "e2-005", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e2-006", "graded_score": 0.0}
+{"task": "e2-006", "scoring": "exact", "answer": {"answer": 9}, "source": "reference answer of e2-007", "graded_score": 0.0}
+{"task": "e2-007", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e2-008", "graded_score": 0.0}
+{"task": "e2-008", "scoring": "exact", "answer": {"answer": 13}, "source": "reference answer of e2-009", "graded_score": 0.0}
+{"task": "e2-009", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e2-010", "graded_score": 0.0}
+{"task": "e2-010", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e2-011", "graded_score": 0.0}
+{"task": "e2-011", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e2-012", "graded_score": 0.0}
+{"task": "e2-012", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e2-013", "graded_score": 0.0}
+{"task": "e2-013", "scoring": "exact", "answer": {"answer": 8}, "source": "reference answer of e2-014", "graded_score": 0.0}
+{"task": "e2-014", "scoring": "exact", "answer": {"answer": 13}, "source": "reference answer of e2-015", "graded_score": 0.0}
+{"task": "e2-015", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e2-016", "graded_score": 0.0}
+{"task": "e2-016", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e2-017", "graded_score": 0.0}
+{"task": "e2-017", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e2-018", "graded_score": 0.0}
+{"task": "e2-018", "scoring": "exact", "answer": {"answer": 10}, "source": "reference answer of e2-019", "graded_score": 0.0}
+{"task": "e2-019", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e2-020", "graded_score": 0.0}
+{"task": "e2-020", "scoring": "exact", "answer": {"answer": 11}, "source": "reference answer of e2-021", "graded_score": 0.0}
+{"task": "e2-021", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e2-022", "graded_score": 0.0}
+{"task": "e2-022", "scoring": "exact", "answer": {"answer": 10}, "source": "reference answer of e2-023", "graded_score": 0.0}
+{"task": "e2-023", "scoring": "exact", "answer": {"answer": 12}, "source": "reference answer of e2-000", "graded_score": 0.0}
+{"task": "e3-000", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-001", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-002", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-003", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-004", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-005", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-006", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-007", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-008", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-009", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-010", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-011", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-012", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-013", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-014", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-015", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-016", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-017", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-018", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-019", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-020", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-021", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-022", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e3-023", "scoring": "value_map", "answer": {"answer": []}, "source": "worst option", "graded_score": 0.0}
+{"task": "e4-000", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-001", "graded_score": 0.0}
+{"task": "e4-001", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-004", "graded_score": 0.0}
+{"task": "e4-002", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-004", "graded_score": 0.0}
+{"task": "e4-003", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-004", "graded_score": 0.0}
+{"task": "e4-004", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-006", "graded_score": 0.0}
+{"task": "e4-005", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-006", "graded_score": 0.0}
+{"task": "e4-006", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-007", "graded_score": 0.0}
+{"task": "e4-007", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-011", "graded_score": 0.0}
+{"task": "e4-008", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-011", "graded_score": 0.0}
+{"task": "e4-009", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-011", "graded_score": 0.0}
+{"task": "e4-010", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-011", "graded_score": 0.0}
+{"task": "e4-011", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-014", "graded_score": 0.0}
+{"task": "e4-012", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-014", "graded_score": 0.0}
+{"task": "e4-013", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-014", "graded_score": 0.0}
+{"task": "e4-014", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-015", "graded_score": 0.0}
+{"task": "e4-015", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-017", "graded_score": 0.0}
+{"task": "e4-016", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-017", "graded_score": 0.0}
+{"task": "e4-017", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-019", "graded_score": 0.0}
+{"task": "e4-018", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-019", "graded_score": 0.0}
+{"task": "e4-019", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-021", "graded_score": 0.0}
+{"task": "e4-020", "scoring": "exact", "answer": {"answer": "no"}, "source": "reference answer of e4-021", "graded_score": 0.0}
+{"task": "e4-021", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-001", "graded_score": 0.0}
+{"task": "e4-022", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-001", "graded_score": 0.0}
+{"task": "e4-023", "scoring": "exact", "answer": {"answer": "yes"}, "source": "reference answer of e4-001", "graded_score": 0.0}
+{"task": "e5-000", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e5-001", "graded_score": 0.0}
+{"task": "e5-001", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e5-003", "graded_score": 0.0}
+{"task": "e5-002", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e5-003", "graded_score": 0.0}
+{"task": "e5-003", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e5-004", "graded_score": 0.0}
+{"task": "e5-004", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e5-006", "graded_score": 0.0}
+{"task": "e5-005", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e5-006", "graded_score": 0.0}
+{"task": "e5-006", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e5-007", "graded_score": 0.0}
+{"task": "e5-007", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e5-008", "graded_score": 0.0}
+{"task": "e5-008", "scoring": "exact", "answer": {"answer": 9}, "source": "reference answer of e5-010", "graded_score": 0.0}
+{"task": "e5-009", "scoring": "exact", "answer": {"answer": 9}, "source": "reference answer of e5-010", "graded_score": 0.0}
+{"task": "e5-010", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e5-011", "graded_score": 0.0}
+{"task": "e5-011", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e5-013", "graded_score": 0.0}
+{"task": "e5-012", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of e5-013", "graded_score": 0.0}
+{"task": "e5-013", "scoring": "exact", "answer": {"answer": 8}, "source": "reference answer of e5-014", "graded_score": 0.0}
+{"task": "e5-014", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e5-016", "graded_score": 0.0}
+{"task": "e5-015", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e5-016", "graded_score": 0.0}
+{"task": "e5-016", "scoring": "exact", "answer": {"answer": 4}, "source": "reference answer of e5-017", "graded_score": 0.0}
+{"task": "e5-017", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e5-019", "graded_score": 0.0}
+{"task": "e5-018", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e5-019", "graded_score": 0.0}
+{"task": "e5-019", "scoring": "exact", "answer": {"answer": 8}, "source": "reference answer of e5-020", "graded_score": 0.0}
+{"task": "e5-020", "scoring": "exact", "answer": {"answer": 6}, "source": "reference answer of e5-021", "graded_score": 0.0}
+{"task": "e5-021", "scoring": "exact", "answer": {"answer": 5}, "source": "reference answer of e5-022", "graded_score": 0.0}
+{"task": "e5-022", "scoring": "exact", "answer": {"answer": 7}, "source": "reference answer of e5-023", "graded_score": 0.0}
+{"task": "e5-023", "scoring": "exact", "answer": {"answer": 4}, "source": "reference answer of e5-000", "graded_score": 0.0}
+{"task": "n1-000", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-001", "graded_score": 0.0}
+{"task": "n1-001", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-002", "graded_score": 0.0}
+{"task": "n1-002", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n1-003", "graded_score": 0.0}
+{"task": "n1-003", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-004", "graded_score": 0.0}
+{"task": "n1-004", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-005", "graded_score": 0.0}
+{"task": "n1-005", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-006", "graded_score": 0.0}
+{"task": "n1-006", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n1-007", "graded_score": 0.0}
+{"task": "n1-007", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-008", "graded_score": 0.0}
+{"task": "n1-008", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-009", "graded_score": 0.0}
+{"task": "n1-009", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-010", "graded_score": 0.0}
+{"task": "n1-010", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n1-011", "graded_score": 0.0}
+{"task": "n1-011", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-012", "graded_score": 0.0}
+{"task": "n1-012", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-013", "graded_score": 0.0}
+{"task": "n1-013", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-014", "graded_score": 0.0}
+{"task": "n1-014", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-015", "graded_score": 0.0}
+{"task": "n1-015", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-016", "graded_score": 0.0}
+{"task": "n1-016", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-017", "graded_score": 0.0}
+{"task": "n1-017", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-018", "graded_score": 0.0}
+{"task": "n1-018", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-019", "graded_score": 0.0}
+{"task": "n1-019", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-020", "graded_score": 0.0}
+{"task": "n1-020", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-021", "graded_score": 0.0}
+{"task": "n1-021", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n1-022", "graded_score": 0.0}
+{"task": "n1-022", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-023", "graded_score": 0.0}
+{"task": "n1-023", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-024", "graded_score": 0.0}
+{"task": "n1-024", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n1-025", "graded_score": 0.0}
+{"task": "n1-025", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-000", "graded_score": 0.0}
+{"task": "n1-026", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-000", "graded_score": 0.0}
+{"task": "n1-027", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-000", "graded_score": 0.0}
+{"task": "n1-028", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n1-000", "graded_score": 0.0}
+{"task": "n2-000", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-001", "graded_score": 0.0}
+{"task": "n2-001", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-002", "graded_score": 0.0}
+{"task": "n2-002", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n2-003", "graded_score": 0.0}
+{"task": "n2-003", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-004", "graded_score": 0.0}
+{"task": "n2-004", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-005", "graded_score": 0.0}
+{"task": "n2-005", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-006", "graded_score": 0.0}
+{"task": "n2-006", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n2-007", "graded_score": 0.0}
+{"task": "n2-007", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-008", "graded_score": 0.0}
+{"task": "n2-008", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-009", "graded_score": 0.0}
+{"task": "n2-009", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-010", "graded_score": 0.0}
+{"task": "n2-010", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n2-011", "graded_score": 0.0}
+{"task": "n2-011", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-012", "graded_score": 0.0}
+{"task": "n2-012", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-013", "graded_score": 0.0}
+{"task": "n2-013", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-014", "graded_score": 0.0}
+{"task": "n2-014", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n2-015", "graded_score": 0.0}
+{"task": "n2-015", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-016", "graded_score": 0.0}
+{"task": "n2-016", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-017", "graded_score": 0.0}
+{"task": "n2-017", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-018", "graded_score": 0.0}
+{"task": "n2-018", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n2-019", "graded_score": 0.0}
+{"task": "n2-019", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-020", "graded_score": 0.0}
+{"task": "n2-020", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-021", "graded_score": 0.0}
+{"task": "n2-021", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-022", "graded_score": 0.0}
+{"task": "n2-022", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of n2-023", "graded_score": 0.0}
+{"task": "n2-023", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of n2-024", "graded_score": 0.0}
+{"task": "n2-024", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of n2-025", "graded_score": 0.0}
+{"task": "n2-025", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-000", "graded_score": 0.0}
+{"task": "n2-026", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of n2-000", "graded_score": 0.0}
+{"task": "o1-000", "scoring": "value_map_str", "answer": {"answer": "CADB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o1-001", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.6227}
+{"task": "o1-002", "scoring": "value_map_str", "answer": {"answer": "ABCD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o1-003", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.7832}
+{"task": "o1-004", "scoring": "value_map_str", "answer": {"answer": "DACB"}, "source": "worst option", "graded_score": 0.8614}
+{"task": "o1-005", "scoring": "value_map_str", "answer": {"answer": "ACBD"}, "source": "worst option", "graded_score": 0.0351}
+{"task": "o1-006", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.2129}
+{"task": "o1-007", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.4816}
+{"task": "o1-008", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o1-009", "scoring": "value_map_str", "answer": {"answer": "ACBD"}, "source": "worst option", "graded_score": 0.6782}
+{"task": "o1-010", "scoring": "value_map_str", "answer": {"answer": "ABCD"}, "source": "worst option", "graded_score": 0.3558}
+{"task": "o1-011", "scoring": "value_map_str", "answer": {"answer": "BACD"}, "source": "worst option", "graded_score": 0.4548}
+{"task": "o1-012", "scoring": "value_map_str", "answer": {"answer": "DBAC"}, "source": "worst option", "graded_score": 0.798}
+{"task": "o1-013", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.8163}
+{"task": "o1-014", "scoring": "value_map_str", "answer": {"answer": "ABCD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o1-015", "scoring": "value_map_str", "answer": {"answer": "BACD"}, "source": "worst option", "graded_score": 0.5152}
+{"task": "o1-016", "scoring": "value_map_str", "answer": {"answer": "BACD"}, "source": "worst option", "graded_score": 0.6056}
+{"task": "o1-017", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.6651}
+{"task": "o1-018", "scoring": "value_map_str", "answer": {"answer": "BCAD"}, "source": "worst option", "graded_score": 0.1381}
+{"task": "o1-019", "scoring": "value_map_str", "answer": {"answer": "ACBD"}, "source": "worst option", "graded_score": 0.6204}
+{"task": "o1-020", "scoring": "value_map_str", "answer": {"answer": "DCAB"}, "source": "worst option", "graded_score": 0.1376}
+{"task": "o1-021", "scoring": "value_map_str", "answer": {"answer": "BCDA"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o1-022", "scoring": "value_map_str", "answer": {"answer": "ABCD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o1-023", "scoring": "value_map_str", "answer": {"answer": "BDAC"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o2-000", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.4621}
+{"task": "o2-001", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.4431}
+{"task": "o2-002", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.5408}
+{"task": "o2-003", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.8221}
+{"task": "o2-004", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.0412}
+{"task": "o2-005", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.7529}
+{"task": "o2-006", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.2155}
+{"task": "o2-007", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.825}
+{"task": "o2-008", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.2702}
+{"task": "o2-009", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.8315}
+{"task": "o2-010", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.0093}
+{"task": "o2-011", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.5375}
+{"task": "o2-012", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o2-013", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.8286}
+{"task": "o2-014", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.8175}
+{"task": "o2-015", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.0059}
+{"task": "o2-016", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.5641}
+{"task": "o2-017", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o2-018", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.4712}
+{"task": "o2-019", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.0057}
+{"task": "o2-020", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o2-021", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.4987}
+{"task": "o2-022", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.705}
+{"task": "o2-023", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.3202}
+{"task": "o3-000", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.4641}
+{"task": "o3-001", "scoring": "value_map_str", "answer": {"answer": "CBDA"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o3-002", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o3-003", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.4633}
+{"task": "o3-004", "scoring": "value_map_str", "answer": {"answer": "ACDB"}, "source": "worst option", "graded_score": 0.1477}
+{"task": "o3-005", "scoring": "value_map_str", "answer": {"answer": "CDBA"}, "source": "worst option", "graded_score": 0.4648}
+{"task": "o3-006", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o3-007", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.0119}
+{"task": "o3-008", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.5076}
+{"task": "o3-009", "scoring": "value_map_str", "answer": {"answer": "CDBA"}, "source": "worst option", "graded_score": 0.0046}
+{"task": "o3-010", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.1446}
+{"task": "o3-011", "scoring": "value_map_str", "answer": {"answer": "CDAB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o3-012", "scoring": "value_map_str", "answer": {"answer": "CDBA"}, "source": "worst option", "graded_score": 0.5031}
+{"task": "o3-013", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.2878}
+{"task": "o3-014", "scoring": "value_map_str", "answer": {"answer": "CDAB"}, "source": "worst option", "graded_score": 0.1273}
+{"task": "o3-015", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.5738}
+{"task": "o3-016", "scoring": "value_map_str", "answer": {"answer": "CDBA"}, "source": "worst option", "graded_score": 0.5107}
+{"task": "o3-017", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.1933}
+{"task": "o3-018", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.3487}
+{"task": "o3-019", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o3-020", "scoring": "value_map_str", "answer": {"answer": "CBDA"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o3-021", "scoring": "value_map_str", "answer": {"answer": "CADB"}, "source": "worst option", "graded_score": 0.017}
+{"task": "o3-022", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.4691}
+{"task": "o3-023", "scoring": "value_map_str", "answer": {"answer": "CDBA"}, "source": "worst option", "graded_score": 0.0097}
+{"task": "o4-000", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.3624}
+{"task": "o4-001", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.4412}
+{"task": "o4-002", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.3012}
+{"task": "o4-003", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.8489}
+{"task": "o4-004", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.5299}
+{"task": "o4-005", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.8323}
+{"task": "o4-006", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.4933}
+{"task": "o4-007", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.3799}
+{"task": "o4-008", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.6088}
+{"task": "o4-009", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.23}
+{"task": "o4-010", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o4-011", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.6845}
+{"task": "o4-012", "scoring": "value_map_str", "answer": {"answer": "ABC"}, "source": "worst option", "graded_score": 0.7355}
+{"task": "o4-013", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.3834}
+{"task": "o4-014", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.9014}
+{"task": "o4-015", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.8194}
+{"task": "o4-016", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.3332}
+{"task": "o4-017", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.2622}
+{"task": "o4-018", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.8124}
+{"task": "o4-019", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.3214}
+{"task": "o4-020", "scoring": "value_map_str", "answer": {"answer": "BCA"}, "source": "worst option", "graded_score": 0.8547}
+{"task": "o4-021", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.7399}
+{"task": "o4-022", "scoring": "value_map_str", "answer": {"answer": "CAB"}, "source": "worst option", "graded_score": 0.8802}
+{"task": "o4-023", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.75}
+{"task": "o5-000", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.3039}
+{"task": "o5-001", "scoring": "value_map_str", "answer": {"answer": "ACBD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-002", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.7501}
+{"task": "o5-003", "scoring": "value_map_str", "answer": {"answer": "ACBD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-004", "scoring": "value_map_str", "answer": {"answer": "ABCD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-005", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.2302}
+{"task": "o5-006", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-007", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.3027}
+{"task": "o5-008", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.1694}
+{"task": "o5-009", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.11}
+{"task": "o5-010", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.2676}
+{"task": "o5-011", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-012", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-013", "scoring": "value_map_str", "answer": {"answer": "ABCD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-014", "scoring": "value_map_str", "answer": {"answer": "ACBD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-015", "scoring": "value_map_str", "answer": {"answer": "CBA"}, "source": "worst option", "graded_score": 0.0219}
+{"task": "o5-016", "scoring": "value_map_str", "answer": {"answer": "BAC"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-017", "scoring": "value_map_str", "answer": {"answer": "CDAB"}, "source": "worst option", "graded_score": 0.2595}
+{"task": "o5-018", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-019", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.5775}
+{"task": "o5-020", "scoring": "value_map_str", "answer": {"answer": "BCAD"}, "source": "worst option", "graded_score": 0.0}
+{"task": "o5-021", "scoring": "value_map_str", "answer": {"answer": "CBAD"}, "source": "worst option", "graded_score": 0.155}
+{"task": "o5-022", "scoring": "value_map_str", "answer": {"answer": "CABD"}, "source": "worst option", "graded_score": 0.1087}
+{"task": "o5-023", "scoring": "value_map_str", "answer": {"answer": "ACB"}, "source": "worst option", "graded_score": 0.0}
+{"task": "p1-000", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p1-001", "graded_score": 0.0}
+{"task": "p1-001", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p1-002", "graded_score": 0.0}
+{"task": "p1-002", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p1-003", "graded_score": 0.0}
+{"task": "p1-003", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p1-004", "graded_score": 0.0}
+{"task": "p1-004", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p1-007", "graded_score": 0.0}
+{"task": "p1-005", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p1-007", "graded_score": 0.0}
+{"task": "p1-006", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p1-007", "graded_score": 0.0}
+{"task": "p1-007", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p1-008", "graded_score": 0.0}
+{"task": "p1-008", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p1-010", "graded_score": 0.0}
+{"task": "p1-009", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p1-010", "graded_score": 0.0}
+{"task": "p1-010", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p1-011", "graded_score": 0.0}
+{"task": "p1-011", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p1-012", "graded_score": 0.0}
+{"task": "p1-012", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p1-013", "graded_score": 0.0}
+{"task": "p1-013", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p1-014", "graded_score": 0.0}
+{"task": "p1-014", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p1-015", "graded_score": 0.0}
+{"task": "p1-015", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p1-016", "graded_score": 0.0}
+{"task": "p1-016", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p1-017", "graded_score": 0.0}
+{"task": "p1-017", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p1-019", "graded_score": 0.0}
+{"task": "p1-018", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p1-019", "graded_score": 0.0}
+{"task": "p1-019", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p1-020", "graded_score": 0.0}
+{"task": "p1-020", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p1-021", "graded_score": 0.0}
+{"task": "p1-021", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p1-022", "graded_score": 0.0}
+{"task": "p1-022", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p1-023", "graded_score": 0.0}
+{"task": "p1-023", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p1-000", "graded_score": 0.0}
+{"task": "p2-000", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-001", "graded_score": 0.0}
+{"task": "p2-001", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p2-002", "graded_score": 0.0}
+{"task": "p2-002", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-003", "graded_score": 0.0}
+{"task": "p2-003", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-004", "graded_score": 0.0}
+{"task": "p2-004", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-006", "graded_score": 0.0}
+{"task": "p2-005", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-006", "graded_score": 0.0}
+{"task": "p2-006", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p2-007", "graded_score": 0.0}
+{"task": "p2-007", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-008", "graded_score": 0.0}
+{"task": "p2-008", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p2-010", "graded_score": 0.0}
+{"task": "p2-009", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p2-010", "graded_score": 0.0}
+{"task": "p2-010", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-011", "graded_score": 0.0}
+{"task": "p2-011", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p2-012", "graded_score": 0.0}
+{"task": "p2-012", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-013", "graded_score": 0.0}
+{"task": "p2-013", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p2-014", "graded_score": 0.0}
+{"task": "p2-014", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p2-015", "graded_score": 0.0}
+{"task": "p2-015", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p2-016", "graded_score": 0.0}
+{"task": "p2-016", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-017", "graded_score": 0.0}
+{"task": "p2-017", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p2-018", "graded_score": 0.0}
+{"task": "p2-018", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-019", "graded_score": 0.0}
+{"task": "p2-019", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-021", "graded_score": 0.0}
+{"task": "p2-020", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p2-021", "graded_score": 0.0}
+{"task": "p2-021", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-023", "graded_score": 0.0}
+{"task": "p2-022", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p2-023", "graded_score": 0.0}
+{"task": "p2-023", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p2-000", "graded_score": 0.0}
+{"task": "p3-000", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p3-001", "graded_score": 0.0}
+{"task": "p3-001", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p3-003", "graded_score": 0.0}
+{"task": "p3-002", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p3-003", "graded_score": 0.0}
+{"task": "p3-003", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p3-004", "graded_score": 0.0}
+{"task": "p3-004", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p3-005", "graded_score": 0.0}
+{"task": "p3-005", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p3-006", "graded_score": 0.0}
+{"task": "p3-006", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p3-008", "graded_score": 0.0}
+{"task": "p3-007", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p3-008", "graded_score": 0.0}
+{"task": "p3-008", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p3-009", "graded_score": 0.0}
+{"task": "p3-009", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p3-010", "graded_score": 0.0}
+{"task": "p3-010", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p3-011", "graded_score": 0.0}
+{"task": "p3-011", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p3-012", "graded_score": 0.0}
+{"task": "p3-012", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p3-013", "graded_score": 0.0}
+{"task": "p3-013", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p3-014", "graded_score": 0.0}
+{"task": "p3-014", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p3-015", "graded_score": 0.0}
+{"task": "p3-015", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p3-016", "graded_score": 0.0}
+{"task": "p3-016", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p3-017", "graded_score": 0.0}
+{"task": "p3-017", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p3-018", "graded_score": 0.0}
+{"task": "p3-018", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p3-019", "graded_score": 0.0}
+{"task": "p3-019", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p3-020", "graded_score": 0.0}
+{"task": "p3-020", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p3-022", "graded_score": 0.0}
+{"task": "p3-021", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p3-022", "graded_score": 0.0}
+{"task": "p3-022", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p3-023", "graded_score": 0.0}
+{"task": "p3-023", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p3-000", "graded_score": 0.0}
+{"task": "p4-000", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p4-001", "graded_score": 0.0}
+{"task": "p4-001", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-002", "graded_score": 0.0}
+{"task": "p4-002", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p4-003", "graded_score": 0.0}
+{"task": "p4-003", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p4-004", "graded_score": 0.0}
+{"task": "p4-004", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p4-005", "graded_score": 0.0}
+{"task": "p4-005", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p4-006", "graded_score": 0.0}
+{"task": "p4-006", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p4-007", "graded_score": 0.0}
+{"task": "p4-007", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p4-009", "graded_score": 0.0}
+{"task": "p4-008", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p4-009", "graded_score": 0.0}
+{"task": "p4-009", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p4-010", "graded_score": 0.0}
+{"task": "p4-010", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p4-011", "graded_score": 0.0}
+{"task": "p4-011", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p4-012", "graded_score": 0.0}
+{"task": "p4-012", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p4-013", "graded_score": 0.0}
+{"task": "p4-013", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-015", "graded_score": 0.0}
+{"task": "p4-014", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-015", "graded_score": 0.0}
+{"task": "p4-015", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p4-016", "graded_score": 0.0}
+{"task": "p4-016", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p4-017", "graded_score": 0.0}
+{"task": "p4-017", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-021", "graded_score": 0.0}
+{"task": "p4-018", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-021", "graded_score": 0.0}
+{"task": "p4-019", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-021", "graded_score": 0.0}
+{"task": "p4-020", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-021", "graded_score": 0.0}
+{"task": "p4-021", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p4-022", "graded_score": 0.0}
+{"task": "p4-022", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p4-023", "graded_score": 0.0}
+{"task": "p4-023", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p4-000", "graded_score": 0.0}
+{"task": "p5-000", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p5-001", "graded_score": 0.0}
+{"task": "p5-001", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p5-002", "graded_score": 0.0}
+{"task": "p5-002", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p5-003", "graded_score": 0.0}
+{"task": "p5-003", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p5-006", "graded_score": 0.0}
+{"task": "p5-004", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p5-006", "graded_score": 0.0}
+{"task": "p5-005", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p5-006", "graded_score": 0.0}
+{"task": "p5-006", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p5-007", "graded_score": 0.0}
+{"task": "p5-007", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p5-008", "graded_score": 0.0}
+{"task": "p5-008", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p5-009", "graded_score": 0.0}
+{"task": "p5-009", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p5-011", "graded_score": 0.0}
+{"task": "p5-010", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p5-011", "graded_score": 0.0}
+{"task": "p5-011", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p5-013", "graded_score": 0.0}
+{"task": "p5-012", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p5-013", "graded_score": 0.0}
+{"task": "p5-013", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p5-014", "graded_score": 0.0}
+{"task": "p5-014", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p5-015", "graded_score": 0.0}
+{"task": "p5-015", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p5-017", "graded_score": 0.0}
+{"task": "p5-016", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p5-017", "graded_score": 0.0}
+{"task": "p5-017", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p5-019", "graded_score": 0.0}
+{"task": "p5-018", "scoring": "exact", "answer": {"answer": "A"}, "source": "reference answer of p5-019", "graded_score": 0.0}
+{"task": "p5-019", "scoring": "exact", "answer": {"answer": "B"}, "source": "reference answer of p5-020", "graded_score": 0.0}
+{"task": "p5-020", "scoring": "exact", "answer": {"answer": "D"}, "source": "reference answer of p5-021", "graded_score": 0.0}
+{"task": "p5-021", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p5-023", "graded_score": 0.0}
+{"task": "p5-022", "scoring": "exact", "answer": {"answer": "C"}, "source": "reference answer of p5-023", "graded_score": 0.0}
+{"task": "p5-023", "scoring": "exact", "answer": {"answer": "E"}, "source": "reference answer of p5-000", "graded_score": 0.0}
+{"task": "r1-000", "scoring": "set", "answer": {"answer": ["A", "C", "D", "E"]}, "source": "reference answer of r1-001", "graded_score": 0.0}
+{"task": "r1-001", "scoring": "set", "answer": {"answer": ["D", "F"]}, "source": "reference answer of r1-002", "graded_score": 0.0}
+{"task": "r1-002", "scoring": "set", "answer": {"answer": ["C", "D", "E", "F"]}, "source": "reference answer of r1-003", "graded_score": 0.0}
+{"task": "r1-003", "scoring": "set", "answer": {"answer": ["C", "E", "F"]}, "source": "reference answer of r1-004", "graded_score": 0.0}
+{"task": "r1-004", "scoring": "set", "answer": {"answer": ["B", "C", "E"]}, "source": "reference answer of r1-005", "graded_score": 0.0}
+{"task": "r1-005", "scoring": "set", "answer": {"answer": ["B", "C", "D", "E", "F"]}, "source": "reference answer of r1-006", "graded_score": 0.0}
+{"task": "r1-006", "scoring": "set", "answer": {"answer": ["A", "C"]}, "source": "reference answer of r1-007", "graded_score": 0.0}
+{"task": "r1-007", "scoring": "set", "answer": {"answer": ["B", "C"]}, "source": "reference answer of r1-008", "graded_score": 0.0}
+{"task": "r1-008", "scoring": "set", "answer": {"answer": ["A", "C", "E"]}, "source": "reference answer of r1-009", "graded_score": 0.0}
+{"task": "r1-009", "scoring": "set", "answer": {"answer": ["C", "E", "F"]}, "source": "reference answer of r1-010", "graded_score": 0.0}
+{"task": "r1-010", "scoring": "set", "answer": {"answer": ["A", "B", "C", "D", "F"]}, "source": "reference answer of r1-011", "graded_score": 0.0}
+{"task": "r1-011", "scoring": "set", "answer": {"answer": ["C", "E"]}, "source": "reference answer of r1-012", "graded_score": 0.0}
+{"task": "r1-012", "scoring": "set", "answer": {"answer": ["B"]}, "source": "reference answer of r1-013", "graded_score": 0.0}
+{"task": "r1-013", "scoring": "set", "answer": {"answer": ["A", "C", "D", "E", "F"]}, "source": "reference answer of r1-014", "graded_score": 0.0}
+{"task": "r1-014", "scoring": "set", "answer": {"answer": ["A", "B", "C", "D", "F"]}, "source": "reference answer of r1-015", "graded_score": 0.0}
+{"task": "r1-015", "scoring": "set", "answer": {"answer": ["D", "F"]}, "source": "reference answer of r1-016", "graded_score": 0.0}
+{"task": "r1-016", "scoring": "set", "answer": {"answer": ["A", "B", "C", "D", "E"]}, "source": "reference answer of r1-017", "graded_score": 0.0}
+{"task": "r1-017", "scoring": "set", "answer": {"answer": ["A", "C", "D", "E", "F"]}, "source": "reference answer of r1-018", "graded_score": 0.0}
+{"task": "r1-018", "scoring": "set", "answer": {"answer": ["A", "B", "C", "D", "E"]}, "source": "reference answer of r1-019", "graded_score": 0.0}
+{"task": "r1-019", "scoring": "set", "answer": {"answer": ["A", "C"]}, "source": "reference answer of r1-020", "graded_score": 0.0}
+{"task": "r1-020", "scoring": "set", "answer": {"answer": ["A", "B", "D", "F"]}, "source": "reference answer of r1-021", "graded_score": 0.0}
+{"task": "r1-021", "scoring": "set", "answer": {"answer": ["A", "B", "C", "D", "F"]}, "source": "reference answer of r1-022", "graded_score": 0.0}
+{"task": "r1-022", "scoring": "set", "answer": {"answer": ["A", "E", "F"]}, "source": "reference answer of r1-023", "graded_score": 0.0}
+{"task": "r1-023", "scoring": "set", "answer": {"answer": ["B", "D", "F"]}, "source": "reference answer of r1-000", "graded_score": 0.0}
+{"task": "r2-000", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of r2-001", "graded_score": 0.0}
+{"task": "r2-001", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-002", "graded_score": 0.0}
+{"task": "r2-002", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-003", "graded_score": 0.0}
+{"task": "r2-003", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-007", "graded_score": 0.0}
+{"task": "r2-004", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-007", "graded_score": 0.0}
+{"task": "r2-005", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-007", "graded_score": 0.0}
+{"task": "r2-006", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-007", "graded_score": 0.0}
+{"task": "r2-007", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-008", "graded_score": 0.0}
+{"task": "r2-008", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of r2-009", "graded_score": 0.0}
+{"task": "r2-009", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-010", "graded_score": 0.0}
+{"task": "r2-010", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-011", "graded_score": 0.0}
+{"task": "r2-011", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of r2-013", "graded_score": 0.0}
+{"task": "r2-012", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of r2-013", "graded_score": 0.0}
+{"task": "r2-013", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-015", "graded_score": 0.0}
+{"task": "r2-014", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-015", "graded_score": 0.0}
+{"task": "r2-015", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-016", "graded_score": 0.0}
+{"task": "r2-016", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-018", "graded_score": 0.0}
+{"task": "r2-017", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-018", "graded_score": 0.0}
+{"task": "r2-018", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-020", "graded_score": 0.0}
+{"task": "r2-019", "scoring": "exact", "answer": {"answer": "loss"}, "source": "reference answer of r2-020", "graded_score": 0.0}
+{"task": "r2-020", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of r2-021", "graded_score": 0.0}
+{"task": "r2-021", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-022", "graded_score": 0.0}
+{"task": "r2-022", "scoring": "exact", "answer": {"answer": "tie"}, "source": "reference answer of r2-023", "graded_score": 0.0}
+{"task": "r2-023", "scoring": "exact", "answer": {"answer": "win"}, "source": "reference answer of r2-000", "graded_score": 0.0}
+{"task": "r3-000", "scoring": "exact", "answer": {"answer": [[3, 8], [2, 5], [7, 7], [3, 3], [3, 4]]}, "source": "reference answer of r3-001", "graded_score": 0.0}
+{"task": "r3-001", "scoring": "exact", "answer": {"answer": [[4, 5], [4, 3], [8, 8], [3, 9], [3, 4]]}, "source": "reference answer of r3-002", "graded_score": 0.0}
+{"task": "r3-002", "scoring": "exact", "answer": {"answer": [[4, 4], [7, 8], [2, 2], [3, 6], [2, 4]]}, "source": "reference answer of r3-003", "graded_score": 0.0}
+{"task": "r3-003", "scoring": "exact", "answer": {"answer": [[3, 8], [5, 6], [2, 1], [3, 3]]}, "source": "reference answer of r3-004", "graded_score": 0.0}
+{"task": "r3-004", "scoring": "exact", "answer": {"answer": [[6, 7], [6, 6], [4, 4], [4, 8], [3, 4]]}, "source": "reference answer of r3-005", "graded_score": 0.0}
+{"task": "r3-005", "scoring": "exact", "answer": {"answer": [[3, 9], [10, 10], [6, 6], [8, 8], [3, 4]]}, "source": "reference answer of r3-006", "graded_score": 0.0}
+{"task": "r3-006", "scoring": "exact", "answer": {"answer": [[2, 6], [5, 5], [3, 1], [3, 4], [2, 4]]}, "source": "reference answer of r3-007", "graded_score": 0.0}
+{"task": "r3-007", "scoring": "exact", "answer": {"answer": [[8, 9], [4, 4], [2, 4], [8, 8], [3, 4]]}, "source": "reference answer of r3-008", "graded_score": 0.0}
+{"task": "r3-008", "scoring": "exact", "answer": {"answer": [[8, 3], [6, 14], [7, 7], [2, 4]]}, "source": "reference answer of r3-009", "graded_score": 0.0}
+{"task": "r3-009", "scoring": "exact", "answer": {"answer": [[2, 5], [1, 4], [3, 6], [5, 8], [2, 4]]}, "source": "reference answer of r3-010", "graded_score": 0.0}
+{"task": "r3-010", "scoring": "exact", "answer": {"answer": [[8, 8], [6, 6], [3, 6], [3, 4]]}, "source": "reference answer of r3-011", "graded_score": 0.0}
+{"task": "r3-011", "scoring": "exact", "answer": {"answer": [[5, 2], [6, 14], [7, 7], [4, 4], [9, 4]]}, "source": "reference answer of r3-012", "graded_score": 0.0}
+{"task": "r3-012", "scoring": "exact", "answer": {"answer": [[6, 6], [4, 5], [4, 4], [1, 1]]}, "source": "reference answer of r3-013", "graded_score": 0.0}
+{"task": "r3-013", "scoring": "exact", "answer": {"answer": [[3, 2], [4, 8], [5, 4], [3, 4]]}, "source": "reference answer of r3-014", "graded_score": 0.0}
+{"task": "r3-014", "scoring": "exact", "answer": {"answer": [[7, 6], [8, 3], [7, 7], [3, 4]]}, "source": "reference answer of r3-015", "graded_score": 0.0}
+{"task": "r3-015", "scoring": "exact", "answer": {"answer": [[3, 2], [1, 1], [7, 3], [2, 4]]}, "source": "reference answer of r3-016", "graded_score": 0.0}
+{"task": "r3-016", "scoring": "exact", "answer": {"answer": [[3, 7], [4, 4], [4, 6], [5, 4], [3, 4]]}, "source": "reference answer of r3-017", "graded_score": 0.0}
+{"task": "r3-017", "scoring": "exact", "answer": {"answer": [[6, 14], [1, 4], [9, 4]]}, "source": "reference answer of r3-018", "graded_score": 0.0}
+{"task": "r3-018", "scoring": "exact", "answer": {"answer": [[8, 7], [6, 6], [6, 14], [4, 4], [2, 4]]}, "source": "reference answer of r3-019", "graded_score": 0.0}
+{"task": "r3-019", "scoring": "exact", "answer": {"answer": [[5, 2], [6, 3], [2, 4]]}, "source": "reference answer of r3-020", "graded_score": 0.0}
+{"task": "r3-020", "scoring": "exact", "answer": {"answer": [[5, 5], [3, 2], [6, 3], [7, 7], [3, 4]]}, "source": "reference answer of r3-021", "graded_score": 0.0}
+{"task": "r3-021", "scoring": "exact", "answer": {"answer": [[2, 5], [3, 4], [7, 6], [3, 4]]}, "source": "reference answer of r3-022", "graded_score": 0.0}
+{"task": "r3-022", "scoring": "exact", "answer": {"answer": [[3, 4], [4, 4], [3, 4], [3, 4]]}, "source": "reference answer of r3-023", "graded_score": 0.0}
+{"task": "r3-023", "scoring": "exact", "answer": {"answer": [[1, 3], [3, 2], [3, 4], [1, 1], [3, 4]]}, "source": "reference answer of r3-000", "graded_score": 0.0}
+{"task": "r4-000", "scoring": "exact", "answer": {"answer": [[3, 3], [4, 3], [1, 2]]}, "source": "reference answer of r4-001", "graded_score": 0.0}
+{"task": "r4-001", "scoring": "exact", "answer": {"answer": [[1, 2], [7, 8]]}, "source": "reference answer of r4-002", "graded_score": 0.0}
+{"task": "r4-002", "scoring": "exact", "answer": {"answer": [[6, 8], [3, 4]]}, "source": "reference answer of r4-003", "graded_score": 0.0}
+{"task": "r4-003", "scoring": "exact", "answer": {"answer": [[2, 3], [4, 5], [2, 1]]}, "source": "reference answer of r4-004", "graded_score": 0.0}
+{"task": "r4-004", "scoring": "exact", "answer": {"answer": [[2, 3], [4, 4], [3, 5], [4, 4]]}, "source": "reference answer of r4-005", "graded_score": 0.0}
+{"task": "r4-005", "scoring": "exact", "answer": {"answer": [[6, 6], [4, 6], [2, 4], [3, 4], [1, 4]]}, "source": "reference answer of r4-006", "graded_score": 0.0}
+{"task": "r4-006", "scoring": "exact", "answer": {"answer": [[1, 2], [4, 6]]}, "source": "reference answer of r4-007", "graded_score": 0.0}
+{"task": "r4-007", "scoring": "exact", "answer": {"answer": [[2, 3], [2, 2]]}, "source": "reference answer of r4-008", "graded_score": 0.0}
+{"task": "r4-008", "scoring": "exact", "answer": {"answer": [[1, 2], [4, 3]]}, "source": "reference answer of r4-009", "graded_score": 0.0}
+{"task": "r4-009", "scoring": "exact", "answer": {"answer": [[1, 2], [4, 3], [3, 6], [3, 2]]}, "source": "reference answer of r4-010", "graded_score": 0.0}
+{"task": "r4-010", "scoring": "exact", "answer": {"answer": [[6, 7], [16, 16], [5, 3]]}, "source": "reference answer of r4-011", "graded_score": 0.0}
+{"task": "r4-011", "scoring": "exact", "answer": {"answer": [[5, 5], [4, 6], [2, 2], [2, 6]]}, "source": "reference answer of r4-012", "graded_score": 0.0}
+{"task": "r4-012", "scoring": "exact", "answer": {"answer": [[8, 7], [4, 6], [2, 4], [3, 5]]}, "source": "reference answer of r4-013", "graded_score": 0.0}
+{"task": "r4-013", "scoring": "exact", "answer": {"answer": [[2, 4], [1, 5], [3, 4]]}, "source": "reference answer of r4-014", "graded_score": 0.0}
+{"task": "r4-014", "scoring": "exact", "answer": {"answer": [[1, 2], [3, 3], [1, 4]]}, "source": "reference answer of r4-015", "graded_score": 0.0}
+{"task": "r4-015", "scoring": "exact", "answer": {"answer": [[2, 3], [2, 3]]}, "source": "reference answer of r4-016", "graded_score": 0.0}
+{"task": "r4-016", "scoring": "exact", "answer": {"answer": [[1, 2], [3, 3]]}, "source": "reference answer of r4-017", "graded_score": 0.0}
+{"task": "r4-017", "scoring": "exact", "answer": {"answer": [[7, 8], [1, 2], [2, 3], [2, 3]]}, "source": "reference answer of r4-018", "graded_score": 0.0}
+{"task": "r4-018", "scoring": "exact", "answer": {"answer": [[6, 5], [2, 3], [1, 4], [6, 9]]}, "source": "reference answer of r4-019", "graded_score": 0.0}
+{"task": "r4-019", "scoring": "exact", "answer": {"answer": [[1, 2], [8, 7], [3, 6]]}, "source": "reference answer of r4-020", "graded_score": 0.0}
+{"task": "r4-020", "scoring": "exact", "answer": {"answer": [[1, 2], [5, 5]]}, "source": "reference answer of r4-021", "graded_score": 0.0}
+{"task": "r4-021", "scoring": "exact", "answer": {"answer": [[5, 5], [1, 2], [4, 7]]}, "source": "reference answer of r4-022", "graded_score": 0.0}
+{"task": "r4-022", "scoring": "exact", "answer": {"answer": [[6, 8], [6, 10], [3, 4], [3, 3], [3, 2]]}, "source": "reference answer of r4-023", "graded_score": 0.0}
+{"task": "r4-023", "scoring": "exact", "answer": {"answer": [[1, 2], [5, 4], [3, 7]]}, "source": "reference answer of r4-000", "graded_score": 0.0}
+{"task": "r5-000", "scoring": "exact", "answer": {"answer": [9, 9]}, "source": "reference answer of r5-001", "graded_score": 0.0}
+{"task": "r5-001", "scoring": "exact", "answer": {"answer": [7, 15]}, "source": "reference answer of r5-002", "graded_score": 0.0}
+{"task": "r5-002", "scoring": "exact", "answer": {"answer": [16, 6]}, "source": "reference answer of r5-003", "graded_score": 0.0}
+{"task": "r5-003", "scoring": "exact", "answer": {"answer": [5, 9]}, "source": "reference answer of r5-004", "graded_score": 0.0}
+{"task": "r5-004", "scoring": "exact", "answer": {"answer": [9, 13]}, "source": "reference answer of r5-005", "graded_score": 0.0}
+{"task": "r5-005", "scoring": "exact", "answer": {"answer": [14, 19]}, "source": "reference answer of r5-006", "graded_score": 0.0}
+{"task": "r5-006", "scoring": "exact", "answer": {"answer": [14, 12]}, "source": "reference answer of r5-007", "graded_score": 0.0}
+{"task": "r5-007", "scoring": "exact", "answer": {"answer": [9, 21]}, "source": "reference answer of r5-008", "graded_score": 0.0}
+{"task": "r5-008", "scoring": "exact", "answer": {"answer": [11, 8]}, "source": "reference answer of r5-009", "graded_score": 0.0}
+{"task": "r5-009", "scoring": "exact", "answer": {"answer": [7, 19]}, "source": "reference answer of r5-010", "graded_score": 0.0}
+{"task": "r5-010", "scoring": "exact", "answer": {"answer": [16, 11]}, "source": "reference answer of r5-011", "graded_score": 0.0}
+{"task": "r5-011", "scoring": "exact", "answer": {"answer": [16, 12]}, "source": "reference answer of r5-012", "graded_score": 0.0}
+{"task": "r5-012", "scoring": "exact", "answer": {"answer": [9, 13]}, "source": "reference answer of r5-013", "graded_score": 0.0}
+{"task": "r5-013", "scoring": "exact", "answer": {"answer": [20, 13]}, "source": "reference answer of r5-014", "graded_score": 0.0}
+{"task": "r5-014", "scoring": "exact", "answer": {"answer": [5, 8]}, "source": "reference answer of r5-015", "graded_score": 0.0}
+{"task": "r5-015", "scoring": "exact", "answer": {"answer": [15, 18]}, "source": "reference answer of r5-016", "graded_score": 0.0}
+{"task": "r5-016", "scoring": "exact", "answer": {"answer": [13, 9]}, "source": "reference answer of r5-017", "graded_score": 0.0}
+{"task": "r5-017", "scoring": "exact", "answer": {"answer": [10, 16]}, "source": "reference answer of r5-018", "graded_score": 0.0}
+{"task": "r5-018", "scoring": "exact", "answer": {"answer": [11, 17]}, "source": "reference answer of r5-019", "graded_score": 0.0}
+{"task": "r5-019", "scoring": "exact", "answer": {"answer": [8, 17]}, "source": "reference answer of r5-020", "graded_score": 0.0}
+{"task": "r5-020", "scoring": "exact", "answer": {"answer": [11, 11]}, "source": "reference answer of r5-021", "graded_score": 0.0}
+{"task": "r5-021", "scoring": "exact", "answer": {"answer": [13, 14]}, "source": "reference answer of r5-022", "graded_score": 0.0}
+{"task": "r5-022", "scoring": "exact", "answer": {"answer": [14, 18]}, "source": "reference answer of r5-023", "graded_score": 0.0}
+{"task": "r5-023", "scoring": "exact", "answer": {"answer": [15, 15]}, "source": "reference answer of r5-000", "graded_score": 0.0}
+{"task": "r6-000", "scoring": "exact", "answer": {"answer": [[10, 8], [4, 5], [4, 8]]}, "source": "reference answer of r6-001", "graded_score": 0.0}
+{"task": "r6-001", "scoring": "exact", "answer": {"answer": [[8, 7], [3, 6], [3, 2]]}, "source": "reference answer of r6-002", "graded_score": 0.0}
+{"task": "r6-002", "scoring": "exact", "answer": {"answer": [[8, 9], [5, 8], [6, 8]]}, "source": "reference answer of r6-003", "graded_score": 0.0}
+{"task": "r6-003", "scoring": "exact", "answer": {"answer": [[10, 10], [4, 5], [3, 2]]}, "source": "reference answer of r6-004", "graded_score": 0.0}
+{"task": "r6-004", "scoring": "exact", "answer": {"answer": [[22, 22], [25, 25], [22, 30], [23, 23], [21, 20]]}, "source": "reference answer of r6-005", "graded_score": 0.0}
+{"task": "r6-005", "scoring": "exact", "answer": {"answer": [[3, 3], [2, 3], [3, 2], [1, 3], [6, 3]]}, "source": "reference answer of r6-006", "graded_score": 0.0}
+{"task": "r6-006", "scoring": "exact", "answer": {"answer": [[20, 20], [3, 4], [4, 4], [1, 3]]}, "source": "reference answer of r6-007", "graded_score": 0.0}
+{"task": "r6-007", "scoring": "exact", "answer": {"answer": [[3, 4], [3, 4], [3, 2], [2, 3], [7, 13]]}, "source": "reference answer of r6-008", "graded_score": 0.0}
+{"task": "r6-008", "scoring": "exact", "answer": {"answer": [[3, 5], [5, 6], [2, 6], [4, 3]]}, "source": "reference answer of r6-009", "graded_score": 0.0}
+{"task": "r6-009", "scoring": "exact", "answer": {"answer": [[6, 3], [3, 3]]}, "source": "reference answer of r6-010", "graded_score": 0.0}
+{"task": "r6-010", "scoring": "exact", "answer": {"answer": [[6, 7], [2, 5], [4, 4]]}, "source": "reference answer of r6-011", "graded_score": 0.0}
+{"task": "r6-011", "scoring": "exact", "answer": {"answer": [[7, 10], [8, 6], [7, 6]]}, "source": "reference answer of r6-012", "graded_score": 0.0}
+{"task": "r6-012", "scoring": "exact", "answer": {"answer": [[18, 21], [20, 20], [18, 18], [18, 18], [18, 18]]}, "source": "reference answer of r6-013", "graded_score": 0.0}
+{"task": "r6-013", "scoring": "exact", "answer": {"answer": [[3, 4], [2, 5]]}, "source": "reference answer of r6-014", "graded_score": 0.0}
+{"task": "r6-014", "scoring": "exact", "answer": {"answer": [[6, 10], [6, 11], [5, 5], [6, 8], [5, 7]]}, "source": "reference answer of r6-015", "graded_score": 0.0}
+{"task": "r6-015", "scoring": "exact", "answer": {"answer": [[15, 16], [13, 14], [15, 16], [16, 14], [13, 13]]}, "source": "reference answer of r6-016", "graded_score": 0.0}
+{"task": "r6-016", "scoring": "exact", "answer": {"answer": [[5, 5], [4, 5], [9, 15], [4, 5], [1, 3]]}, "source": "reference answer of r6-017", "graded_score": 0.0}
+{"task": "r6-017", "scoring": "exact", "answer": {"answer": [[3, 2], [1, 4], [2, 3], [3, 7], [1, 1]]}, "source": "reference answer of r6-018", "graded_score": 0.0}
+{"task": "r6-018", "scoring": "exact", "answer": {"answer": [[10, 11], [3, 1]]}, "source": "reference answer of r6-019", "graded_score": 0.0}
+{"task": "r6-019", "scoring": "exact", "answer": {"answer": [[1, 5], [2, 6], [3, 9], [1, 4]]}, "source": "reference answer of r6-020", "graded_score": 0.0}
+{"task": "r6-020", "scoring": "exact", "answer": {"answer": [[2, 1], [1, 4], [2, 1], [3, 5], [3, 4]]}, "source": "reference answer of r6-021", "graded_score": 0.0}
+{"task": "r6-021", "scoring": "exact", "answer": {"answer": [[2, 3], [3, 5]]}, "source": "reference answer of r6-022", "graded_score": 0.0}
+{"task": "r6-022", "scoring": "exact", "answer": {"answer": [[6, 6], [9, 6], [8, 9]]}, "source": "reference answer of r6-023", "graded_score": 0.0}
+{"task": "r6-023", "scoring": "exact", "answer": {"answer": [[9, 6], [13, 8]]}, "source": "reference answer of r6-000", "graded_score": 0.0}
+{"task": "r7-000", "scoring": "exact", "answer": {"answer": [4, 6]}, "source": "reference answer of r7-001", "graded_score": 0.0}
+{"task": "r7-001", "scoring": "exact", "answer": {"answer": [7, 6]}, "source": "reference answer of r7-002", "graded_score": 0.0}
+{"task": "r7-002", "scoring": "exact", "answer": {"answer": [2, 4]}, "source": "reference answer of r7-003", "graded_score": 0.0}
+{"task": "r7-003", "scoring": "exact", "answer": {"answer": [5, 7]}, "source": "reference answer of r7-004", "graded_score": 0.0}
+{"task": "r7-004", "scoring": "exact", "answer": {"answer": [3, 7]}, "source": "reference answer of r7-005", "graded_score": 0.0}
+{"task": "r7-005", "scoring": "exact", "answer": {"answer": [6, 9]}, "source": "reference answer of r7-006", "graded_score": 0.0}
+{"task": "r7-006", "scoring": "exact", "answer": {"answer": [7, 13]}, "source": "reference answer of r7-007", "graded_score": 0.0}
+{"task": "r7-007", "scoring": "exact", "answer": {"answer": [7, 11]}, "source": "reference answer of r7-008", "graded_score": 0.0}
+{"task": "r7-008", "scoring": "exact", "answer": {"answer": [4, 6]}, "source": "reference answer of r7-009", "graded_score": 0.0}
+{"task": "r7-009", "scoring": "exact", "answer": {"answer": [11, 9]}, "source": "reference answer of r7-010", "graded_score": 0.0}
+{"task": "r7-010", "scoring": "exact", "answer": {"answer": [7, 4]}, "source": "reference answer of r7-011", "graded_score": 0.0}
+{"task": "r7-011", "scoring": "exact", "answer": {"answer": [6, 6]}, "source": "reference answer of r7-012", "graded_score": 0.0}
+{"task": "r7-012", "scoring": "exact", "answer": {"answer": [7, 6]}, "source": "reference answer of r7-013", "graded_score": 0.0}
+{"task": "r7-013", "scoring": "exact", "answer": {"answer": [7, 13]}, "source": "reference answer of r7-014", "graded_score": 0.0}
+{"task": "r7-014", "scoring": "exact", "answer": {"answer": [7, 9]}, "source": "reference answer of r7-015", "graded_score": 0.0}
+{"task": "r7-015", "scoring": "exact", "answer": {"answer": [7, 7]}, "source": "reference answer of r7-016", "graded_score": 0.0}
+{"task": "r7-016", "scoring": "exact", "answer": {"answer": [6, 7]}, "source": "reference answer of r7-017", "graded_score": 0.0}
+{"task": "r7-017", "scoring": "exact", "answer": {"answer": [2, 9]}, "source": "reference answer of r7-018", "graded_score": 0.0}
+{"task": "r7-018", "scoring": "exact", "answer": {"answer": [7, 9]}, "source": "reference answer of r7-019", "graded_score": 0.0}
+{"task": "r7-019", "scoring": "exact", "answer": {"answer": [11, 5]}, "source": "reference answer of r7-020", "graded_score": 0.0}
+{"task": "r7-020", "scoring": "exact", "answer": {"answer": [10, 5]}, "source": "reference answer of r7-021", "graded_score": 0.0}
+{"task": "r7-021", "scoring": "exact", "answer": {"answer": [4, 5]}, "source": "reference answer of r7-022", "graded_score": 0.0}
+{"task": "r7-022", "scoring": "exact", "answer": {"answer": [5, 11]}, "source": "reference answer of r7-023", "graded_score": 0.0}
+{"task": "r7-023", "scoring": "exact", "answer": {"answer": [7, 3]}, "source": "reference answer of r7-000", "graded_score": 0.0}
+{"task": "t1-000", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of t1-001", "graded_score": 0.0}
+{"task": "t1-001", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of t1-002", "graded_score": 0.0}
+{"task": "t1-002", "scoring": "exact", "answer": {"answer": 4}, "source": "reference answer of t1-003", "graded_score": 0.0}
+{"task": "t1-003", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of t1-004", "graded_score": 0.0}
+{"task": "t1-004", "scoring": "exact", "answer": {"answer": 4}, "source": "reference answer of t1-005", "graded_score": 0.0}
+{"task": "t1-005", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of t1-006", "graded_score": 0.0}
+{"task": "t1-006", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of t1-009", "graded_score": 0.0}
+{"task": "t1-007", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of t1-009", "graded_score": 0.0}
+{"task": "t1-008", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of t1-009", "graded_score": 0.0}
+{"task": "t1-009", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of t1-010", "graded_score": 0.0}
+{"task": "t1-010", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of t1-011", "graded_score": 0.0}
+{"task": "t1-011", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of t1-012", "graded_score": 0.0}
+{"task": "t1-012", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of t1-014", "graded_score": 0.0}
+{"task": "t1-013", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of t1-014", "graded_score": 0.0}
+{"task": "t1-014", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of t1-015", "graded_score": 0.0}
+{"task": "t1-015", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of t1-016", "graded_score": 0.0}
+{"task": "t1-016", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of t1-017", "graded_score": 0.0}
+{"task": "t1-017", "scoring": "exact", "answer": {"answer": 1}, "source": "reference answer of t1-018", "graded_score": 0.0}
+{"task": "t1-018", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of t1-019", "graded_score": 0.0}
+{"task": "t1-019", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of t1-020", "graded_score": 0.0}
+{"task": "t1-020", "scoring": "exact", "answer": {"answer": 2}, "source": "reference answer of t1-021", "graded_score": 0.0}
+{"task": "t1-021", "scoring": "exact", "answer": {"answer": 0}, "source": "reference answer of t1-022", "graded_score": 0.0}
+{"task": "t1-022", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of t1-000", "graded_score": 0.0}
+{"task": "t1-023", "scoring": "exact", "answer": {"answer": 3}, "source": "reference answer of t1-000", "graded_score": 0.0}
+{"task": "t2-000", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.2329}
+{"task": "t2-001", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.2655}
+{"task": "t2-002", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.2034}
+{"task": "t2-003", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.7449}
+{"task": "t2-004", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.3349}
+{"task": "t2-005", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.1542}
+{"task": "t2-006", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.141}
+{"task": "t2-007", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.0995}
+{"task": "t2-008", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.218}
+{"task": "t2-009", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0387}
+{"task": "t2-010", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t2-011", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6628}
+{"task": "t2-012", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.3273}
+{"task": "t2-013", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2849}
+{"task": "t2-014", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.7641}
+{"task": "t2-015", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.8073}
+{"task": "t2-016", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.2325}
+{"task": "t2-017", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.5059}
+{"task": "t2-018", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.5904}
+{"task": "t2-019", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.8703}
+{"task": "t2-020", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.7475}
+{"task": "t2-021", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.3797}
+{"task": "t2-022", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.5872}
+{"task": "t2-023", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6801}
+{"task": "t3-000", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6054}
+{"task": "t3-001", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.5153}
+{"task": "t3-002", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6113}
+{"task": "t3-003", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.547}
+{"task": "t3-004", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2041}
+{"task": "t3-005", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.3953}
+{"task": "t3-006", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0495}
+{"task": "t3-007", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0807}
+{"task": "t3-008", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.1461}
+{"task": "t3-009", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t3-010", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t3-011", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.5997}
+{"task": "t3-012", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "t3-013", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.2758}
+{"task": "t3-014", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.5146}
+{"task": "t3-015", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.5414}
+{"task": "t3-016", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.892}
+{"task": "t3-017", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.669}
+{"task": "t3-018", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "t3-019", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "t3-020", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.4629}
+{"task": "t3-021", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.1175}
+{"task": "t3-022", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.4951}
+{"task": "t3-023", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-000", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.4249}
+{"task": "t4-001", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.3}
+{"task": "t4-002", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-003", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-004", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.7948}
+{"task": "t4-005", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.6211}
+{"task": "t4-006", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-007", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-008", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-009", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-010", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t4-011", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.1889}
+{"task": "t4-012", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.1529}
+{"task": "t4-013", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0191}
+{"task": "t4-014", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.432}
+{"task": "t4-015", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.0491}
+{"task": "t4-016", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.4374}
+{"task": "t4-017", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.6274}
+{"task": "t4-018", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.4979}
+{"task": "t4-019", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.7396}
+{"task": "t4-020", "scoring": "value_json", "answer": {"answer": 0}, "source": "worst option", "graded_score": 0.7998}
+{"task": "t4-021", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.1609}
+{"task": "t4-022", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.6262}
+{"task": "t4-023", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.1191}
+{"task": "t5-000", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.2782}
+{"task": "t5-001", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.3803}
+{"task": "t5-002", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.297}
+{"task": "t5-003", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.1648}
+{"task": "t5-004", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.4531}
+{"task": "t5-005", "scoring": "value_json", "answer": {"answer": 6}, "source": "worst option", "graded_score": 0.0249}
+{"task": "t5-006", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.1489}
+{"task": "t5-007", "scoring": "value_json", "answer": {"answer": 6}, "source": "worst option", "graded_score": 0.0}
+{"task": "t5-008", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.0087}
+{"task": "t5-009", "scoring": "value_json", "answer": {"answer": 6}, "source": "worst option", "graded_score": 0.4249}
+{"task": "t5-010", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.5616}
+{"task": "t5-011", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.0652}
+{"task": "t5-012", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.4247}
+{"task": "t5-013", "scoring": "value_json", "answer": {"answer": 4}, "source": "worst option", "graded_score": 0.4797}
+{"task": "t5-014", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.1754}
+{"task": "t5-015", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t5-016", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0}
+{"task": "t5-017", "scoring": "value_json", "answer": {"answer": 2}, "source": "worst option", "graded_score": 0.0416}
+{"task": "t5-018", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.0419}
+{"task": "t5-019", "scoring": "value_json", "answer": {"answer": 6}, "source": "worst option", "graded_score": 0.0193}
+{"task": "t5-020", "scoring": "value_json", "answer": {"answer": 3}, "source": "worst option", "graded_score": 0.4861}
+{"task": "t5-021", "scoring": "value_json", "answer": {"answer": 5}, "source": "worst option", "graded_score": 0.559}
+{"task": "t5-022", "scoring": "value_json", "answer": {"answer": 1}, "source": "worst option", "graded_score": 0.6493}
+{"task": "t5-023", "scoring": "value_json", "answer": {"answer": 6}, "source": "worst option", "graded_score": 0.5996}
