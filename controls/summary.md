@@ -2,6 +2,31 @@
 
 ## Current tasks
 
+Adapter commit `db65f0d` (every answer file is scored, whatever it holds; grader failures leave no reward,
+`d815238`; separate verifier and model-API-only agent network, `5ebb1ef`), Harbor 0.27.0, Docker on GitHub-hosted
+Ubuntu runners
+([`tavernbench-controls.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-controls.yml),
+[`make_controls.py`](https://github.com/mingyin1/adapters/blob/parity-ci/parity/make_controls.py)).
+
+| Control | Split | Tasks | Scored trials | Exceptions | Rewards | Expected | Result | Workflow run |
+|---|---|---|---|---|---|---|---|---|
+| oracle (reference answer) | eval | 368 | 368 | 0 | 1: 368 | 1 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) |
+| oracle (reference answer) | full | 960 | 960 | 0 | 1: 960 | 1 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) (3 shards) |
+| nop (no answer) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) |
+| wrong (well-formed wrong answer) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) |
+| wrong (well-formed wrong answer) | full | 960 | 960 | 0 | 0: 960 | 0 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) (3 shards) |
+| broken (reference answer, each label cut before its closing brace) | eval | 368 | 0 | 368, all `RewardFileNotFoundError` | none | no reward on any task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) |
+| surrogate (the answer `{"answer":["\ud800"]}`, a lone surrogate escape) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) |
+| surrogate-extra (reference answer with the same escape in an extra field) | eval | 368 | 368 | 0 | 1: 368 | 1 on every task | passed | [49726777233](https://github.com/mingyin1/adapters/actions/runs/49726777233) |
+
+Harbor counts a trial that ended in an exception as an error rather than a trial, so no damaged-label trial
+entered the mean. With `score.py` as of `2583fad`, both lone-surrogate answers got no reward on every `eval` task
+(the grader failed while writing its record; checked with the verifier outside Docker). Re-grading the answers
+recorded in the 90 Harbor parity trials with the current `score.py` gives the same rewards as recorded.
+`run-49726777233/` holds this run's per-check results and table images.
+
+## Earlier tasks (adapter `2583fad`, before the answer-file change)
+
 Adapter commit `2583fad` (grader failures leave no reward, `d815238`; separate verifier and model-API-only agent
 network, `5ebb1ef`), Harbor 0.27.0, Docker on GitHub-hosted Ubuntu runners
 ([`tavernbench-controls.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-controls.yml),
@@ -20,7 +45,7 @@ Harbor counts a trial that ended in an exception as an error rather than a trial
 entered the mean. In run 49429124969 the damaged-label job had this same outcome but failed a check that wrongly
 expected 368 scored trials; the corrected check passed in 49433763289. The `nop` job of 49429124969 was stopped by
 hand while still running (296 of 368 trials done, all 0) and run again in 49438281964. Rescoring the 90 Harbor
-parity trials with the current `score.py` gives the same rewards as recorded.
+parity trials with that `score.py` gave the same rewards as recorded.
 
 ## Earlier tasks (adapter `5ebb1ef`, before the grader-failure change)
 
@@ -46,7 +71,7 @@ hand while still running (288 of 368 and 296 of 320 trials done, all as expected
 
 ## Network canary
 
-The agent's network settings are the same in both task versions.
+The agent's network settings are the same in all the task versions above.
 
 
 [`tavernbench-network.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-network.yml),
