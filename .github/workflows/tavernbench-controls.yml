@@ -7,6 +7,10 @@
 #           every reward must be 0 (eval and full)
 #   broken  the reference answer, with each label's closing brace cut (make_controls.py broken):
 #           the grader fails, so no trial may get a reward (RewardFileNotFoundError on each)
+#   surrogate        the answer {"answer":["\ud800"]}, a lone surrogate escape: every reward
+#                    must be 0 (eval)
+#   surrogate-extra  the reference answer with the same escape in an extra field: every
+#                    reward must be 1 (eval)
 #
 # The network canary is in tavernbench-network.yml. This workflow lives only on the fork's
 # `parity-ci` branch and is not part of the adapter pull request. It is started by hand
@@ -53,7 +57,8 @@ jobs:
           checks = [("oracle", "eval", 1, 1, 1), ("oracle", "full", 1, 3, 1), ("oracle", "full", 2, 3, 1),
                     ("oracle", "full", 3, 3, 1), ("nop", "eval", 1, 1, 0), ("wrong", "eval", 1, 1, 0),
                     ("wrong", "full", 1, 3, 0), ("wrong", "full", 2, 3, 0), ("wrong", "full", 3, 3, 0),
-                    ("broken", "eval", 1, 1, -1)]
+                    ("broken", "eval", 1, 1, -1), ("surrogate", "eval", 1, 1, 0),
+                    ("surrogate-extra", "eval", 1, 1, 1)]
           only = {s.strip() for s in os.environ.get("ONLY", "").split(",") if s.strip()}
           include = [dict(check=c, split=sp, shard=k, shards=n, expect=e) for c, sp, k, n, e in checks
                      if not only or f"{c}-{sp}-{k}" in only]
@@ -104,6 +109,10 @@ jobs:
             cp datasets/control.jsonl "wrong-answers-$SPLIT.jsonl"
           elif [ "$CHECK" = broken ]; then
             python3 parity/make_controls.py broken datasets/generated datasets/control
+          elif [ "$CHECK" = surrogate ]; then
+            python3 parity/make_controls.py surrogate datasets/generated datasets/control
+          elif [ "$CHECK" = surrogate-extra ]; then
+            python3 parity/make_controls.py surrogate datasets/generated datasets/control --extra
           else
             cp -r datasets/generated datasets/control
           fi

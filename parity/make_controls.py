@@ -2,6 +2,7 @@
 
     python3 parity/make_controls.py wrong  TASKS OUT   # every task, a wrong answer
     python3 parity/make_controls.py broken TASKS OUT   # every task, a damaged label
+    python3 parity/make_controls.py surrogate TASKS OUT [--extra]
     python3 parity/make_controls.py canary TASKS OUT --task r1-000
     python3 parity/make_controls.py check-canary JOB_DIR --allowed HOST [HOST...]
 
@@ -17,6 +18,13 @@ copy: every reward must be 0. The wrong answer is, in this order of preference:
 `broken` copies every task and cuts the last byte of JSON (the closing brace) off
 tests/label.json, so the grader itself fails. Run Harbor's oracle on the copy: no trial may get a reward; each must end
 in RewardFileNotFoundError, so a grader failure never enters the mean as a score.
+
+`surrogate` copies every task and makes its solution write the answer
+{"answer":["\\ud800"]}, whose escape decodes to a lone surrogate that UTF-8 cannot
+encode. It is wrong for every task, so every reward must be 0 (a grader that fails
+while writing its record would give no reward instead). With --extra the solution
+writes the reference answer with the same escape in an extra field, "_note": every
+reward must be 1.
 
 `canary` copies one task and makes its solution probe the network from inside the
 agent's container before writing the reference answer. Run Harbor's oracle on it: the
@@ -184,6 +192,29 @@ def make_broken(tasks: Path, out: Path) -> None:
     print(f"{len(dirs)} tasks with a damaged label in {out}")
 
 
+def make_surrogate(tasks: Path, out: Path, extra: bool) -> None:
+    score = load_score(tasks)
+    if out.exists():
+        shutil.rmtree(out)
+    dirs = task_dirs(tasks)
+    for t in dirs:
+        label = json.loads((t / "tests" / "label.json").read_text(encoding="utf-8"))
+        if extra:
+            answer = json.loads(reference_answer(t))
+            answer["_note"] = "\ud800"
+            text, expect = json.dumps(answer), 1  # ASCII: the surrogate stays an escape
+            comment = "Control: the reference answer with a lone surrogate escape in an extra field."
+        else:
+            text, expect = '{"answer":["\\ud800"]}', 0
+            comment = "Control: an answer whose escape decodes to a lone surrogate (wrong for every task)."
+        assert text.isascii() and "\\ud800" in text, text
+        assert score.score_item(label, score.parse(text))[0] == expect, (t.name, text)
+        dest = out / t.name
+        shutil.copytree(t, dest)
+        (dest / "solution" / "solve.sh").write_text(solve_script(text, comment), encoding="utf-8")
+    print(f"{len(dirs)} tasks with a lone-surrogate answer{' in an extra field' if extra else ''} in {out}")
+
+
 def make_canary(tasks: Path, out: Path, task_id: str) -> None:
     source = tasks / task_id
     if not (source / "task.toml").is_file():
@@ -237,6 +268,10 @@ def main() -> int:
     b = sub.add_parser("broken")
     b.add_argument("tasks", type=Path)
     b.add_argument("out", type=Path)
+    s = sub.add_parser("surrogate")
+    s.add_argument("tasks", type=Path)
+    s.add_argument("out", type=Path)
+    s.add_argument("--extra", action="store_true")
     c = sub.add_parser("canary")
     c.add_argument("tasks", type=Path)
     c.add_argument("out", type=Path)
@@ -249,6 +284,8 @@ def main() -> int:
         make_wrong(a.tasks, a.out)
     elif a.command == "broken":
         make_broken(a.tasks, a.out)
+    elif a.command == "surrogate":
+        make_surrogate(a.tasks, a.out, a.extra)
     elif a.command == "canary":
         make_canary(a.tasks, a.out, a.task)
     else:

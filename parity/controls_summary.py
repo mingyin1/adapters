@@ -46,7 +46,7 @@ def main() -> int:
         for value, count in (r.get("rewards") or {}).items():
             g["rewards"][value] += count
 
-    order = {"oracle": 0, "nop": 1, "wrong": 2, "broken": 3}
+    order = {"oracle": 0, "nop": 1, "wrong": 2, "broken": 3, "surrogate": 4, "surrogate-extra": 5}
     print("| Control | Split | Tasks | Trials | Exceptions | Rewards | Expected | Result |")
     print("|---|---|---|---|---|---|---|---|")
     all_passed = True
