@@ -1,0 +1,20 @@
+{
+ "check": "surrogate",
+ "split": "eval",
+ "shard": 1,
+ "shards": 1,
+ "tasks": 368,
+ "expected_reward": 0.0,
+ "adapter_sha": "1d35be53352634a760d27afa8ea81f344d509c17",
+ "harbor": "0.27.0",
+ "trials": 368,
+ "errors": 0,
+ "mean": [
+  0.0
+ ],
+ "rewards": {
+  "0.0": 368
+ },
+ "exceptions": {},
+ "passed": true
+}
