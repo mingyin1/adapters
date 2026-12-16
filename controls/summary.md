@@ -2,6 +2,32 @@
 
 ## Current tasks
 
+Adapter commit `1d35be5` (the score record is strict JSON; every answer file is scored, whatever it holds,
+`db65f0d`; grader failures leave no reward, `d815238`; separate verifier and model-API-only agent network, `5ebb1ef`), Harbor 0.27.0, Docker on GitHub-hosted
+Ubuntu runners
+([`tavernbench-controls.yml`](https://github.com/mingyin1/adapters/blob/parity-ci/.github/workflows/tavernbench-controls.yml),
+[`make_controls.py`](https://github.com/mingyin1/adapters/blob/parity-ci/parity/make_controls.py)).
+
+| Control | Split | Tasks | Scored trials | Exceptions | Rewards | Expected | Result | Workflow run |
+|---|---|---|---|---|---|---|---|---|
+| oracle (reference answer) | eval | 368 | 368 | 0 | 1: 368 | 1 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) |
+| oracle (reference answer) | full | 960 | 960 | 0 | 1: 960 | 1 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) (3 shards) |
+| nop (no answer) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) |
+| wrong (well-formed wrong answer) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) |
+| wrong (well-formed wrong answer) | full | 960 | 960 | 0 | 0: 960 | 0 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) (3 shards) |
+| broken (reference answer, each label cut before its closing brace) | eval | 368 | 0 | 368, all `RewardFileNotFoundError` | none | no reward on any task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) |
+| surrogate (the answer `{"answer":["\ud800"]}`, a lone surrogate escape) | eval | 368 | 368 | 0 | 0: 368 | 0 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) |
+| surrogate-extra (reference answer with the same escape in an extra field) | eval | 368 | 368 | 0 | 1: 368 | 1 on every task | passed | [49810128989](https://github.com/mingyin1/adapters/actions/runs/49810128989) |
+
+Harbor counts a trial that ended in an exception as an error rather than a trial, so no damaged-label trial
+entered the mean. With `score.py` as of `2583fad`, both lone-surrogate answers got no reward on every `eval` task
+(the grader failed while writing its record; checked with the verifier outside Docker). Outside Docker, every
+`score.json` from these answers, and from answers holding `1e999` or `NaN`, parses as strict JSON. Re-grading the answers
+recorded in the 90 Harbor parity trials with the current `score.py` gives the same rewards as recorded.
+`run-49810128989/` holds this run's per-check results and table images.
+
+## Earlier tasks (adapter `db65f0d`, before the strict-JSON record change)
+
 Adapter commit `db65f0d` (every answer file is scored, whatever it holds; grader failures leave no reward,
 `d815238`; separate verifier and model-API-only agent network, `5ebb1ef`), Harbor 0.27.0, Docker on GitHub-hosted
 Ubuntu runners
@@ -22,7 +48,7 @@ Ubuntu runners
 Harbor counts a trial that ended in an exception as an error rather than a trial, so no damaged-label trial
 entered the mean. With `score.py` as of `2583fad`, both lone-surrogate answers got no reward on every `eval` task
 (the grader failed while writing its record; checked with the verifier outside Docker). Re-grading the answers
-recorded in the 90 Harbor parity trials with the current `score.py` gives the same rewards as recorded.
+recorded in the 90 Harbor parity trials with that `score.py` gave the same rewards as recorded.
 `run-49726777233/` holds this run's per-check results and table images.
 
 ## Earlier tasks (adapter `2583fad`, before the answer-file change)
